@@ -1,0 +1,15 @@
+{
+  "magic": 1414024531,
+  "checks": 220,
+  "failures": 0,
+  "parse_cycles": 5079207,
+  "query_cycles": 2478706,
+  "stack_bytes": 1384,
+  "tree_bytes": 28,
+  "node_bytes": 32,
+  "property_bytes": 16,
+  "fixture_bytes": 1310,
+  "board_bytes": 510,
+  "profile": "pynq-soft",
+  "probe": "1234-tul"
+}

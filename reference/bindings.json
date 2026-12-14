@@ -1,0 +1,22 @@
+[
+  {
+    "name": "clock.yaml",
+    "url": "https://raw.githubusercontent.com/devicetree-org/dt-schema/main/dtschema/schemas/clock/clock.yaml",
+    "sha256": "8a83c57fca1721d21f0128f2e503477b6d313929ad4b60b0beb293c7a7bef6ca"
+  },
+  {
+    "name": "gpio.txt",
+    "url": "https://www.kernel.org/doc/Documentation/devicetree/bindings/gpio/gpio.txt",
+    "sha256": "d4bc4ddd6420e7a395966a1a8befa016252c6242d0796087afec30fcdc6ab3b6"
+  },
+  {
+    "name": "dma-controller.yaml",
+    "url": "https://raw.githubusercontent.com/torvalds/linux/master/Documentation/devicetree/bindings/dma/dma-controller.yaml",
+    "sha256": "6726416ed8eefce02702f9a4cd4821b43dfdb264aa0dd88a7382175380fef6d3"
+  },
+  {
+    "name": "dma-common.yaml",
+    "url": "https://raw.githubusercontent.com/torvalds/linux/master/Documentation/devicetree/bindings/dma/dma-common.yaml",
+    "sha256": "7859b59e2aa4262c8173eed0b5d929645c83bdeb9a5dd77ae829d17e8290c482"
+  }
+]

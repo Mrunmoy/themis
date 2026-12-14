@@ -1,0 +1,25 @@
+name: qualify
+on: [push, pull_request]
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        compiler: [g++, clang++]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ninja-build device-tree-compiler
+      - run: scripts/build.sh -DCMAKE_CXX_COMPILER=${{ matrix.compiler }}
+      - run: cmake -S . -B build/sanitize -G Ninja -DCMAKE_CXX_COMPILER=${{ matrix.compiler }} -DTHEMIS_SANITIZE=ON && cmake --build build/sanitize && ctest --test-dir build/sanitize --output-on-failure
+  cross:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ninja-build device-tree-compiler gcc-arm-none-eabi libstdc++-arm-none-eabi-dev
+      - run: scripts/build.sh && python3 scripts/cross.py
+  fuzz:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build/fuzz -DCMAKE_CXX_COMPILER=clang++ -DTHEMIS_BUILD_TESTS=OFF -DTHEMIS_BUILD_TOOLS=OFF -DTHEMIS_FUZZ=ON && cmake --build build/fuzz
+      - run: mkdir -p build/corpus && cp tests/historical/board.dtb build/corpus/ && build/fuzz/themis_fuzz build/corpus -max_total_time=30 -max_len=65536 -timeout=3

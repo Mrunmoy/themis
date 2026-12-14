@@ -1,0 +1,37 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Info : Using CMSIS-DAPv2 interface with VID:PID=0x2e8a:0x000c, serial=1029
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: Atomic commands supported
+Info : CMSIS-DAP: Test domain timer supported
+Info : CMSIS-DAP: FW Version = 2.0.0
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 0 SWDIO/TMS = 0 TDI = 0 TDO = 0 nTRST = 0 nRESET = 1
+Info : Connecting under reset
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1000 kHz
+Info : SWD DPIDR 0x6ba02477
+Info : [stm32h7x.cpu0] Cortex-M7 r1p1 processor detected
+Info : [stm32h7x.cpu0] target has 8 breakpoints, 4 watchpoints
+Info : gdb port disabled
+Info : gdb port disabled
+Info : [stm32h7x.cpu0] external reset detected
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread
+xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread
+xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x24000578 msp: 0x24006ec8
+REPORT
+0x54484d53 0xdc 0x0 0x564f2 0x22440 0x570 0x1c 0x20 0x10 0x51e 0x206
+28824 bytes written at address 0x24000000
+downloaded 28824 bytes in 4.348400s (6.473 KiB/s)
+
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread
+xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
+CLEANUP_OK
+shutdown command invoked

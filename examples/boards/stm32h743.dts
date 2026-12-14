@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: MIT
+// Minimal discovery fixture; not a complete boot description.
+/dts-v1/;
+/ {
+ model = "Themis stm32h743 qualification";
+ compatible = "st,stm32h743";
+ #address-cells = <1>; #size-cells = <1>;
+ aliases { serial0 = "/soc/serial@40011000"; };
+ memory@24000000 { device_type = "memory"; reg = <0x24000000 0x80000>; };
+ soc { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>; ranges;
+  serial@40011000 { reg = <0x40011000 0x400>; status = "okay"; };
+ };
+};

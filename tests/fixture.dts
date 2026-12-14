@@ -1,0 +1,33 @@
+/dts-v1/;
+/memreserve/ 0x100000 0x1000;
+/ {
+    compatible = "themis,test", "simple-board";
+    model = "Themis test fixture";
+    #address-cells = <2>;
+    #size-cells = <1>;
+    aliases { serial0 = "/soc/serial@100"; };
+    clocks: clock-provider { #clock-cells = <1>; compatible = "fixed-clock"; };
+    gpio: gpio-provider { #gpio-cells = <2>; gpio-controller; };
+    dma: dma-provider { #dma-cells = <1>; dma-controller; };
+    pic: interrupt-controller { #interrupt-cells = <2>; #address-cells = <0>; interrupt-controller; };
+    soc {
+        compatible = "simple-bus";
+        #address-cells = <1>; #size-cells = <1>;
+        ranges = <0 0 0x40000000 0x10000>;
+        interrupt-parent = <&pic>;
+        serial@100 {
+            compatible = "themis,uart", "ns16550";
+            reg = <0x100 0x80 0x200 0x20>;
+            status = "okay";
+            flag;
+            bytes = [12 34 56];
+            value64 = /bits/ 64 <0x123456789abcdef0>;
+            clocks = <&clocks 7>;
+            gpios = <&gpio 13 1>;
+            dmas = <&dma 4>;
+            interrupts = <5 8>;
+            child { label = "nested"; };
+        };
+        serial@300 { compatible = "themis,uart"; reg = <0x300 0x80>; status = "disabled"; interrupts-extended = <&pic 9 4>; };
+    };
+};

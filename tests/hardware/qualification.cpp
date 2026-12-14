@@ -1,0 +1,74 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
+#include "board.hpp"
+#include "fixture.hpp"
+#include "themis/device_tree.hpp"
+extern "C" std::uint32_t cycles();
+extern "C" void counter_start();
+extern "C" unsigned char stack_bottom[], stack_top[];
+struct Report
+{
+    std::uint32_t magic, checks, failures, parse_cycles, query_cycles, stack_bytes, tree_bytes,
+        node_bytes, property_bytes, fixture_bytes, board_bytes;
+};
+extern "C"
+{
+    volatile Report report;
+}
+static void check(bool value)
+{
+    report.checks = report.checks + 1;
+    if (!value)
+        report.failures = report.failures + 1;
+}
+extern "C" void run_qualification()
+{
+    counter_start();
+    const auto start = cycles();
+    auto parsed = themis::device_tree::parse(themis_assets::fixture_dtb);
+    report.parse_cycles = cycles() - start;
+    check(bool(parsed));
+    auto tree = parsed.value;
+    check(bool(tree.root()));
+    auto uart = tree.find("/soc/serial@100");
+    check(bool(uart));
+    check(uart.value.translated_reg().value.address == 0x40000100);
+    check(uart.value.property("value64").value.u64().value == 0x123456789abcdef0ULL);
+    check(uart.value.clock().value.arguments.cell(0).value == 7);
+    check(uart.value.gpio().value.arguments.cell(1).value == 1);
+    check(uart.value.dma().value.arguments.cell(0).value == 4);
+    check(uart.value.interrupt().value.arguments.cell(0).value == 5);
+    check(tree.alias("serial0").value.name() == uart.value.name());
+    check(tree.find("/soc/serial").status == themis::error::ambiguous);
+    check(!uart.value.next_sibling().value.available().value);
+    check(tree.reservation(0).value.address == 0x100000);
+    for (std::size_t size = 0; size < sizeof(themis_assets::fixture_dtb); size += 13)
+        check(!themis::device_tree::parse({themis_assets::fixture_dtb, size}));
+    std::uint8_t bad[40]{};
+    check(themis::device_tree::parse(bad).status == themis::error::bad_magic);
+    themis::validation_limits limits;
+    limits.max_work = 1;
+    check(themis::device_tree::parse(themis_assets::fixture_dtb, limits).status ==
+          themis::error::resource_limit);
+    auto board = themis::device_tree::parse(themis_assets::board_dtb);
+    check(bool(board));
+    check(bool(board.value.find("/memory")));
+    check(bool(board.value.alias("serial0")));
+    check(bool(board.value.alias("serial0").value.translated_reg()));
+    const auto before = cycles();
+    for (int i = 0; i < 100; ++i)
+        check(tree.find("/soc/serial@100").value.translated_reg().value.address == 0x40000100);
+    report.query_cycles = (cycles() - before) / 100;
+    report.tree_bytes = sizeof(themis::device_tree);
+    report.node_bytes = sizeof(themis::node_view);
+    report.property_bytes = sizeof(themis::property_view);
+    report.fixture_bytes = sizeof(themis_assets::fixture_dtb);
+    report.board_bytes = sizeof(themis_assets::board_dtb);
+    auto* p = stack_bottom;
+    while (p < stack_top && *p == 0xa5)
+        ++p;
+    report.stack_bytes = static_cast<std::uint32_t>(stack_top - p);
+    report.magic = 0x54484d53;
+    for (;;)
+        asm volatile("nop");
+}

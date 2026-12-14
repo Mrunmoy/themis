@@ -1,0 +1,41 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/native
+ninja: no work to do.
+Internal ctest changing into directory: <checkout>/build/native
+Test project <checkout>/build/native
+    Start 1: api_regression
+1/7 Test #1: api_regression ...................   Passed    0.00 sec
+    Start 2: malformed_regression
+2/7 Test #2: malformed_regression .............   Passed    0.44 sec
+    Start 3: historical_blob
+3/7 Test #3: historical_blob ..................   Passed    0.00 sec
+    Start 4: embedding_regression
+4/7 Test #4: embedding_regression .............   Passed    0.12 sec
+    Start 5: historical_behavior
+5/7 Test #5: historical_behavior ..............   Passed    0.00 sec
+    Start 6: independent_structure
+6/7 Test #6: independent_structure ............   Passed    0.05 sec
+    Start 7: libfdt_oracle
+7/7 Test #7: libfdt_oracle ....................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   0.64 sec
+-- Install configuration: "Release"
+-- Up-to-date: <checkout>/build/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/install/include
+-- Up-to-date: <checkout>/build/install/include/themis
+-- Up-to-date: <checkout>/build/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/install/lib/cmake/themis/themisTargets-release.cmake
+-- Up-to-date: <checkout>/build/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/install/bin/themis-inspect
+-- Up-to-date: <checkout>/build/install/bin/themis-dtb
+-- Up-to-date: <checkout>/build/install/share/themis/LICENSE
+-- Up-to-date: <checkout>/build/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/consumer
+ninja: no work to do.

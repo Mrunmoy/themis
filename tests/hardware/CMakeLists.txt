@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(qualification LANGUAGES CXX ASM)
+find_package(themis 0.1 CONFIG REQUIRED)
+add_executable(qualification qualification.cpp libc.cpp counter_${ARCH}.cpp cortex_${ARCH}.S)
+target_include_directories(qualification PRIVATE ${ARTIFACTS})
+target_link_libraries(qualification PRIVATE themis::themis gcc)
+target_link_options(qualification PRIVATE -nostdlib -Wl,--gc-sections -T${ARTIFACTS}/ram.ld -Wl,-Map=${ARTIFACTS}/qualification.map)

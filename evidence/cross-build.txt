@@ -1,0 +1,232 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f207
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/f207/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/f207/install/include
+-- Up-to-date: <checkout>/build/f207/install/include/themis
+-- Up-to-date: <checkout>/build/f207/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/f207/install/share/themis/LICENSE
+-- Installing: <checkout>/build/f207/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f207/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  12391	      0	  16432	  28823	   7097	<checkout>/build/f207/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-soft
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/f407-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/f407-soft/install/include
+-- Up-to-date: <checkout>/build/f407-soft/install/include/themis
+-- Up-to-date: <checkout>/build/f407-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/f407-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/f407-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  12391	      0	  16432	  28823	   7097	<checkout>/build/f407-soft/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-hard
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/f407-hard/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/f407-hard/install/include
+-- Up-to-date: <checkout>/build/f407-hard/install/include/themis
+-- Up-to-date: <checkout>/build/f407-hard/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/f407-hard/install/share/themis/LICENSE
+-- Installing: <checkout>/build/f407-hard/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-hard/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  12375	      0	  16432	  28807	   7087	<checkout>/build/f407-hard/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-soft
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/h743-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/h743-soft/install/include
+-- Up-to-date: <checkout>/build/h743-soft/install/include/themis
+-- Up-to-date: <checkout>/build/h743-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/h743-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/h743-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  12391	      0	  16432	  28823	   7097	<checkout>/build/h743-soft/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-hard
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/h743-hard/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/h743-hard/install/include
+-- Up-to-date: <checkout>/build/h743-hard/install/include/themis
+-- Up-to-date: <checkout>/build/h743-hard/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/h743-hard/install/share/themis/LICENSE
+-- Installing: <checkout>/build/h743-hard/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-hard/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  12375	      0	  16432	  28807	   7087	<checkout>/build/h743-hard/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-soft
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/pynq-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/pynq-soft/install/include
+-- Up-to-date: <checkout>/build/pynq-soft/install/include/themis
+-- Up-to-date: <checkout>/build/pynq-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/pynq-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/pynq-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 510 bytes
+valid 510 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  18479	      0	  16432	  34911	   885f	<checkout>/build/pynq-soft/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-hard
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/pynq-hard/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/pynq-hard/install/include
+-- Up-to-date: <checkout>/build/pynq-hard/install/include/themis
+-- Up-to-date: <checkout>/build/pynq-hard/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/pynq-hard/install/share/themis/LICENSE
+-- Installing: <checkout>/build/pynq-hard/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-hard/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 510 bytes
+valid 510 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  18439	      0	  16432	  34871	   8837	<checkout>/build/pynq-hard/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/zed-soft
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
+-- Install configuration: ""
+-- Installing: <checkout>/build/zed-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/zed-soft/install/include
+-- Up-to-date: <checkout>/build/zed-soft/install/include/themis
+-- Up-to-date: <checkout>/build/zed-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: <checkout>/build/zed-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/zed-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/zed-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 514 bytes
+valid 514 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  18487	      0	  16432	  34919	   8867	<checkout>/build/zed-soft/consumer/qualification

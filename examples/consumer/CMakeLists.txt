@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(themis_consumer LANGUAGES CXX)
+find_package(themis 0.1 CONFIG REQUIRED)
+add_executable(consumer main.cpp)
+target_link_libraries(consumer PRIVATE themis::themis)

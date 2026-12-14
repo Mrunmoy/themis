@@ -1,0 +1,51 @@
+<checkout>/src/device_tree.cpp:16:15:uint32_t themis::{anonymous}::be32(const uint8_t*)	0	static
+<checkout>/src/device_tree.cpp:21:15:uint64_t themis::{anonymous}::be64(const uint8_t*)	8	static
+<checkout>/src/device_tree.cpp:65:26:themis::result<std::basic_string_view<char> > themis::{anonymous}::terminated(std::span<const unsigned char>, std::size_t)	16	static
+<checkout>/src/device_tree.cpp:108:26:static themis::result<themis::{anonymous}::token> themis::detail_access::read(const themis::device_tree&, uint32_t, uint64_t*)	112	static
+<checkout>/src/device_tree.cpp:481:19:0() const	320	static
+<checkout>/include/themis/device_tree.hpp:115:7:constexpr themis::node_view::node_view()	8	static
+<toolchain>/arm-none-eabi/include/c++/12.3.1/bits/string_view.tcc:80:5:constexpr std::basic_string_view<_CharT, _Traits>::size_type std::basic_string_view<_CharT, _Traits>::find(_CharT, size_type) const [with _CharT = char; _Traits = std::char_traits<char>]	8	static
+<checkout>/src/device_tree.cpp:50:6:bool themis::{anonymous}::valid_name(std::string_view, bool)	24	static
+<checkout>/src/device_tree.cpp:182:13:const char* themis::error_name(error)	0	static
+<checkout>/src/device_tree.cpp:397:19:themis::result<themis::node_view> themis::device_tree::root() const	56	static
+<checkout>/src/device_tree.cpp:413:18:std::string_view themis::node_view::name() const	40	static
+<checkout>/src/device_tree.cpp:418:18:std::string_view themis::node_view::base_name() const	16	static
+<checkout>/src/device_tree.cpp:423:18:std::string_view themis::node_view::unit_address() const	16	static
+<checkout>/src/device_tree.cpp:429:19:themis::result<themis::node_view> themis::node_view::first_child() const	88	static
+<checkout>/src/device_tree.cpp:447:19:themis::result<themis::node_view> themis::node_view::next_sibling() const	96	static
+<checkout>/src/device_tree.cpp:465:19:themis::result<themis::node_view> themis::node_view::next_node() const	88	static
+<checkout>/src/device_tree.cpp:481:19:themis::result<themis::node_view> themis::node_view::parent() const	8	static
+<checkout>/src/device_tree.cpp:505:23:themis::result<themis::property_view> themis::node_view::property_at(std::size_t) const	80	static
+<checkout>/src/device_tree.cpp:640:25:themis::result<themis::register_region> themis::device_tree::reservation(std::size_t) const	32	static
+<checkout>/src/device_tree.cpp:655:15:uint32_t themis::device_tree::boot_cpu_id() const	0	static
+<checkout>/src/device_tree.cpp:659:14:themis::result<bool> themis::property_view::boolean() const	8	static
+<checkout>/src/device_tree.cpp:665:21:themis::result<unsigned int> themis::property_view::cell_count() const	0	static
+<checkout>/src/device_tree.cpp:673:23:themis::result<long unsigned int> themis::property_view::cell(std::size_t) const	24	static
+<checkout>/src/device_tree.cpp:787:23:themis::result<long long unsigned int> themis::{anonymous}::number(const themis::property_view&, std::size_t, uint32_t)	32	static
+<checkout>/src/device_tree.cpp:682:23:themis::result<long unsigned int> themis::property_view::u32() const	8	static
+<checkout>/src/device_tree.cpp:690:23:themis::result<long long unsigned int> themis::property_view::u64() const	8	static
+<checkout>/src/device_tree.cpp:698:21:themis::result<unsigned int> themis::property_view::string_count() const	4	static
+<checkout>/src/device_tree.cpp:714:26:themis::result<std::basic_string_view<char> > themis::property_view::string_at(std::size_t) const	24	static
+<checkout>/src/device_tree.cpp:731:26:themis::result<std::basic_string_view<char> > themis::property_view::string() const	24	static
+<toolchain>/arm-none-eabi/include/c++/12.3.1/string_view:133:7:constexpr std::basic_string_view<_CharT, _Traits>::basic_string_view(const _CharT*) [with _CharT = char; _Traits = std::char_traits<char>]	16	static
+<toolchain>/arm-none-eabi/include/c++/12.3.1/string_view:317:7:constexpr int std::basic_string_view<_CharT, _Traits>::compare(std::basic_string_view<_CharT, _Traits>) const [with _CharT = char; _Traits = std::char_traits<char>]	24	static
+<toolchain>/arm-none-eabi/include/c++/12.3.1/string_view:540:5:constexpr bool std::operator==(basic_string_view<_CharT, _Traits>, basic_string_view<_CharT, _Traits>) [with _CharT = char; _Traits = char_traits<char>]	24	static
+<checkout>/src/device_tree.cpp:740:14:themis::result<bool> themis::property_view::contains_string(std::string_view) const	56	static
+<checkout>/src/device_tree.cpp:527:23:themis::result<themis::property_view> themis::node_view::property(std::string_view) const	96	static
+<checkout>/src/device_tree.cpp:603:19:themis::result<themis::node_view> themis::device_tree::resolve_phandle(uint32_t) const	136	static
+<checkout>/src/device_tree.cpp:755:14:themis::result<bool> themis::node_view::compatible(std::string_view) const	56	static
+<checkout>/src/device_tree.cpp:620:19:themis::result<themis::node_view> themis::device_tree::find_compatible(std::string_view, std::size_t) const	104	static
+<checkout>/src/device_tree.cpp:803:23:themis::result<long unsigned int> themis::node_view::address_cells() const	56	static
+<checkout>/src/device_tree.cpp:911:28:themis::result<themis::provider_reference> themis::node_view::reference(std::string_view, std::string_view, std::size_t) const	264	static
+<checkout>/src/device_tree.cpp:947:28:themis::result<themis::provider_reference> themis::node_view::clock(std::size_t) const	56	static
+<checkout>/src/device_tree.cpp:951:28:themis::result<themis::provider_reference> themis::node_view::gpio(std::string_view, std::size_t) const	56	static
+<checkout>/src/device_tree.cpp:956:28:themis::result<themis::provider_reference> themis::node_view::dma(std::size_t) const	56	static
+<checkout>/src/device_tree.cpp:960:28:themis::result<themis::provider_reference> themis::node_view::interrupt(std::size_t) const	256	static
+<checkout>/src/device_tree.cpp:807:23:themis::result<long unsigned int> themis::node_view::size_cells() const	56	static
+<checkout>/src/device_tree.cpp:811:25:themis::result<themis::register_region> themis::node_view::reg(std::size_t) const	160	static
+<checkout>/src/device_tree.cpp:840:25:themis::result<themis::register_region> themis::node_view::translated_reg(std::size_t) const	304	static
+<toolchain>/arm-none-eabi/include/c++/12.3.1/string_view:546:5:constexpr bool std::operator==(basic_string_view<_CharT, _Traits>, __type_identity_t<basic_string_view<_CharT, _Traits> >) [with _CharT = char; _Traits = char_traits<char>]	24	static
+<checkout>/src/device_tree.cpp:201:21:static themis::result<themis::device_tree> themis::device_tree::parse(std::span<const unsigned char>, themis::validation_limits)	624	static
+<checkout>/src/device_tree.cpp:548:19:themis::result<themis::node_view> themis::device_tree::find(std::string_view) const	216	static
+<checkout>/src/device_tree.cpp:588:19:themis::result<themis::node_view> themis::device_tree::alias(std::string_view) const	112	static
+<checkout>/src/device_tree.cpp:762:14:themis::result<bool> themis::node_view::available() const	104	static
