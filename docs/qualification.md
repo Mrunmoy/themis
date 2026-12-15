@@ -49,7 +49,7 @@ gzip metadata, plus SHA-256 and commit provenance. Archive extraction/build and
 private remote CI are checked at release preparation; see the final commit's run
 results and `docs/release.md` for reproduction.
 
-## Physical qualification
+## Baseline (ed18dad) physical qualification
 
 All five priority platforms passed 220 checks with zero failures. This is actual
 standalone RAM execution with embedded DTBs, not an OS or emulator result.

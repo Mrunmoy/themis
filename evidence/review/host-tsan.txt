@@ -1,2 +1,3 @@
 Themis API, historical traversal, truncation and concurrency checks PASS
 interrupt-parent graph and property-string subset regressions PASS
+address extent and node-name regressions PASS

@@ -15,7 +15,7 @@ for profile in a.profiles:
  run(['cmake','--build',b]);run(['cmake','--install',b,'--prefix',prefix])
  # A separate CMake consumer resolves only the installed package.
  run(['cmake','-S',root/'tests/hardware','-B',b/'consumer','-G','Ninja','-DCMAKE_TOOLCHAIN_FILE='+str(root/'cmake/arm-none-eabi.cmake'),'-DCMAKE_PREFIX_PATH='+str(prefix),'-DCMAKE_CXX_FLAGS='+' '.join(flags),'-DCMAKE_ASM_FLAGS='+' '.join(flags),'-DARTIFACTS='+str(b),'-DARCH='+('a' if cpu=='cortex-a9' else 'm')])
- for source,symbol in [(root/'tests/fixture.dts','fixture'),(root/'examples/boards'/f'{board}.dts','board')]:
+ for source,symbol in [(root/'tests/fixture.dts','fixture'),(root/'examples/boards'/f'{board}.dts','board'),(root/'tests/extents.dts','extents')]:
   run(['python3',root/'tools/themis.py','compile',source,'-o',b/f'{symbol}.dtb','--inspector',root/'build/native/themis-inspect'])
   run(['python3',root/'tools/themis.py','embed',b/f'{symbol}.dtb','-o',b/f'{symbol}.hpp','--symbol',symbol+'_dtb','--inspector',root/'build/native/themis-inspect'])
  run(['dtc','-f','-Wno-interrupts_property','-I','dts','-O','dtb','-o',b/'review.dtb',root/'tests/review.dts'])

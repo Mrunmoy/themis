@@ -95,3 +95,15 @@ layout and API signatures are unchanged. Name scanning now consumes validation
 work before each byte read; payload and padding costs are charged before use.
 The budget measures charged scan work, not wall-clock time or exact instructions.
 See review-resolution.md for scaling measurements and input-cap recommendations.
+
+## Second independent review corrections
+
+Use a single subtraction-based last-byte extent predicate for reservations, reg,
+identity and nonempty ranges, including child and parent widths and the root.
+Zero-length extents require a representable address; a zero-cell address space
+has maximum address zero. Nonempty extents may end at UINT64_MAX. Node base names
+start with ASCII letters. Interrupt domains without a controller/map are malformed;
+zero interrupt cells are malformed on both convenience paths. Generic provider
+references retain zero-cell support. No public signatures or view state change.
+Tests precede these corrections; expand fuzz entry points and generated CI seeds,
+archive-compatible hygiene, and loaded-ELF traceability before requalification.

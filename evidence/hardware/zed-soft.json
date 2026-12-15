@@ -1,0 +1,16 @@
+{
+  "magic": 1414024531,
+  "checks": 264,
+  "failures": 0,
+  "parse_cycles": 6169765,
+  "query_cycles": 2741691,
+  "stack_bytes": 1816,
+  "tree_bytes": 28,
+  "node_bytes": 32,
+  "property_bytes": 16,
+  "fixture_bytes": 1310,
+  "board_bytes": 514,
+  "loaded_elf_sha256": "2e3d35b5145c87602b833fd64ef8b897231291de277534424ba8d8f010c6dbe1",
+  "profile": "zed-soft",
+  "probe": "210248452198"
+}

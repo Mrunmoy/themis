@@ -23,7 +23,7 @@ manual and is never silently inferred from CI. Host ASan non-PIE/LSan-disabled
 and TSan ASLR workarounds used on the development machine are environment-specific;
 standard CI should use its native sanitizer configuration.
 
-For the reviewed candidate, use `docs/review-resolution.md` as the current report.
-The original report and evidence are explicitly marked as the ed18dad baseline.
+For the reviewed candidate, use `docs/review-closure.md` as the current report.
+The ed18dad and 4aa4074 reports and evidence are explicitly historical.
 Disconnected hardware must remain pending in the verification ledger; a prior
 binary's pass is not a substitute for final-revision qualification.

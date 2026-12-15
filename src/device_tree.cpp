@@ -30,9 +30,16 @@ bool overlaps(std::uint64_t a, std::uint64_t an, std::uint64_t b, std::uint64_t 
 {
     return an && bn && (a <= b ? b - a < an : a - b < bn);
 }
-bool add_ok(std::uint64_t a, std::uint64_t b) noexcept
+std::uint64_t address_maximum(std::uint32_t cells) noexcept
 {
-    return b <= std::numeric_limits<std::uint64_t>::max() - a;
+    return cells == 0   ? std::uint64_t{0}
+           : cells == 1 ? std::uint64_t{0xffffffffU}
+                        : std::numeric_limits<std::uint64_t>::max();
+}
+bool extent_fits(std::uint64_t address, std::uint64_t size,
+                 std::uint64_t maximum = std::numeric_limits<std::uint64_t>::max()) noexcept
+{
+    return address <= maximum && (!size || size - 1 <= maximum - address);
 }
 std::string_view slice(std::string_view s, std::size_t first,
                        std::size_t count = std::string_view::npos) noexcept
@@ -50,6 +57,9 @@ bool name_char(char c, bool property) noexcept
 bool valid_name(std::string_view s, bool property) noexcept
 {
     if (s.empty())
+        return false;
+    if (!property &&
+        !((s.front() >= 'a' && s.front() <= 'z') || (s.front() >= 'A' && s.front() <= 'Z')))
         return false;
     const auto at = s.find('@');
     const auto base = property ? s : slice(s, 0, at);
@@ -262,7 +272,7 @@ result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
             overlaps(pos, 16, tree.m_strings, tree.m_strings_size))
             return {{}, error::malformed};
         const auto addr = be64(bytes.data() + pos), size = be64(bytes.data() + pos + 8);
-        if (!add_ok(addr, size))
+        if (!extent_fits(addr, size))
             return {{}, error::overflow};
         if (!addr && !size)
             break;
@@ -847,7 +857,7 @@ result<register_region> node_view::reg(std::size_t index) const noexcept
          size = number(p.value, index * width + a.value, s.value);
     if (!addr || !size)
         return {{}, error::malformed};
-    if (!add_ok(addr.value, size.value))
+    if (!extent_fits(addr.value, size.value, address_maximum(a.value)))
         return {{}, error::overflow};
     return {{addr.value, size.value}, error::ok};
 }
@@ -863,7 +873,16 @@ result<register_region> node_view::translated_reg(std::size_t index) const noexc
         if (!up)
         {
             if (up.status == error::not_found)
+            {
+                auto cells = bus.value.address_cells();
+                if (!cells)
+                    return {{}, cells.status};
+                if (cells.value > 2)
+                    return {{}, error::unsupported};
+                if (!extent_fits(r.value.address, r.value.size, address_maximum(cells.value)))
+                    return {{}, error::overflow};
                 return r;
+            }
             return {{}, up.status};
         }
         auto simple = bus.value.compatible("simple-bus");
@@ -883,11 +902,7 @@ result<register_region> node_view::translated_reg(std::size_t index) const noexc
             return {{}, count.status};
         if (!count.value)
         {
-            const auto maximum = p.value == 0   ? std::uint64_t{0}
-                                 : p.value == 1 ? std::uint64_t{0xffffffffU}
-                                                : std::numeric_limits<std::uint64_t>::max();
-            if (r.value.address > maximum ||
-                (r.value.size && r.value.size - 1 > maximum - r.value.address))
+            if (!extent_fits(r.value.address, r.value.size, address_maximum(p.value)))
                 return {{}, error::overflow};
             bus = up;
             continue;
@@ -904,7 +919,8 @@ result<register_region> node_view::translated_reg(std::size_t index) const noexc
                        size = number(ranges.value, off + a.value + p.value, s.value);
             if (!child || !host || !size)
                 return {{}, error::malformed};
-            if (!add_ok(child.value, size.value) || !add_ok(host.value, size.value))
+            if (!extent_fits(child.value, size.value, address_maximum(a.value)) ||
+                !extent_fits(host.value, size.value, address_maximum(p.value)))
                 return {{}, error::overflow};
             if (r.value.address >= child.value && r.value.address - child.value < size.value &&
                 r.value.size <= size.value - (r.value.address - child.value))
@@ -913,6 +929,8 @@ result<register_region> node_view::translated_reg(std::size_t index) const noexc
                     return {{}, error::ambiguous};
                 matched = true;
                 translated = {host.value + (r.value.address - child.value), r.value.size};
+                if (!extent_fits(translated.address, translated.size, address_maximum(p.value)))
+                    return {{}, error::overflow};
             }
         }
         if (!matched)
@@ -982,8 +1000,8 @@ result<provider_reference> node_view::interrupt(std::size_t index) const noexcep
         if (ref.value.provider.property("interrupt-map"))
             return {{}, error::unsupported};
         auto controller = ref.value.provider.property("interrupt-controller");
-        if (!controller)
-            return {{}, error::unsupported};
+        if (!controller || ref.value.arguments.bytes().empty())
+            return {{}, error::malformed};
         if (!controller.value.boolean())
             return {{}, error::malformed};
         return ref;
@@ -1035,7 +1053,7 @@ result<provider_reference> node_view::interrupt(std::size_t index) const noexcep
         return {{}, error::unsupported};
     auto controller = provider.value.property("interrupt-controller");
     if (!controller)
-        return {{}, error::unsupported};
+        return {{}, error::malformed};
     if (!controller.value.boolean())
         return {{}, error::malformed};
     auto cp = provider.value.property("#interrupt-cells");

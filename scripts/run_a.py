@@ -6,12 +6,14 @@ Uses initialized DDR and a scratch range bounded by stack_top at 0x10000000.
 Restarts the verified pre-existing DDR image at 0x00100000 after the test.
 No reset, storage, clock, native USB or peripheral-driver operation.
 """
+import hashlib
 import argparse,pathlib,json,subprocess,struct
 root=pathlib.Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('profile',choices=['pynq-soft','zed-soft']);p.add_argument('--openocd',default='openocd');a=p.parse_args()
 b=root/'build'/a.profile;m=json.loads((b/'image.json').read_text());out=root/'evidence/hardware';out.mkdir(parents=True,exist_ok=True)
 if m['base']!=0x10000000:raise SystemExit('Rebuild with approved scratch base 0x10000000')
 serial,pid=('1234-tul','0x6010') if a.profile=='pynq-soft' else ('210248452198','0x6014')
+elf_sha256=hashlib.sha256((b/'consumer/qualification').read_bytes()).hexdigest()
 backup=b/'ram-backup.bin';result=out/(a.profile+'-report.bin')
 if result.exists():result.unlink()
 script=f'''adapter driver ftdi
@@ -76,7 +78,8 @@ shutdown
 '''
 (b/'run.cfg').write_text(script)
 r=subprocess.run([a.openocd,'-f',str(b/'run.cfg')],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=60)
-(out/(a.profile+'.log')).write_text(r.stdout);print(r.stdout)
+log='LOADED_ELF_SHA256 '+elf_sha256+'\n'+r.stdout
+(out/(a.profile+'.log')).write_text(log);print(log)
 if r.returncode or not result.exists() or 'CLEANUP_OK' not in r.stdout:raise SystemExit('Qualification failed; inspect cleanup')
-keys=['magic','checks','failures','parse_cycles','query_cycles','stack_bytes','tree_bytes','node_bytes','property_bytes','fixture_bytes','board_bytes'];data=dict(zip(keys,struct.unpack('<11I',result.read_bytes())));data.update(profile=a.profile,probe=serial);(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
+keys=['magic','checks','failures','parse_cycles','query_cycles','stack_bytes','tree_bytes','node_bytes','property_bytes','fixture_bytes','board_bytes'];data=dict(zip(keys,struct.unpack('<11I',result.read_bytes())));data.update(loaded_elf_sha256=elf_sha256,profile=a.profile,probe=serial);(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
 if data['magic']!=0x54484d53 or data['failures'] or not data['parse_cycles'] or not data['query_cycles']:raise SystemExit('Qualification report failed')

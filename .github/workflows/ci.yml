@@ -9,6 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y ninja-build device-tree-compiler
+      - run: python3 tests/check_hygiene.py
       - run: scripts/build.sh -DCMAKE_CXX_COMPILER=${{ matrix.compiler }}
       - run: cmake -S . -B build/sanitize -G Ninja -DCMAKE_CXX_COMPILER=${{ matrix.compiler }} -DTHEMIS_SANITIZE=ON && cmake --build build/sanitize && ctest --test-dir build/sanitize --output-on-failure
   cross:
@@ -21,5 +22,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y device-tree-compiler
+      - run: python3 tests/make_fuzz_corpus.py build/corpus
       - run: cmake -S . -B build/fuzz -DCMAKE_CXX_COMPILER=clang++ -DTHEMIS_BUILD_TESTS=OFF -DTHEMIS_BUILD_TOOLS=OFF -DTHEMIS_FUZZ=ON && cmake --build build/fuzz
-      - run: mkdir -p build/corpus && cp tests/historical/board.dtb build/corpus/ && build/fuzz/themis_fuzz build/corpus -max_total_time=30 -max_len=65536 -timeout=3
+      - run: build/fuzz/themis_fuzz build/corpus -max_total_time=30 -max_len=65536 -timeout=3

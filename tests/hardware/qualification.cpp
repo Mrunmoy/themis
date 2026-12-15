@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
+#include "../extent_checks.hpp"
 #include "board.hpp"
+#include "extents.hpp"
 #include "fixture.hpp"
 #include "review.hpp"
 #include "themis/device_tree.hpp"
@@ -77,6 +79,9 @@ extern "C" void run_qualification()
     auto strings = reviewed.value.find("/strings").value;
     check(strings.property("non-ascii").value.string().status == themis::error::malformed);
     check(strings.property("empty").value.string().value.empty());
+    check_extents(themis_assets::extents_dtb, check);
+    for (auto path : {"/noctl-user", "/noctl-extended", "/zero-user", "/zero-extended"})
+        check(reviewed.value.find(path).value.interrupt().status == themis::error::malformed);
     const auto before = cycles();
     for (int i = 0; i < 100; ++i)
         check(tree.find("/soc/serial@100").value.translated_reg().value.address == 0x40000100);

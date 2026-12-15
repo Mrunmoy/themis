@@ -1,3 +1,4 @@
+LOADED_ELF_SHA256 fddb771a16c52d0a5800ac11cc311563514c6363f26666896edf7cbd170e9151
 Open On-Chip Debugger 0.12.0
 Licensed under GNU GPL v2
 For bug reports, read
@@ -25,11 +26,11 @@ xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
 [stm32h7x.cpu0] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
 [stm32h7x.cpu0] halted due to debug-request, current mode: Thread
-xPSR: 0x21000000 pc: 0x240007c6 msp: 0x24007ca0
+xPSR: 0x21000000 pc: 0x240009ca msp: 0x24008760
 REPORT
-0x54484d53 0xf2 0x0 0x8ff81 0x3e096 0x610 0x1c 0x20 0x10 0x51e 0x206
-32512 bytes written at address 0x24000000
-downloaded 32512 bytes in 4.876112s (6.511 KiB/s)
+0x54484d53 0x108 0x0 0x692c6 0x29281 0x720 0x1c 0x20 0x10 0x51e 0x206
+35272 bytes written at address 0x24000000
+downloaded 35272 bytes in 5.310108s (6.487 KiB/s)
 
 [stm32h7x.cpu0] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980

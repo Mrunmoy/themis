@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<checkout>/tests/test_hygiene.py", line 15, in <module>
+    run(True)
+  File "<checkout>/tests/test_hygiene.py", line 14, in run
+    assert (p.returncode == 0) == expected, p.stdout + p.stderr
+AssertionError: fatal: not a git repository (or any of the parent directories): .git
+Traceback (most recent call last):
+  File "<temporary>/tests/check_hygiene.py", line 7, in <module>
+    files=subprocess.check_output(['git','-C',str(root),'ls-files'],text=True).splitlines()
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', '<temporary>', 'ls-files']' returned non-zero exit status 128.

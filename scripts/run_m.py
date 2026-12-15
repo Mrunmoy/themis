@@ -4,12 +4,14 @@
 """Explicitly selected lab probes; RAM backup/restore, no flash programming.
 Requires exclusive probe ownership. Reset interrupts the existing firmware.
 """
+import hashlib
 import argparse,json,pathlib,subprocess,struct
 root=pathlib.Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('profile',choices=['f207','f407-soft','f407-hard','h743-soft','h743-hard']);p.add_argument('--openocd',default='openocd');p.add_argument('--scripts');a=p.parse_args()
 b=root/'build'/a.profile;m=json.loads((b/'image.json').read_text());out=root/'evidence/hardware';out.mkdir(parents=True,exist_ok=True)
 board=a.profile.split('-')[0]
 serial,interface,target,expected,idaddr={'f207':('69656876','jlink','stm32f2x',0x411,0xe0042000),'f407':('0552','cmsis-dap','stm32f4x',0x413,0xe0042000),'h743':('1029','cmsis-dap','stm32h7x',0x450,0x5c001000)}[board]
+elf_sha256=hashlib.sha256((b/'consumer/qualification').read_bytes()).hexdigest()
 backup=b/'ram-backup.bin';result=out/(a.profile+'-report.bin')
 for path in [backup,result]:
  if path.exists():path.unlink()
@@ -65,7 +67,8 @@ shutdown
 command=[a.openocd,'-f',f'interface/{interface}.cfg','-c',f'adapter serial {serial}; transport select swd; adapter speed 1000','-f',f'target/{target}.cfg','-f',str(b/'run.cfg')]
 if a.scripts: command[1:1]=['-s',a.scripts]
 r=subprocess.run(command,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=90)
-(out/(a.profile+'.log')).write_text(r.stdout);print(r.stdout)
+log='LOADED_ELF_SHA256 '+elf_sha256+'\n'+r.stdout
+(out/(a.profile+'.log')).write_text(log);print(log)
 if r.returncode or not result.exists() or 'CLEANUP_OK' not in r.stdout:raise SystemExit('Qualification failed; inspect cleanup in log')
-values=struct.unpack('<11I',result.read_bytes());keys=['magic','checks','failures','parse_cycles','query_cycles','stack_bytes','tree_bytes','node_bytes','property_bytes','fixture_bytes','board_bytes'];data=dict(zip(keys,values));data.update(profile=a.profile,probe=serial,identity_expected=hex(expected));(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
+values=struct.unpack('<11I',result.read_bytes());keys=['magic','checks','failures','parse_cycles','query_cycles','stack_bytes','tree_bytes','node_bytes','property_bytes','fixture_bytes','board_bytes'];data=dict(zip(keys,values));data.update(loaded_elf_sha256=elf_sha256,profile=a.profile,probe=serial,identity_expected=hex(expected));(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
 if data['magic']!=0x54484d53 or data['failures'] or not data['parse_cycles'] or not data['query_cycles']:raise SystemExit('Qualification report failed')

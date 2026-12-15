@@ -1,0 +1,16 @@
+{
+  "magic": 1414024531,
+  "checks": 242,
+  "failures": 0,
+  "parse_cycles": 589697,
+  "query_cycles": 254102,
+  "stack_bytes": 1552,
+  "tree_bytes": 28,
+  "node_bytes": 32,
+  "property_bytes": 16,
+  "fixture_bytes": 1310,
+  "board_bytes": 518,
+  "profile": "h743-soft",
+  "probe": "1029",
+  "identity_expected": "0x450"
+}

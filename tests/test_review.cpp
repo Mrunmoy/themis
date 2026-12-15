@@ -47,8 +47,12 @@ int main(int argc, char** argv)
         CHECK(irq(path).status == themis::error::unsupported);
     for (auto path :
          {"/dangling", "/invalid-parent", "/null-parent", "/reserved-parent", "/short-args",
-          "/bad-controller-user", "/bad-extended", "/no-cells-user", "/cyclic", "/self", "/absent"})
+          "/noctl-user", "/noctl-extended", "/zero-user", "/zero-extended", "/bad-controller-user",
+          "/bad-extended", "/no-cells-user", "/cyclic", "/self", "/absent"})
         CHECK(irq(path).status == themis::error::malformed);
+    auto zeroReference =
+        tree.find("/zero-extended").value.reference("interrupts-extended", "#interrupt-cells");
+    CHECK(zeroReference && zeroReference.value.arguments.bytes().empty());
     auto malformedExtended = b;
     auto ep = tree.find("/extended").value.property("interrupts-extended").value.bytes();
     auto epOffset = static_cast<std::size_t>(ep.data() - b.data());

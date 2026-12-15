@@ -1,0 +1,34 @@
+Internal ctest changing into directory: <checkout>/build/native
+Test project <checkout>/build/native
+    Start  8: review_regressions
+1/2 Test  #8: review_regressions ...............Subprocess aborted***Exception:   0.10 sec
+52: irq(path).status == themis::error::malformed
+
+    Start 10: extent_regressions
+2/2 Test #10: extent_regressions ...............***Failed    0.00 sec
+extent/name check 4 failed
+extent/name check 6 failed
+extent/name check 11 failed
+extent/name check 12 failed
+extent/name check 15 failed
+extent/name check 16 failed
+extent/name check 17 failed
+extent/name check 19 failed
+extent/name check 20 failed
+extent/name check 21 failed
+extent/name check 22 failed
+extent/name check 23 failed
+extent/name check 24 failed
+extent/name check 25 failed
+extent/name check 31 failed
+extent/name check 34 failed
+
+
+0% tests passed, 2 tests failed out of 2
+
+Total Test time (real) =   0.11 sec
+
+The following tests FAILED:
+	  8 - review_regressions (Subprocess aborted)
+	 10 - extent_regressions (Failed)
+Errors while running CTest

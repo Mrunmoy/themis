@@ -40,4 +40,10 @@
  self: self { phandle = <10>; interrupt-parent = <&self>; interrupts = <1>; };
  absent { interrupts = <1>; };
  strings { empty = ""; list = "alpha", "", "beta"; controls = [09 0a 00]; non-ascii = [c3 a9 00]; unterminated = [61 62]; };
+ noctl: noctl { phandle = <11>; #interrupt-cells = <1>; };
+ noctl-user { interrupt-parent = <&noctl>; interrupts = <1>; };
+ noctl-extended { interrupts-extended = <&noctl 1>; };
+ zeroc: zeroc { phandle = <12>; interrupt-controller; #interrupt-cells = <0>; };
+ zero-user { interrupt-parent = <&zeroc>; interrupts; };
+ zero-extended { interrupts-extended = <&zeroc>; };
 };

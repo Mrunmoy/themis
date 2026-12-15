@@ -1,0 +1,34 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
+/dts-v1/;
+/memreserve/ 0x1000 0x1000;
+/ {
+ #address-cells = <2>; #size-cells = <2>;
+ top { reg = <0xffffffff 0xfffff000 0 0x1000>; };
+ past { reg = <0xffffffff 0xfffff000 0 0x1001>; };
+ empty { reg = <0xffffffff 0xffffffff 0 0>; };
+ wide { compatible = "simple-bus"; #address-cells = <2>; #size-cells = <2>;
+  ranges = <0 0 0xffffffff 0xfffff000 0 0x1000>;
+  exact { reg = <0 0 0 0x1000>; };
+ };
+ child-over { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>;
+  ranges = <0xfffff000 0 0 0x2000>;
+  dev { reg = <0xfffff000 0x1000>; };
+ };
+ narrow { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>; ranges;
+  exact { reg = <0xfffff000 0x1000>; };
+  past { reg = <0xfffff000 0x1001>; };
+  mapped { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>;
+   ranges = <0 0xfffff000 0x2000>; dev { reg = <0x1000 0x1000>; };
+  };
+  boundary { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>;
+   ranges = <0 0xfffff000 0x1000>; dev { reg = <0 0x1000>; };
+  };
+  identity { compatible = "simple-bus"; #address-cells = <2>; #size-cells = <1>; ranges;
+   dev { reg = <1 0 1>; };
+  };
+ };
+ zero { compatible = "simple-bus"; #address-cells = <0>; #size-cells = <1>; ranges;
+  exact { reg = <1>; }; past { reg = <2>; }; empty { reg = <0>; };
+ };
+};

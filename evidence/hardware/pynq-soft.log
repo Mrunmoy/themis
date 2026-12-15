@@ -1,3 +1,4 @@
+LOADED_ELF_SHA256 f30889f49da38cd719633b5b49884f74951c257a167e5cd8474f2f85a9245739
 Open On-Chip Debugger 0.12.0
 Licensed under GNU GPL v2
 For bug reports, read
@@ -15,16 +16,16 @@ target halted in ARM state due to debug-request, current mode: Supervisor
 cpsr: 0x60000193 pc: 0xffffff34
 MMU: disabled, D-Cache: disabled, I-Cache: disabled
 Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
-target halted in ARM state due to debug-request, current mode: System
-cpsr: 0x8000011f pc: 0x0016cc6c
+target halted in Thumb state due to debug-request, current mode: System
+cpsr: 0x2000013f pc: 0x0015ca40
 MMU: enabled, D-Cache: enabled, I-Cache: enabled
 target halted in ARM state due to debug-request, current mode: System
-cpsr: 0x8000009f pc: 0x100009fc
+cpsr: 0x8000009f pc: 0x10000cb0
 MMU: disabled, D-Cache: disabled, I-Cache: disabled
 REPORT
-0x54484d53 0xf2 0x0 0x65d415 0x2bdba7 0x608 0x1c 0x20 0x10 0x51e 0x1fe
-39072 bytes written at address 0x10000000
-downloaded 39072 bytes in 1.241591s (30.732 KiB/s)
+0x54484d53 0x108 0x0 0x6132d9 0x2b7fcc 0x718 0x1c 0x20 0x10 0x51e 0x1fe
+42240 bytes written at address 0x10000000
+downloaded 42240 bytes in 1.343187s (30.711 KiB/s)
 
 CLEANUP_OK
 shutdown command invoked

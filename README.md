@@ -53,7 +53,7 @@ No mandatory YAML, HAL generation or proprietary DTS compiler exists.
 - [API and lifetime contract](docs/api.md)
 - [Design](docs/design.md)
 - [Capabilities and limits](docs/capabilities.md)
-- [Final review and qualification report](docs/review-resolution.md)
+- [Final review and qualification report](docs/review-closure.md)
 - [Historical provenance](docs/provenance.md)
 - [Standards and hardware references](reference/README.md)
 

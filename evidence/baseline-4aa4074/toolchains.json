@@ -1,0 +1,7 @@
+{
+  "arm-none-eabi-g++": "arm-none-eabi-g++ (Arm GNU Toolchain 12.3.Rel1 (Build arm-12.35)) 12.3.1 20230626",
+  "g++": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0",
+  "clang++": "Ubuntu clang version 14.0.0-1ubuntu1.1",
+  "cmake": "cmake version 3.22.1",
+  "dtc": "Version: DTC 1.7.0"
+}

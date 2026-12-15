@@ -1,3 +1,4 @@
+LOADED_ELF_SHA256 11932286b871744de5bacceecdfb63ffe1c200dbd7b00479d806a1d745d0c930
 Open On-Chip Debugger 0.12.0
 Licensed under GNU GPL v2
 For bug reports, read
@@ -6,22 +7,22 @@ adapter speed: 1000 kHz
 
 Info : J-Link V9 compiled May  7 2021 16:26:12
 Info : Hardware version: 9.60
-Info : VTarget = 3.319 V
+Info : VTarget = 3.327 V
 Info : clock speed 1000 kHz
 Info : SWD DPIDR 0x2ba01477
 Info : [stm32f2x.cpu] Cortex-M3 r2p0 processor detected
 Info : [stm32f2x.cpu] target has 6 breakpoints, 4 watchpoints
 Info : gdb port disabled
-[stm32f2x.cpu] halted due to debug-request, current mode: Handler PendSV
-xPSR: 0x8100000e pc: 0x08000d0e msp: 0x20005aa8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x81000000 pc: 0x08000268 psp: 0x200007f0
 [stm32f2x.cpu] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x080010c8 msp: 0x20005b00
 [stm32f2x.cpu] halted due to debug-request, current mode: Thread
-xPSR: 0x21000000 pc: 0x200007c6 msp: 0x20007ca0
+xPSR: 0x21000000 pc: 0x200009cc msp: 0x20008760
 REPORT
-0x54484d53 0xf2 0x0 0x71410 0x30fc5 0x610 0x1c 0x20 0x10 0x51e 0x206
-32512 bytes written at address 0x20000000
-downloaded 32512 bytes in 4.779727s (6.643 KiB/s)
+0x54484d53 0x108 0x0 0x71531 0x318c6 0x720 0x1c 0x20 0x10 0x51e 0x206
+35272 bytes written at address 0x20000000
+downloaded 35272 bytes in 5.182402s (6.647 KiB/s)
 
 CLEANUP_OK
 shutdown command invoked

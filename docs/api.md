@@ -102,3 +102,21 @@ and empty entries within a generic string list are accepted; a zero-byte payload
 is not a terminated string. Compatible additionally requires nonempty entries.
 Parse applies this subset to compatible/model/status/device_type; other payloads
 remain opaque, and bytes() exposes non-ASCII/binary data unchanged.
+
+## Address extents and names
+
+Reg and ranges support numeric 0-, 1- and 2-cell addresses (maximum 0,
+UINT32_MAX and UINT64_MAX respectively). Reservations use the 64-bit maximum.
+Every nonempty extent must have a representable last byte, checked by subtraction
+without forming an exclusive end. Ending exactly at UINT64_MAX is valid. Empty
+extents still require a representable address. Range child/host extents and each
+translated region, including identity mappings and the root, obey this rule;
+violations return overflow. Unsupported widths remain unsupported.
+Node base names start with an ASCII letter under DTSpec v0.4 §2.2.1; the unnamed
+root is exempt and property-name rules are unchanged.
+
+Interrupt domains with cells but neither a controller marker nor interrupt-map
+are malformed. Both interrupt convenience paths reject zero interrupt cells as
+malformed: there is no supported zero-cell interrupt specifier. Interrupt-map
+routing remains unsupported. Generic reference() still supports zero argument
+cells for other bindings; no public signature or view layout changed.

@@ -1,3 +1,7 @@
+> Historical results for candidate `4aa407440f37402406129a320825c2bbcbfeaa08`.
+> Superseded by [second review closure](review-closure.md); evidence is archived in
+> `evidence/baseline-4aa4074/`. None of these physical results qualify changed code.
+
 # Independent review resolution — Themis v0.1.0
 
 Reviewed baseline: `ed18dade2a5ac9e6cad251d34788e6b8dc8b048e`.
@@ -124,7 +128,7 @@ runtime overlays remain unsupported. Hard-float profiles are linked, not separat
 physical floating-point workloads. Independent review and explicit approval remain
 required before release.
 
-### Current physical results
+### Historical physical results (4aa4074)
 
 | Target | Checks | Parse cycles | Mean path+translation cycles | Stack high-water |
 |---|---:|---:|---:|---:|

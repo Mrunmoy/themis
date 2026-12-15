@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
 #include "themis/device_tree.hpp"
+
+#include <cstdlib>
 extern "C" int LLVMFuzzerTestOneInput(const std::uint8_t* data, std::size_t size)
 {
     themis::validation_limits limits;
@@ -11,11 +13,38 @@ extern "C" int LLVMFuzzerTestOneInput(const std::uint8_t* data, std::size_t size
     auto tree = themis::device_tree::parse({data, size}, limits);
     if (!tree)
         return 0;
+    (void)tree.value.find("/");
+    (void)tree.value.find("/soc/serial@100");
+    (void)tree.value.find("/missing");
+    (void)tree.value.alias("serial0");
+    (void)tree.value.resolve_phandle(0);
+    (void)tree.value.resolve_phandle(0xffffffffU);
+    (void)tree.value.find_compatible("simple-bus");
+    (void)tree.value.find_compatible("missing", 1);
+    for (std::size_t i = 0; i <= size / 16; ++i)
+        if (!tree.value.reservation(i))
+            break;
     // Finite query work even for accepted adversarial trees.
     std::size_t nodes = 0;
-    for (auto n = tree.value.root(); n && nodes++ < 32; n = n.value.next_node())
+    for (auto n = tree.value.root(); n && nodes++ < limits.max_nodes; n = n.value.next_node())
     {
-        (void)n.value.parent();
+        auto parent = n.value.parent();
+        auto sibling = n.value.next_sibling();
+        if (sibling)
+        {
+            auto sibling_parent = sibling.value.parent();
+            if (!parent || !sibling_parent ||
+                parent.value.name().data() != sibling_parent.value.name().data())
+                std::abort();
+        }
+        (void)n.value.name();
+        (void)n.value.base_name();
+        (void)n.value.unit_address();
+        (void)n.value.address_cells();
+        (void)n.value.size_cells();
+        (void)n.value.reference("resets", "#reset-cells");
+        (void)n.value.reference("power-domains", "#power-domain-cells", 1);
+        (void)n.value.reference("interrupts-extended", "#interrupt-cells");
         (void)n.value.first_child();
         (void)n.value.next_sibling();
         (void)n.value.reg();
@@ -25,7 +54,7 @@ extern "C" int LLVMFuzzerTestOneInput(const std::uint8_t* data, std::size_t size
         (void)n.value.dma();
         (void)n.value.interrupt();
         (void)n.value.available();
-        for (std::size_t i = 0; i < 16; ++i)
+        for (std::size_t i = 0; i <= size / 12; ++i)
         {
             auto p = n.value.property_at(i);
             if (!p)
@@ -34,7 +63,20 @@ extern "C" int LLVMFuzzerTestOneInput(const std::uint8_t* data, std::size_t size
             (void)p.value.u64();
             (void)p.value.boolean();
             (void)p.value.cell(0);
-            (void)p.value.string();
+            auto string = p.value.string();
+            if (string)
+            {
+                (void)tree.value.find(string.value);
+                (void)tree.value.alias(string.value);
+                (void)tree.value.find_compatible(string.value);
+                (void)n.value.compatible(string.value);
+            }
+            auto cell = p.value.cell(0);
+            if (cell)
+                (void)tree.value.resolve_phandle(cell.value);
+            (void)p.value.contains_string("simple-bus");
+            (void)p.value.contains_string("");
+            (void)p.value.string_count();
             (void)p.value.string_at(1);
         }
     }

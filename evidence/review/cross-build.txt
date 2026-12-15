@@ -1,9 +1,10 @@
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/f207
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/f207/install/lib/libthemis.a
+-- Installing: <checkout>/build/f207/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/f207/install/include
 -- Up-to-date: <checkout>/build/f207/install/include/themis
 -- Up-to-date: <checkout>/build/f207/install/include/themis/device_tree.hpp
@@ -12,7 +13,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/f207/install/share/themis/LICENSE
--- Installing: <checkout>/build/f207/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/f207/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/f207/consumer
@@ -21,20 +22,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 518 bytes
 valid 518 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/f207/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  16079	      0	  16432	  32511	   7eff	<checkout>/build/f207/consumer/qualification
+  18835	      0	  16436	  35271	   89c7	<checkout>/build/f207/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/f407-soft
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/f407-soft/install/lib/libthemis.a
+-- Installing: <checkout>/build/f407-soft/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/f407-soft/install/include
 -- Up-to-date: <checkout>/build/f407-soft/install/include/themis
 -- Up-to-date: <checkout>/build/f407-soft/install/include/themis/device_tree.hpp
@@ -43,7 +82,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/f407-soft/install/share/themis/LICENSE
--- Installing: <checkout>/build/f407-soft/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/f407-soft/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/f407-soft/consumer
@@ -52,20 +91,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 518 bytes
 valid 518 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/f407-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  16079	      0	  16432	  32511	   7eff	<checkout>/build/f407-soft/consumer/qualification
+  18835	      0	  16436	  35271	   89c7	<checkout>/build/f407-soft/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/f407-hard
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/f407-hard/install/lib/libthemis.a
+-- Installing: <checkout>/build/f407-hard/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/f407-hard/install/include
 -- Up-to-date: <checkout>/build/f407-hard/install/include/themis
 -- Up-to-date: <checkout>/build/f407-hard/install/include/themis/device_tree.hpp
@@ -74,7 +151,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/f407-hard/install/share/themis/LICENSE
--- Installing: <checkout>/build/f407-hard/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/f407-hard/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/f407-hard/consumer
@@ -83,20 +160,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 518 bytes
 valid 518 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/f407-hard/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  16063	      0	  16432	  32495	   7eef	<checkout>/build/f407-hard/consumer/qualification
+  18827	      0	  16436	  35263	   89bf	<checkout>/build/f407-hard/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/h743-soft
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/h743-soft/install/lib/libthemis.a
+-- Installing: <checkout>/build/h743-soft/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/h743-soft/install/include
 -- Up-to-date: <checkout>/build/h743-soft/install/include/themis
 -- Up-to-date: <checkout>/build/h743-soft/install/include/themis/device_tree.hpp
@@ -105,7 +220,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/h743-soft/install/share/themis/LICENSE
--- Installing: <checkout>/build/h743-soft/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/h743-soft/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/h743-soft/consumer
@@ -114,20 +229,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 518 bytes
 valid 518 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/h743-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  16079	      0	  16432	  32511	   7eff	<checkout>/build/h743-soft/consumer/qualification
+  18835	      0	  16436	  35271	   89c7	<checkout>/build/h743-soft/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/h743-hard
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/h743-hard/install/lib/libthemis.a
+-- Installing: <checkout>/build/h743-hard/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/h743-hard/install/include
 -- Up-to-date: <checkout>/build/h743-hard/install/include/themis
 -- Up-to-date: <checkout>/build/h743-hard/install/include/themis/device_tree.hpp
@@ -136,7 +289,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/h743-hard/install/share/themis/LICENSE
--- Installing: <checkout>/build/h743-hard/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/h743-hard/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/h743-hard/consumer
@@ -145,20 +298,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 518 bytes
 valid 518 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/h743-hard/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  16063	      0	  16432	  32495	   7eef	<checkout>/build/h743-hard/consumer/qualification
+  18827	      0	  16436	  35263	   89bf	<checkout>/build/h743-hard/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/pynq-soft
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/pynq-soft/install/lib/libthemis.a
+-- Installing: <checkout>/build/pynq-soft/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/pynq-soft/install/include
 -- Up-to-date: <checkout>/build/pynq-soft/install/include/themis
 -- Up-to-date: <checkout>/build/pynq-soft/install/include/themis/device_tree.hpp
@@ -167,7 +358,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/pynq-soft/install/share/themis/LICENSE
--- Installing: <checkout>/build/pynq-soft/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/pynq-soft/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/pynq-soft/consumer
@@ -176,20 +367,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 510 bytes
 valid 510 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/pynq-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  22639	      0	  16432	  39071	   989f	<checkout>/build/pynq-soft/consumer/qualification
+  25803	      0	  16436	  42239	   a4ff	<checkout>/build/pynq-soft/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/pynq-hard
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/pynq-hard/install/lib/libthemis.a
+-- Installing: <checkout>/build/pynq-hard/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/pynq-hard/install/include
 -- Up-to-date: <checkout>/build/pynq-hard/install/include/themis
 -- Up-to-date: <checkout>/build/pynq-hard/install/include/themis/device_tree.hpp
@@ -198,7 +427,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/pynq-hard/install/share/themis/LICENSE
--- Installing: <checkout>/build/pynq-hard/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/pynq-hard/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/pynq-hard/consumer
@@ -207,20 +436,58 @@ valid 1310 bytes
 valid 1310 bytes
 valid 510 bytes
 valid 510 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/pynq-hard/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  22599	      0	  16432	  39031	   9877	<checkout>/build/pynq-hard/consumer/qualification
+  25755	      0	  16436	  42191	   a4cf	<checkout>/build/pynq-hard/consumer/qualification
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/zed-soft
-ninja: no work to do.
+[1/2] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.obj
+[2/2] Linking CXX static library libthemis.a
 -- Install configuration: ""
--- Up-to-date: <checkout>/build/zed-soft/install/lib/libthemis.a
+-- Installing: <checkout>/build/zed-soft/install/lib/libthemis.a
 -- Up-to-date: <checkout>/build/zed-soft/install/include
 -- Up-to-date: <checkout>/build/zed-soft/install/include/themis
 -- Up-to-date: <checkout>/build/zed-soft/install/include/themis/device_tree.hpp
@@ -229,7 +496,7 @@ ninja: no work to do.
 -- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisConfig.cmake
 -- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisConfigVersion.cmake
 -- Up-to-date: <checkout>/build/zed-soft/install/share/themis/LICENSE
--- Installing: <checkout>/build/zed-soft/install/share/themis/README.md
+-- Up-to-date: <checkout>/build/zed-soft/install/share/themis/README.md
 -- Configuring done
 -- Generating done
 -- Build files have been written to: <checkout>/build/zed-soft/consumer
@@ -238,11 +505,48 @@ valid 1310 bytes
 valid 1310 bytes
 valid 514 bytes
 valid 514 bytes
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+<checkout>/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+<checkout>/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+<checkout>/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+<checkout>/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+<checkout>/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+<checkout>/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+<checkout>/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+valid 1305 bytes
+valid 1305 bytes
 <checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
 <checkout>/build/zed-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
-valid 2122 bytes
+valid 2414 bytes
 [1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
 [2/2] Linking CXX executable qualification
 <toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
    text	   data	    bss	    dec	    hex	filename
-  22647	      0	  16432	  39079	   98a7	<checkout>/build/zed-soft/consumer/qualification
+  25811	      0	  16436	  42247	   a507	<checkout>/build/zed-soft/consumer/qualification
