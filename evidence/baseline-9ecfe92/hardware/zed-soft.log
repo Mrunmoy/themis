@@ -1,0 +1,31 @@
+LOADED_ELF_SHA256 2e3d35b5145c87602b833fd64ef8b897231291de277534424ba8d8f010c6dbe1
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "jtag". To override use 'transport select <transport>'.
+Info : clock speed 1000 kHz
+Info : JTAG tap: zynq_pl.bs tap/device found: 0x03727093 (mfg: 0x049 (Xilinx), part: 0x3727, ver: 0x0)
+Info : JTAG tap: zynq.cpu tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : zynq.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : zynq.cpu1: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for zynq.cpu0 on 3333
+Info : Listening on port 3333 for gdb connections
+Info : zynq.cpu1: MPIDR level2 0, cluster 0, core 1, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x20000193 pc: 0x0000006c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000011f pc: 0x00102490
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10000cb0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+REPORT
+0x54484d53 0x108 0x0 0x5e24a5 0x29d5bb 0x718 0x1c 0x20 0x10 0x51e 0x202
+42248 bytes written at address 0x10000000
+downloaded 42248 bytes in 1.341331s (30.759 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked

@@ -1,0 +1,17 @@
+{
+  "magic": 1414024531,
+  "checks": 264,
+  "failures": 0,
+  "parse_cycles": 526860,
+  "query_cycles": 240886,
+  "stack_bytes": 1824,
+  "tree_bytes": 28,
+  "node_bytes": 32,
+  "property_bytes": 16,
+  "fixture_bytes": 1310,
+  "board_bytes": 518,
+  "loaded_elf_sha256": "c6e284290dd4005b53aad4711d6a7693864e8d48065e235338d0feb9f5b5ab47",
+  "profile": "f407-soft",
+  "probe": "0552",
+  "identity_expected": "0x413"
+}

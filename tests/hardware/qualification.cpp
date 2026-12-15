@@ -1,10 +1,16 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
 #include "../extent_checks.hpp"
+#include "../metadata_checks.hpp"
 #include "board.hpp"
 #include "extents.hpp"
 #include "fixture.hpp"
+#include "metadata.hpp"
 #include "review.hpp"
+#include "scale128.hpp"
+#include "scale16.hpp"
+#include "scale64.hpp"
+#include "scaling.hpp"
 #include "themis/device_tree.hpp"
 extern "C" std::uint32_t cycles();
 extern "C" void counter_start();
@@ -13,10 +19,18 @@ struct Report
 {
     std::uint32_t magic, checks, failures, parse_cycles, query_cycles, stack_bytes, tree_bytes,
         node_bytes, property_bytes, fixture_bytes, board_bytes;
+    ScalingReport scaling[3];
 };
 extern "C"
 {
     volatile Report report;
+}
+static std::uint32_t stack_usage()
+{
+    auto* p = stack_bottom;
+    while (p < stack_top && *p == 0xa5)
+        ++p;
+    return static_cast<std::uint32_t>(stack_top - p);
 }
 static void check(bool value)
 {
@@ -82,6 +96,13 @@ extern "C" void run_qualification()
     check_extents(themis_assets::extents_dtb, check);
     for (auto path : {"/noctl-user", "/noctl-extended", "/zero-user", "/zero-extended"})
         check(reviewed.value.find(path).value.interrupt().status == themis::error::malformed);
+    check_metadata(themis_assets::metadata_dtb, check);
+    measure_scaling(themis_assets::scale16_dtb, 16, "/soc/device@f00", report.scaling[0], check,
+                    cycles, stack_usage);
+    measure_scaling(themis_assets::scale64_dtb, 64, "/soc/device@3f00", report.scaling[1], check,
+                    cycles, stack_usage);
+    measure_scaling(themis_assets::scale128_dtb, 128, "/soc/device@7f00", report.scaling[2], check,
+                    cycles, stack_usage);
     const auto before = cycles();
     for (int i = 0; i < 100; ++i)
         check(tree.find("/soc/serial@100").value.translated_reg().value.address == 0x40000100);

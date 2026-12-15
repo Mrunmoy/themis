@@ -1,13 +1,10 @@
-# Qualification evidence scopes
+# Qualification evidence scope
 
-Current results are the top-level hardware/, review/, cross-profiles.json,
-qualification-inputs.json and toolchains.json files. Their source hashes and
-loaded ELF digests must match the candidate. See docs/review-closure.md.
+Top-level hardware/, review/, cross-profiles.json, qualification-inputs.json and
+toolchains.json describe the R1 candidate. See docs/r1-qualification.md.
 
-- baseline-ed18dad/ retains original qualification bytes.
-- baseline-4aa4074/ retains the first review candidate evidence byte-for-byte.
-
-Historical passes never qualify changed code. Logs normalize checkout/toolchain
-paths only; attribution, measurements and failure/cleanup evidence are retained.
-Exact final commit, archive digest, CI jobs and clean-package verification live
-in the generated dist/provenance.json and dist/verification.json ledger.
+Historical evidence remains byte-for-byte in baseline-ed18dad/, baseline-4aa4074/
+and baseline-9ecfe92/. Historical passes do not qualify changed implementation.
+Current logs record loaded ELF hashes and bounded scaling measurements. Final
+commit, CI, archive checksums and clean extracted-package verification are in
+dist/provenance.json and dist/verification.json. No tag or publication occurs.

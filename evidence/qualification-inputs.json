@@ -1,13 +1,14 @@
 {
   "include/themis/device_tree.hpp": "5d499b74b748a23f9fce8077c548d2e0e8b8e9b711e6120c7f34382189bdcd84",
-  "src/device_tree.cpp": "e71227a5cae75e23638c0c4f3d43f804f9199b1e823bf8439f86e8fc83c31122",
+  "src/device_tree.cpp": "ee197e684214917150f9189448c767b83be25733baf03086e5ff0a471edb81de",
   "tests/hardware/CMakeLists.txt": "d42197f97323ac743a99de66ebf9467addd96cf5efb7431c281c0893216f86e1",
   "tests/hardware/cortex_a.S": "340852c1d3206112bc32d3a7a29f0dacfe6fd286ea8b66a00875b3e89ffef327",
   "tests/hardware/cortex_m.S": "789007b2409274d61cb1ecba224ee9e4fffc7c37f405c7192771767fd8fbd54e",
   "tests/hardware/counter_a.cpp": "cc7b73489cffb29322423209b87f62061d5a42749a2644dc07cd3b80b42e8087",
   "tests/hardware/counter_m.cpp": "e3bf9eb6b29ed274a925fe9f37406c7896a5231296f97da7acbe94168c548ca2",
   "tests/hardware/libc.cpp": "86e13c15d9383c4b22544882c2f447138dabc31bc41ce44ff45a6d720f655116",
-  "tests/hardware/qualification.cpp": "6480a19dc9f00a059c43730d2a3c878fd266f425a7edf84865728e33d785566b",
+  "tests/hardware/qualification.cpp": "e3dbcf35ea9a1a0a15793672a46243e76396bb6dac3148ed8f33ba20e9eeae5e",
+  "tests/hardware/scaling.hpp": "6037c2d9aa57d359d4138a84ea65022d157e88bfc81898ed3452771e51af7c4f",
   "examples/boards/pynq-z2.dts": "f507b46fc93deccdfdee4d9e095e978b8caf5e050709dd6dc822f5b003708af1",
   "examples/boards/stm32f207.dts": "2fccd4bbe6c78af0d9d448907322acae2f86059d137afb900774de0374e48b66",
   "examples/boards/stm32f407.dts": "19f95c20ba8ec1018874e116255b864cf7ed8cc93e0742ef3ed8cd3bd9437100",
@@ -17,7 +18,11 @@
   "tests/review.dts": "0002b3db52055bacbd22c7b821332b95f33affa6c30d7549a3177005d484221d",
   "tests/extents.dts": "fa9f49cd29f0f8d65e08fc09cebdc10e30f055cc1f1bdbd6b1d86d98e7e3d12c",
   "tests/extent_checks.hpp": "9e3627aa824654e25d5f2ec19e4a13b6e6aa9e6abac35783f3ab9cac4eff1680",
-  "scripts/run_m.py": "e1d2dfe2ebd598d833b9c06e2f4df1cab762617aefd780b58cd462b08f545db7",
-  "scripts/run_a.py": "d6545772167474f7aba6c485315049d735c5568370a3cd1db9d8cd84c442996f",
-  "scripts/cross.py": "91fc7ad9fc37be6e954a9eeb4c47947ff5cb1d33318ecc052f5a555ec9e58557"
+  "tests/metadata.dts": "f2671ef26e43a705df958036f3d6e13bf36c10e7f0ca745848fc166018827db6",
+  "tests/metadata_checks.hpp": "fb23a9785359589e8449605b1300fcff9267d03c46a1461835da59662bcc99a5",
+  "tests/make_scaling_fixtures.py": "b9a69654eec413fbdabee743bc00fa00d6c8b84a98040995b6b65e5d6125cd72",
+  "scripts/run_m.py": "8343e819ea0dfcfd45f0723a273b6a419636e9413fe5553e157e182e865191fd",
+  "scripts/run_a.py": "18640c1b9908970a24bb97b7a1d662eda8e91ac48cb4901f5b30660fce940fe0",
+  "scripts/cross.py": "96cfd9d55f5add8c0c938e738b9a887e683e7a824045d0c743517f04e6392b1c",
+  "scripts/decode_report.py": "e1e8099c26989d8a739bbac32c017678da65d9a7f223ddfe0b6c9c1dee8b950c"
 }

@@ -6,6 +6,7 @@ Uses initialized DDR and a scratch range bounded by stack_top at 0x10000000.
 Restarts the verified pre-existing DDR image at 0x00100000 after the test.
 No reset, storage, clock, native USB or peripheral-driver operation.
 """
+from decode_report import decode
 import hashlib
 import argparse,pathlib,json,subprocess,struct
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -53,10 +54,16 @@ set rc [catch {{
  load_image {b/'consumer/qualification'}
  reg cpsr 0x000000df
  resume {m['entry']:#x}
- sleep 5000
- halt
- wait_halt 3000
- dump_image {result} {m['report']:#x} 44
+ set done 0
+ for {{set tick 0}} {{$tick < 12}} {{incr tick}} {{
+  sleep 5000
+  halt
+  wait_halt 3000
+  if {{[lindex [read_memory {m['report']:#x} 32 1] 0] == 0x54484d53}} {{set done 1; break}}
+  if {{$tick < 11}} {{resume}}
+ }}
+ if {{!$done}} {{error "Qualification deadline exceeded"}}
+ dump_image {result} {m['report']:#x} {m['report_bytes']}
  echo REPORT
  echo [read_memory {m['report']:#x} 32 11]
 }} err]
@@ -77,9 +84,9 @@ if {{!$rc && !$restored}} {{echo CLEANUP_OK}}
 shutdown
 '''
 (b/'run.cfg').write_text(script)
-r=subprocess.run([a.openocd,'-f',str(b/'run.cfg')],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=60)
+r=subprocess.run([a.openocd,'-f',str(b/'run.cfg')],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=150)
 log='LOADED_ELF_SHA256 '+elf_sha256+'\n'+r.stdout
 (out/(a.profile+'.log')).write_text(log);print(log)
 if r.returncode or not result.exists() or 'CLEANUP_OK' not in r.stdout:raise SystemExit('Qualification failed; inspect cleanup')
-keys=['magic','checks','failures','parse_cycles','query_cycles','stack_bytes','tree_bytes','node_bytes','property_bytes','fixture_bytes','board_bytes'];data=dict(zip(keys,struct.unpack('<11I',result.read_bytes())));data.update(loaded_elf_sha256=elf_sha256,profile=a.profile,probe=serial);(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
+data=decode(result.read_bytes());data.update(loaded_elf_sha256=elf_sha256,profile=a.profile,probe=serial);(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
 if data['magic']!=0x54484d53 or data['failures'] or not data['parse_cycles'] or not data['query_cycles']:raise SystemExit('Qualification report failed')

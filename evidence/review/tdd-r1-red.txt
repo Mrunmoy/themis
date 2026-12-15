@@ -1,0 +1,22 @@
+Internal ctest changing into directory: <checkout>/build/native
+Test project <checkout>/build/native
+    Start  6: independent_structure
+1/2 Test  #6: independent_structure ............***Failed    0.10 sec
+Traceback (most recent call last):
+  File "<checkout>/tests/test_structure.py", line 43, in <module>
+    assert (r.returncode==0)==valid and r.returncode in (0,1),(i,r.returncode,r.stderr)
+AssertionError: (19, 1, b'malformed\n')
+
+    Start 13: metadata_regressions
+2/2 Test #13: metadata_regressions .............***Failed    0.00 sec
+DTC metadata and 32-bit root: 1 failures
+
+
+0% tests passed, 2 tests failed out of 2
+
+Total Test time (real) =   0.11 sec
+
+The following tests FAILED:
+	  6 - independent_structure (Failed)
+	 13 - metadata_regressions (Failed)
+Errors while running CTest

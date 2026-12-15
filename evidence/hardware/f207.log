@@ -1,4 +1,4 @@
-LOADED_ELF_SHA256 11932286b871744de5bacceecdfb63ffe1c200dbd7b00479d806a1d745d0c930
+LOADED_ELF_SHA256 7c50df022e1f7830e1cbc70c54758b451e934cd3e450b65b5dba652dc21c7e37
 Open On-Chip Debugger 0.12.0
 Licensed under GNU GPL v2
 For bug reports, read
@@ -7,22 +7,40 @@ adapter speed: 1000 kHz
 
 Info : J-Link V9 compiled May  7 2021 16:26:12
 Info : Hardware version: 9.60
-Info : VTarget = 3.327 V
+Info : VTarget = 3.319 V
 Info : clock speed 1000 kHz
 Info : SWD DPIDR 0x2ba01477
 Info : [stm32f2x.cpu] Cortex-M3 r2p0 processor detected
 Info : [stm32f2x.cpu] target has 6 breakpoints, 4 watchpoints
 Info : gdb port disabled
-[stm32f2x.cpu] halted due to debug-request, current mode: Thread
-xPSR: 0x81000000 pc: 0x08000268 psp: 0x200007f0
+[stm32f2x.cpu] halted due to debug-request, current mode: Handler PendSV
+xPSR: 0x8100000e pc: 0x08000d1c msp: 0x20005aa8
 [stm32f2x.cpu] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x080010c8 msp: 0x20005b00
 [stm32f2x.cpu] halted due to debug-request, current mode: Thread
-xPSR: 0x21000000 pc: 0x200009cc msp: 0x20008760
+xPSR: 0x81000000 pc: 0x200011c6 msp: 0x2000ffd8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x200031b4 msp: 0x20010050
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x81000000 pc: 0x200011c2 msp: 0x2000ffd8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x61000000 pc: 0x200030be msp: 0x20010050
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x200012bc msp: 0x2000ffb8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x81000000 pc: 0x200011c2 msp: 0x2000ffd8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x200030bc msp: 0x20010050
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x81000000 pc: 0x200011bc msp: 0x2000ffd8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x200030bc msp: 0x20010050
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x200010ac msp: 0x200104d8
 REPORT
-0x54484d53 0x108 0x0 0x71531 0x318c6 0x720 0x1c 0x20 0x10 0x51e 0x206
-35272 bytes written at address 0x20000000
-downloaded 35272 bytes in 5.182402s (6.647 KiB/s)
+0x54484d53 0x12e 0x0 0x72478 0x318ca 0x840 0x1c 0x20 0x10 0x51e 0x206
+67392 bytes written at address 0x20000000
+downloaded 67392 bytes in 9.910321s (6.641 KiB/s)
 
 CLEANUP_OK
 shutdown command invoked

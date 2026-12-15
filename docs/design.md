@@ -107,3 +107,13 @@ zero interrupt cells are malformed on both convenience paths. Generic provider
 references retain zero-cell support. No public signatures or view state change.
 Tests precede these corrections; expand fuzz entry points and generated CI seeds,
 archive-compatible hygiene, and loaded-ELF traceability before requalification.
+
+## R1 metadata compatibility and bounded physical scaling
+
+Permit exactly __symbols__, __fixups__ and __local_fixups__ as root children,
+following DTC metadata conventions. Other names retain alphabetic starts; no
+overlay application or fixup interpretation is added. Test a labelled base DTB
+compiled with dtc -@, its symbol/phandle lookups, and explicit 32-bit root extents.
+Physical firmware embeds this generated DTB and bounded 16/64/128-device SoC
+fixtures. Measure parse/discovery cycles, work-limit rejection, repeated immutable
+parsing and cumulative stack high-water; retain approved RAM bounds and cleanup.

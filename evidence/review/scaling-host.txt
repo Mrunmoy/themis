@@ -1,0 +1,3 @@
+devices=16 bytes=2598 parse_ns=29045 discovery_ns=15623 work_limit_ns=122 repeats=8 repeat_mean_ns=28215 failures=0
+devices=64 bytes=8742 parse_ns=237409 discovery_ns=29380 work_limit_ns=78 repeats=8 repeat_mean_ns=255060 failures=0
+devices=128 bytes=16934 parse_ns=855765 discovery_ns=52359 work_limit_ns=72 repeats=8 repeat_mean_ns=912749 failures=0

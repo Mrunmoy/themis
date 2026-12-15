@@ -1,3 +1,7 @@
+> Historical closure for `9ecfe92ea26e51193fea442600b6403badd49036`.
+> Superseded by [R1 qualification](r1-qualification.md). Physical evidence is
+> preserved under `evidence/baseline-9ecfe92/` and does not qualify changed code.
+
 # Themis v0.1.0 — second review closure
 
 Reviewed candidate: `4aa407440f37402406129a320825c2bbcbfeaa08`.

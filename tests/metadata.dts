@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
+/dts-v1/;
+/ {
+ #address-cells = <1>; #size-cells = <1>;
+ direct { reg = <0xfffff000 0x1000>; };
+ direct-over { reg = <0xfffff000 0x1001>; };
+ overflow-bus { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>;
+  ranges = <0 0xfffff000 0x2000>;
+  dev@1000 { reg = <0x1000 0x1000>; };
+ };
+ boundary-bus { compatible = "simple-bus"; #address-cells = <1>; #size-cells = <1>;
+  ranges = <0 0xfffff000 0x1000>;
+  endpoint: dev@0 { compatible = "themis,endpoint"; reg = <0 0x1000>; };
+ };
+ identity-bus { compatible = "simple-bus"; #address-cells = <2>; #size-cells = <1>; ranges;
+  dev@100000000 { reg = <1 0 1>; };
+ };
+};

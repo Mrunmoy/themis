@@ -1,4 +1,4 @@
-LOADED_ELF_SHA256 fddb771a16c52d0a5800ac11cc311563514c6363f26666896edf7cbd170e9151
+LOADED_ELF_SHA256 9648f192323565321826bb8030b1e41d5adccc41091c5c55ad300856c7d186a9
 Open On-Chip Debugger 0.12.0
 Licensed under GNU GPL v2
 For bug reports, read
@@ -26,11 +26,15 @@ xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
 [stm32h7x.cpu0] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
 [stm32h7x.cpu0] halted due to debug-request, current mode: Thread
-xPSR: 0x21000000 pc: 0x240009ca msp: 0x24008760
+xPSR: 0x61000000 pc: 0x24003300 msp: 0x24010050
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x2400129e msp: 0x2400ffb8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x240010ac msp: 0x240104d8
 REPORT
-0x54484d53 0x108 0x0 0x692c6 0x29281 0x720 0x1c 0x20 0x10 0x51e 0x206
-35272 bytes written at address 0x24000000
-downloaded 35272 bytes in 5.310108s (6.487 KiB/s)
+0x54484d53 0x12e 0x0 0x87e2b 0x3a60f 0x840 0x1c 0x20 0x10 0x51e 0x206
+67392 bytes written at address 0x24000000
+downloaded 67392 bytes in 10.102890s (6.514 KiB/s)
 
 [stm32h7x.cpu0] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980

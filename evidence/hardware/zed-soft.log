@@ -1,4 +1,4 @@
-LOADED_ELF_SHA256 2e3d35b5145c87602b833fd64ef8b897231291de277534424ba8d8f010c6dbe1
+LOADED_ELF_SHA256 409160d8bc16a18275a6cbb892d9a8bcc7d742201391115dc8c7c03dbf508065
 Open On-Chip Debugger 0.12.0
 Licensed under GNU GPL v2
 For bug reports, read
@@ -20,12 +20,18 @@ target halted in ARM state due to debug-request, current mode: System
 cpsr: 0x2000011f pc: 0x00102490
 MMU: enabled, D-Cache: enabled, I-Cache: enabled
 target halted in ARM state due to debug-request, current mode: System
-cpsr: 0x8000009f pc: 0x10000cb0
+cpsr: 0x6000009f pc: 0x10001aa4
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10001d88
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x100015c0
 MMU: disabled, D-Cache: disabled, I-Cache: disabled
 REPORT
-0x54484d53 0x108 0x0 0x5e24a5 0x29d5bb 0x718 0x1c 0x20 0x10 0x51e 0x202
-42248 bytes written at address 0x10000000
-downloaded 42248 bytes in 1.341331s (30.759 KiB/s)
+0x54484d53 0x12e 0x0 0x5b6bfc 0x253d33 0x838 0x1c 0x20 0x10 0x51e 0x202
+74736 bytes written at address 0x10000000
+downloaded 74736 bytes in 2.366187s (30.845 KiB/s)
 
 CLEANUP_OK
 shutdown command invoked

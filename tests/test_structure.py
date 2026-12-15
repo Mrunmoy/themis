@@ -29,6 +29,12 @@ cases=[
  (blob(node()+b''.join(node('n') for _ in range(63))+u(*([2]*64),9)),True),
  (blob(node()+b''.join(node('n') for _ in range(64))+u(*([2]*65),9)),False),
 ]
+for name in ['__symbols__', '__fixups__', '__local_fixups__']:
+ cases.append((blob(node()+node(name)+u(2,2,9)),True))
+ cases.append((blob(node()+node('bus')+node(name)+u(2,2,2,9)),False))
+ cases.append((blob(node()+node(name+'@0')+u(2,2,9)),False))
+for name in ['_private', '__unknown__', '__Symbols__', '1digit', '-device']:
+ cases.append((blob(node()+node(name)+u(2,2,9)),False))
 with tempfile.TemporaryDirectory() as tmp:
  p=pathlib.Path(tmp)/'case.dtb'
  for i,(data,valid) in enumerate(cases):

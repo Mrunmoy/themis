@@ -309,7 +309,11 @@ result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
             }
             else
             {
-                if (!valid_name(t.name, false))
+                // DTC metadata names are reserved root children, not ordinary device names.
+                const bool metadata =
+                    depth == 1 && (t.name == "__symbols__" || t.name == "__fixups__" ||
+                                   t.name == "__local_fixups__");
+                if (!valid_name(t.name, false) && !metadata)
                     return {{}, error::malformed};
                 children[depth - 1] = true;
                 // Compare direct siblings already visited, without constructing an index.

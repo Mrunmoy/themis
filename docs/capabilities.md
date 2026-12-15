@@ -3,7 +3,7 @@
 | Area | v0.1.0 scope |
 |---|---|
 | Binary format | DTSpec v0.4, format 17 or future headers declaring compatibility with 17; older formats unsupported |
-| Validation | Header bounds, disjoint blocks, alignment, zero padding, terminated names/strings, reservation overflow/overlap, exact tokens/end, nesting, property ordering, duplicate sibling/property names, phandle validity/uniqueness |
+| Validation | Exact DTC root metadata-name exceptions (__symbols__, __fixups__, __local_fixups__), Header bounds, disjoint blocks, alignment, zero padding, terminated names/strings, reservation overflow/overlap, exact tokens/end, nesting, property ordering, duplicate sibling/property names, phandle validity/uniqueness |
 | Views | Root, paths, aliases, parents/children/siblings/depth-first, indexed properties |
 | Discovery | Compatible lists, status, phandles |
 | Values | Empty booleans, BE u32/u64, indexed 32-bit arrays, printable ASCII strings/lists, raw bytes |

@@ -1,0 +1,31 @@
+LOADED_ELF_SHA256 c6e284290dd4005b53aad4711d6a7693864e8d48065e235338d0feb9f5b5ab47
+Open On-Chip Debugger 0.12.0+dev-00664-g72f14cee6 (2026-04-16-14:03) [https://github.com/STMicroelectronics/OpenOCD]
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+Info : Using CMSIS-DAPv2 interface with VID:PID=0x2e8a:0x000c, serial=0552
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: Atomic commands supported
+Info : CMSIS-DAP: Test domain timer supported
+Info : CMSIS-DAP: FW Version = 2.0.0
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 0 SWDIO/TMS = 0 TDI = 0 TDO = 0 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1000 kHz
+Info : SWD DPIDR 0x2ba01477
+Info : [stm32f4x.cpu] Cortex-M4 r0p1 processor detected
+Info : [stm32f4x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : [stm32f4x.cpu] Examination succeed
+Info : gdb port disabled
+Warn : [stm32f4x.cpu] target was in unknown state when halt was requested
+[stm32f4x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x01000000 pc: 0x080008f8 msp: 0x20020000
+[stm32f4x.cpu] halted due to debug-request, current mode: Thread
+xPSR: 0x21000000 pc: 0x200009cc msp: 0x20008760
+REPORT
+0x54484d53 0x108 0x0 0x80a0c 0x3acf6 0x720 0x1c 0x20 0x10 0x51e 0x206
+35272 bytes written at address 0x20000000
+downloaded 35272 bytes in 5.029528s (6.849 KiB/s)
+CLEANUP_OK
+shutdown command invoked

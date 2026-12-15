@@ -112,11 +112,27 @@ without forming an exclusive end. Ending exactly at UINT64_MAX is valid. Empty
 extents still require a representable address. Range child/host extents and each
 translated region, including identity mappings and the root, obey this rule;
 violations return overflow. Unsupported widths remain unsupported.
-Node base names start with an ASCII letter under DTSpec v0.4 §2.2.1; the unnamed
-root is exempt and property-name rules are unchanged.
+Ordinary node base names start with an ASCII letter under DTSpec v0.4 §2.2.1;
+the unnamed root and the DTC metadata names below are exceptions. Property-name
+rules are unchanged.
 
 Interrupt domains with cells but neither a controller marker nor interrupt-map
 are malformed. Both interrupt convenience paths reject zero interrupt cells as
 malformed: there is no supported zero-cell interrupt specifier. Interrupt-map
 routing remains unsupported. Generic reference() still supports zero argument
 cells for other bindings; no public signature or view layout changed.
+
+## DTC metadata-node compatibility
+
+Exactly __symbols__, __fixups__ and __local_fixups__ are accepted as direct root
+children despite their leading underscores. This follows DTC's metadata convention,
+including base DTBs compiled with dtc -@. Names remain case-sensitive and must
+match completely: misspellings, arbitrary underscore prefixes, unit-address
+suffixes and use of these exceptional names below another node are rejected.
+All other structural/property validation still applies. The metadata remains
+borrowed data available through the ordinary node/property API; Themis does not
+resolve fixups, apply overlays, mutate a DTB or certify an overlay payload.
+This name compatibility does not expand runtime overlay support.
+
+Reference: [DTC object-format documentation, §3](https://android.googlesource.com/platform/external/dtc/+/refs/heads/master/Documentation/dt-object-internal.txt),
+consulted blob 624aa43bd511dfa594699c546458d87e8ffe61b8.

@@ -4,6 +4,7 @@
 """Explicitly selected lab probes; RAM backup/restore, no flash programming.
 Requires exclusive probe ownership. Reset interrupts the existing firmware.
 """
+from decode_report import decode
 import hashlib
 import argparse,json,pathlib,subprocess,struct
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -50,10 +51,16 @@ set rc [catch {{
  reg control 0
  reg xpsr 0x01000000
  resume {m['entry']:#x}
- sleep 5000
- halt
- wait_halt 3000
- dump_image {result} {m['report']:#x} 44
+ set done 0
+ for {{set tick 0}} {{$tick < 12}} {{incr tick}} {{
+  sleep 5000
+  halt
+  wait_halt 3000
+  if {{[lindex [read_memory {m['report']:#x} 32 1] 0] == 0x54484d53}} {{set done 1; break}}
+  if {{$tick < 11}} {{resume}}
+ }}
+ if {{!$done}} {{error "Qualification deadline exceeded"}}
+ dump_image {result} {m['report']:#x} {m['report_bytes']}
  echo REPORT
  echo [read_memory {m['report']:#x} 32 11]
 }} err]
@@ -66,9 +73,9 @@ shutdown
 (b/'run.cfg').write_text(script)
 command=[a.openocd,'-f',f'interface/{interface}.cfg','-c',f'adapter serial {serial}; transport select swd; adapter speed 1000','-f',f'target/{target}.cfg','-f',str(b/'run.cfg')]
 if a.scripts: command[1:1]=['-s',a.scripts]
-r=subprocess.run(command,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=90)
+r=subprocess.run(command,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=150)
 log='LOADED_ELF_SHA256 '+elf_sha256+'\n'+r.stdout
 (out/(a.profile+'.log')).write_text(log);print(log)
 if r.returncode or not result.exists() or 'CLEANUP_OK' not in r.stdout:raise SystemExit('Qualification failed; inspect cleanup in log')
-values=struct.unpack('<11I',result.read_bytes());keys=['magic','checks','failures','parse_cycles','query_cycles','stack_bytes','tree_bytes','node_bytes','property_bytes','fixture_bytes','board_bytes'];data=dict(zip(keys,values));data.update(loaded_elf_sha256=elf_sha256,profile=a.profile,probe=serial,identity_expected=hex(expected));(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
+data=decode(result.read_bytes());data.update(loaded_elf_sha256=elf_sha256,profile=a.profile,probe=serial,identity_expected=hex(expected));(out/(a.profile+'.json')).write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
 if data['magic']!=0x54484d53 or data['failures'] or not data['parse_cycles'] or not data['query_cycles']:raise SystemExit('Qualification report failed')

@@ -1,3 +1,7 @@
 Themis API, historical traversal, truncation and concurrency checks PASS
 interrupt-parent graph and property-string subset regressions PASS
 address extent and node-name regressions PASS
+DTC metadata and 32-bit root: 0 failures
+devices=16 bytes=2598 parse_ns=2606953 discovery_ns=1604410 work_limit_ns=3863 repeats=8 repeat_mean_ns=3623530 failures=0
+devices=64 bytes=8742 parse_ns=26866642 discovery_ns=4713760 work_limit_ns=24719 repeats=8 repeat_mean_ns=27580622 failures=0
+devices=128 bytes=16934 parse_ns=99501067 discovery_ns=10022936 work_limit_ns=4122 repeats=8 repeat_mean_ns=100869353 failures=0
