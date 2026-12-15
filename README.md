@@ -1,8 +1,21 @@
-# Themis
+<p align="center">
+  <img src="assets/banner.png" alt="Themis — Hardware Description &amp; Discovery" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mrunmoy/themis/actions/workflows/ci.yml"><img src="https://github.com/Mrunmoy/themis/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/version-0.1.0--rc-blue" alt="v0.1.0 release candidate">
+  <img src="https://img.shields.io/badge/C%2B%2B-20-blue" alt="C++20">
+  <img src="https://img.shields.io/badge/platforms-Cortex--M3%20%7C%20M4%20%7C%20M7%20%7C%20A9-informational" alt="Qualified ARM cores">
+  <img src="https://img.shields.io/badge/heap%20alloc-0%20bytes-brightgreen" alt="Allocation-free core">
+  <img src="https://img.shields.io/badge/sanitizers-ASan%20%2B%20UBSan%20%2B%20TSan-brightgreen" alt="Sanitizer validation">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT-licensed code"></a>
+</p>
 
 Standalone C++20, allocation-free, immutable DeviceTree views for embedded software.
-**v0.1.0 private release candidate — independent review and explicit approval required
-before public release.** No Elysium or ecosystem dependencies.
+Caller-owned DTBs, explicit errors, and no mandatory operating-system or ecosystem dependencies.
+
+**v0.1.0 release candidate — not yet publicly released.**
 
 ```cpp
 #include <themis/device_tree.hpp>
