@@ -32,6 +32,7 @@ static std::uint32_t stack_usage()
         ++p;
     return static_cast<std::uint32_t>(stack_top - p);
 }
+static std::uint32_t validation_scratch[2048];
 static void check(bool value)
 {
     report.checks = report.checks + 1;
@@ -45,6 +46,15 @@ extern "C" void run_qualification()
     auto parsed = themis::device_tree::parse(themis_assets::fixture_dtb);
     report.parse_cycles = cycles() - start;
     check(bool(parsed));
+    auto needed = themis::device_tree::workspace_words(themis_assets::fixture_dtb);
+    check(bool(needed) && needed.value <= 2048);
+    auto accelerated =
+        themis::device_tree::parse_with_workspace(themis_assets::fixture_dtb, validation_scratch);
+    check(bool(accelerated));
+    check(accelerated.value.bytes().data() == parsed.value.bytes().data());
+    check(themis::device_tree::parse_with_workspace(
+              themis_assets::fixture_dtb, std::span(validation_scratch).first(needed.value - 1))
+              .status == themis::error::insufficient_workspace);
     auto tree = parsed.value;
     check(bool(tree.root()));
     auto uart = tree.find("/soc/serial@100");

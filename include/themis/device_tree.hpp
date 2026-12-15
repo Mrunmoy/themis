@@ -21,7 +21,8 @@ enum class error : std::uint8_t
     duplicate,
     resource_limit,
     unmapped,
-    ambiguous
+    ambiguous,
+    insufficient_workspace
 };
 const char* error_name(error value) noexcept;
 template <class T>
@@ -55,6 +56,13 @@ class device_tree
 public:
     static result<device_tree> parse(std::span<const std::uint8_t> bytes,
                                      validation_limits limits = {}) noexcept;
+    /// Required uint32_t elements; structural sizing is not full validation.
+    static result<std::size_t> workspace_words(std::span<const std::uint8_t> bytes,
+                                               validation_limits limits = {}) noexcept;
+    /// Scratch is temporary, writable, and disjoint from bytes; never retained.
+    static result<device_tree> parse_with_workspace(std::span<const std::uint8_t> bytes,
+                                                    std::span<std::uint32_t> workspace,
+                                                    validation_limits limits = {}) noexcept;
     [[nodiscard]] bool valid() const noexcept
     {
         return !m_bytes.empty();
