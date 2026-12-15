@@ -58,30 +58,6 @@ int main(int argc, char** argv)
     auto original = b;
     if (argc == 3)
     {
-        // Exact work threshold must fail explicitly, including collection/sort work.
-        std::uint64_t low = 0, high = 1U << 24;
-        while (low + 1 < high)
-        {
-            auto mid = low + (high - low) / 2;
-            validation_limits limits;
-            limits.max_work = mid;
-            auto r = device_tree::parse_with_workspace(b, w, limits);
-            if (r)
-                high = mid;
-            else
-            {
-                CHECK(r.status == error::resource_limit);
-                low = mid;
-            }
-        }
-        validation_limits threshold;
-        threshold.max_work = high;
-        CHECK(device_tree::parse_with_workspace(b, w, threshold));
-        threshold.max_work = high - 1;
-        CHECK(device_tree::parse_with_workspace(b, w, threshold).status == error::resource_limit);
-        std::vector<std::uint32_t> guarded(size.value + 2, 0xdeadbeef);
-        CHECK(device_tree::parse_with_workspace(b, std::span(guarded).subspan(1, size.value)));
-        CHECK(guarded.front() == 0xdeadbeef && guarded.back() == 0xdeadbeef);
         compare(b);
         validation_limits generous;
         generous.max_work = 1ULL << 40;
@@ -119,6 +95,30 @@ int main(int argc, char** argv)
         l.max_work = budget;
         CHECK(device_tree::parse_with_workspace(b, w, l).status == error::resource_limit);
     }
+    // Exact work threshold must fail explicitly, including collection/sort work.
+    std::uint64_t low = 0, high = 1U << 24;
+    while (low + 1 < high)
+    {
+        auto mid = low + (high - low) / 2;
+        validation_limits limits;
+        limits.max_work = mid;
+        auto r = device_tree::parse_with_workspace(b, w, limits);
+        if (r)
+            high = mid;
+        else
+        {
+            CHECK(r.status == error::resource_limit);
+            low = mid;
+        }
+    }
+    validation_limits threshold;
+    threshold.max_work = high;
+    CHECK(device_tree::parse_with_workspace(b, w, threshold));
+    threshold.max_work = high - 1;
+    CHECK(device_tree::parse_with_workspace(b, w, threshold).status == error::resource_limit);
+    std::vector<std::uint32_t> guarded(size.value + 2, 0xdeadbeef);
+    CHECK(device_tree::parse_with_workspace(b, std::span(guarded).subspan(1, size.value)));
+    CHECK(guarded.front() == 0xdeadbeef && guarded.back() == 0xdeadbeef);
     compare(b);
     for (std::size_t i = 0; i < b.size(); ++i)
     {
