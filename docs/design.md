@@ -85,3 +85,13 @@ unrelated flash/storage. No hardware result exists until a recorded run complete
 CMake target themis::themis, optional host CLI, Python DTC/embedding front end,
 reproducible packages with SHA-256/provenance, private repository and no release
 publication before review. Build inputs must not use sibling source includes.
+
+## Independent review corrections (15 December 2026)
+
+Interrupt parent discovery now follows logical graph edges through intermediate
+nodes and detects cycles with constant-space Brent traversal. Controller marker
+shape is checked for ordinary and extended interrupts. The fixed public view
+layout and API signatures are unchanged. Name scanning now consumes validation
+work before each byte read; payload and padding costs are charged before use.
+The budget measures charged scan work, not wall-clock time or exact instructions.
+See review-resolution.md for scaling measurements and input-cap recommendations.

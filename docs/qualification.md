@@ -1,3 +1,7 @@
+> Baseline evidence for ed18dade2a5ac9e6cad251d34788e6b8dc8b048e only.
+> Superseded by [independent-review qualification](review-resolution.md).
+> Original raw evidence is preserved in evidence/baseline-ed18dad/.
+
 # Themis v0.1.0 release-candidate qualification
 
 Date: 14 December 2026, Australia/Sydney. Status: private RC, pending independent

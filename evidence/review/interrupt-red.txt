@@ -1,0 +1,23 @@
+[0/1] Re-running CMake...
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/native
+[1/3] Generating review.dtb
+<checkout>/tests/review.dts:32.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/native/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+[2/3] Building CXX object CMakeFiles/themis_review.dir/tests/test_review.cpp.o
+[3/3] Linking CXX executable themis_review
+Internal ctest changing into directory: <checkout>/build/native
+Test project <checkout>/build/native
+    Start 8: review_regressions
+1/1 Test #8: review_regressions ...............Subprocess aborted***Exception:   0.08 sec
+15: r
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.08 sec
+
+The following tests FAILED:
+	  8 - review_regressions (Subprocess aborted)
+Errors while running CTest

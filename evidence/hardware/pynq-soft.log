@@ -16,15 +16,15 @@ cpsr: 0x60000193 pc: 0xffffff34
 MMU: disabled, D-Cache: disabled, I-Cache: disabled
 Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
 target halted in ARM state due to debug-request, current mode: System
-cpsr: 0x6000011f pc: 0x00165d68
+cpsr: 0x8000011f pc: 0x0016cc6c
 MMU: enabled, D-Cache: enabled, I-Cache: enabled
 target halted in ARM state due to debug-request, current mode: System
-cpsr: 0x8000009f pc: 0x100006e0
+cpsr: 0x8000009f pc: 0x100009fc
 MMU: disabled, D-Cache: disabled, I-Cache: disabled
 REPORT
-0x54484d53 0xdc 0x0 0x4d80a7 0x25d272 0x568 0x1c 0x20 0x10 0x51e 0x1fe
-34912 bytes written at address 0x10000000
-downloaded 34912 bytes in 1.110453s (30.703 KiB/s)
+0x54484d53 0xf2 0x0 0x65d415 0x2bdba7 0x608 0x1c 0x20 0x10 0x51e 0x1fe
+39072 bytes written at address 0x10000000
+downloaded 39072 bytes in 1.241591s (30.732 KiB/s)
 
 CLEANUP_OK
 shutdown command invoked

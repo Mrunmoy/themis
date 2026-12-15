@@ -21,10 +21,10 @@ Warn : [stm32f4x.cpu] target was in unknown state when halt was requested
 [stm32f4x.cpu] halted due to debug-request, current mode: Thread
 xPSR: 0x01000000 pc: 0x080008f8 msp: 0x20020000
 [stm32f4x.cpu] halted due to debug-request, current mode: Thread
-xPSR: 0x21000000 pc: 0x20000574 msp: 0x20006ec8
+xPSR: 0x21000000 pc: 0x200007ca msp: 0x20007ca0
 REPORT
-0x54484d53 0xdc 0x0 0x6c34d 0x382d2 0x570 0x1c 0x20 0x10 0x51e 0x206
-28824 bytes written at address 0x20000000
-downloaded 28824 bytes in 4.110943s (6.847 KiB/s)
+0x54484d53 0xf2 0x0 0x809a4 0x3a2c6 0x610 0x1c 0x20 0x10 0x51e 0x206
+32512 bytes written at address 0x20000000
+downloaded 32512 bytes in 4.636155s (6.848 KiB/s)
 CLEANUP_OK
 shutdown command invoked

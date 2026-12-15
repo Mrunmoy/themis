@@ -1,0 +1,248 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f207
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/f207/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/f207/install/include
+-- Up-to-date: <checkout>/build/f207/install/include/themis
+-- Up-to-date: <checkout>/build/f207/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/f207/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/f207/install/share/themis/LICENSE
+-- Installing: <checkout>/build/f207/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f207/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/f207/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  16079	      0	  16432	  32511	   7eff	<checkout>/build/f207/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-soft
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/f407-soft/install/include
+-- Up-to-date: <checkout>/build/f407-soft/install/include/themis
+-- Up-to-date: <checkout>/build/f407-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/f407-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/f407-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/f407-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  16079	      0	  16432	  32511	   7eff	<checkout>/build/f407-soft/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-hard
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/f407-hard/install/include
+-- Up-to-date: <checkout>/build/f407-hard/install/include/themis
+-- Up-to-date: <checkout>/build/f407-hard/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/f407-hard/install/share/themis/LICENSE
+-- Installing: <checkout>/build/f407-hard/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/f407-hard/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/f407-hard/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  16063	      0	  16432	  32495	   7eef	<checkout>/build/f407-hard/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-soft
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/h743-soft/install/include
+-- Up-to-date: <checkout>/build/h743-soft/install/include/themis
+-- Up-to-date: <checkout>/build/h743-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/h743-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/h743-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/h743-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  16079	      0	  16432	  32511	   7eff	<checkout>/build/h743-soft/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-hard
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/h743-hard/install/include
+-- Up-to-date: <checkout>/build/h743-hard/install/include/themis
+-- Up-to-date: <checkout>/build/h743-hard/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/h743-hard/install/share/themis/LICENSE
+-- Installing: <checkout>/build/h743-hard/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/h743-hard/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 518 bytes
+valid 518 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/h743-hard/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  16063	      0	  16432	  32495	   7eef	<checkout>/build/h743-hard/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-soft
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/pynq-soft/install/include
+-- Up-to-date: <checkout>/build/pynq-soft/install/include/themis
+-- Up-to-date: <checkout>/build/pynq-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/pynq-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/pynq-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 510 bytes
+valid 510 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/pynq-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  22639	      0	  16432	  39071	   989f	<checkout>/build/pynq-soft/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-hard
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/pynq-hard/install/include
+-- Up-to-date: <checkout>/build/pynq-hard/install/include/themis
+-- Up-to-date: <checkout>/build/pynq-hard/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/pynq-hard/install/share/themis/LICENSE
+-- Installing: <checkout>/build/pynq-hard/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/pynq-hard/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 510 bytes
+valid 510 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/pynq-hard/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  22599	      0	  16432	  39031	   9877	<checkout>/build/pynq-hard/consumer/qualification
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/zed-soft
+ninja: no work to do.
+-- Install configuration: ""
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/libthemis.a
+-- Up-to-date: <checkout>/build/zed-soft/install/include
+-- Up-to-date: <checkout>/build/zed-soft/install/include/themis
+-- Up-to-date: <checkout>/build/zed-soft/install/include/themis/device_tree.hpp
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisTargets-noconfig.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Up-to-date: <checkout>/build/zed-soft/install/share/themis/LICENSE
+-- Installing: <checkout>/build/zed-soft/install/share/themis/README.md
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <checkout>/build/zed-soft/consumer
+<checkout>/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+valid 1310 bytes
+valid 514 bytes
+valid 514 bytes
+<checkout>/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+<checkout>/build/zed-soft/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+valid 2122 bytes
+[1/2] Building CXX object CMakeFiles/qualification.dir/qualification.cpp.obj
+[2/2] Linking CXX executable qualification
+<toolchain>/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  22647	      0	  16432	  39079	   98a7	<checkout>/build/zed-soft/consumer/qualification

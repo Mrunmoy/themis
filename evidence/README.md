@@ -1,15 +1,12 @@
-# Qualification evidence
+# Evidence scope
 
-Logs are actual tool/test outputs. Checkout and Nix-store path prefixes are
-normalized to `<checkout>` and `<toolchain>` for portability; numeric results,
-errors, compiler versions, serial identities and test outcomes are retained.
+`baseline-ed18dad/` preserves the prior candidate's evidence unchanged. It is not
+current-revision physical qualification. Current review tests, scaling and fuzz
+outputs are in `review/`; current physical reports are in `hardware/` when available.
+Current `qualification-inputs.json` identifies the exact core, board and firmware
+sources; cross-profiles.json identifies rebuilt ELF/DTB inputs. No pass is inferred
+for disconnected hardware. Release artifacts and final Git/CI identity are in dist/.
 
-`hardware/*-report.bin` contains only the11-word Themis result structure; it is
-not a dump of unrelated firmware or RAM. RAM backups remain outside version
-control under ignored build directories. `cross-profiles.json` hashes complete
-qualification executables and their DTBs. `qualification-inputs.json` hashes
-core/header/firmware/board inputs; use the package provenance for final commit ID.
-
-Final passing per-board logs supersede earlier failed attempts. The operational
-failures and recovery steps remain explicitly described in the qualification
-report. Measured cycles are workload-specific, not worst-case bounds.
+New text logs normalize checkout/toolchain prefixes and trailing whitespace only.
+Attribution, copyright notices, factual failures, identifiers and numeric results
+are retained. Vendor PDFs and unrelated RAM backups remain untracked.

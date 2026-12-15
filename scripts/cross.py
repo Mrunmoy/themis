@@ -18,6 +18,8 @@ for profile in a.profiles:
  for source,symbol in [(root/'tests/fixture.dts','fixture'),(root/'examples/boards'/f'{board}.dts','board')]:
   run(['python3',root/'tools/themis.py','compile',source,'-o',b/f'{symbol}.dtb','--inspector',root/'build/native/themis-inspect'])
   run(['python3',root/'tools/themis.py','embed',b/f'{symbol}.dtb','-o',b/f'{symbol}.hpp','--symbol',symbol+'_dtb','--inspector',root/'build/native/themis-inspect'])
+ run(['dtc','-f','-Wno-interrupts_property','-I','dts','-O','dtb','-o',b/'review.dtb',root/'tests/review.dts'])
+ run(['python3',root/'tools/themis.py','embed',b/'review.dtb','-o',b/'review.hpp','--symbol','review_dtb','--inspector',root/'build/native/themis-inspect'])
  (b/'ram.ld').write_text(f'''ENTRY(entry)
 MEMORY {{ RAM (rwx) : ORIGIN = {base:#x}, LENGTH = 128K }}
 SECTIONS {{

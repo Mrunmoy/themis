@@ -62,13 +62,21 @@ bool valid_name(std::string_view s, bool property) noexcept
             return false;
     return true;
 }
-result<std::string_view> terminated(std::span<const std::uint8_t> bytes, std::size_t start) noexcept
+bool charge(std::uint64_t* budget, std::uint64_t count) noexcept;
+result<std::string_view> terminated(std::span<const std::uint8_t> bytes, std::size_t start,
+                                    std::uint64_t* budget = nullptr) noexcept
 {
     if (start >= bytes.size())
         return {{}, error::truncated};
     std::size_t end = start;
-    while (end < bytes.size() && bytes[end])
+    while (end < bytes.size())
+    {
+        if (!charge(budget, 1))
+            return {{}, error::resource_limit};
+        if (!bytes[end])
+            break;
         ++end;
+    }
     if (end == bytes.size())
         return {{}, error::malformed};
     return {{reinterpret_cast<const char*>(bytes.data() + start), end - start}, error::ok};
@@ -113,13 +121,15 @@ struct detail_access
         auto s = tree.m_bytes.subspan(tree.m_structure, tree.m_structure_size);
         if (!fits(off, 4, s.size()))
             return {{}, error::truncated};
+        if (!charge(budget, 4))
+            return {{}, error::resource_limit};
         token t;
         t.kind = be32(s.data() + off);
         t.offset = off;
         std::size_t pos = std::size_t{off} + 4;
         if (t.kind == k_begin)
         {
-            auto name = terminated(s, pos);
+            auto name = terminated(s, pos, budget);
             if (!name)
                 return {{}, name.status};
             t.name = name.value;
@@ -129,14 +139,18 @@ struct detail_access
         {
             if (!fits(pos, 8, s.size()))
                 return {{}, error::truncated};
+            if (!charge(budget, 8))
+                return {{}, error::resource_limit};
             const auto len = be32(s.data() + pos), nameoff = be32(s.data() + pos + 4);
             pos += 8;
             if (!fits(pos, len, s.size()))
                 return {{}, error::truncated};
-            auto name =
-                terminated(tree.m_bytes.subspan(tree.m_strings, tree.m_strings_size), nameoff);
+            auto name = terminated(tree.m_bytes.subspan(tree.m_strings, tree.m_strings_size),
+                                   nameoff, budget);
             if (!name)
                 return {{}, name.status};
+            if (!charge(budget, len))
+                return {{}, error::resource_limit};
             t.name = name.value;
             t.value = s.subspan(pos, len);
             pos += len;
@@ -146,12 +160,12 @@ struct detail_access
         const auto pad = (4 - pos % 4) % 4;
         if (!fits(pos, pad, s.size()))
             return {{}, error::truncated};
+        if (!charge(budget, pad))
+            return {{}, error::resource_limit};
         for (std::size_t i = 0; i < pad; ++i)
             if (s[pos + i])
                 return {{}, error::malformed};
         pos += pad;
-        if (!charge(budget, pos - off + t.name.size()))
-            return {{}, error::resource_limit};
         t.next = static_cast<std::uint32_t>(pos);
         return {t, error::ok};
     }
@@ -967,8 +981,11 @@ result<provider_reference> node_view::interrupt(std::size_t index) const noexcep
             return ref;
         if (ref.value.provider.property("interrupt-map"))
             return {{}, error::unsupported};
-        if (!ref.value.provider.property("interrupt-controller"))
+        auto controller = ref.value.provider.property("interrupt-controller");
+        if (!controller)
             return {{}, error::unsupported};
+        if (!controller.value.boolean())
+            return {{}, error::malformed};
         return ref;
     }
     if (extended.status != error::not_found)
@@ -977,33 +994,50 @@ result<provider_reference> node_view::interrupt(std::size_t index) const noexcep
     if (!ints)
         return {{}, ints.status};
     result<node_view> provider{{}, error::not_found};
-    auto current = result<node_view>{*this, error::ok};
-    // Explicit inherited interrupt-parent, otherwise nearest structural interrupt provider.
-    while (current)
+    auto current = *this;
+    auto checkpoint = current;
+    std::uint64_t power = 1, distance = 0;
+    // DTSpec v0.4 §2.4: each edge is explicit interrupt-parent or structural
+    // parent. Follow intermediate nodes until the first interrupt domain.
+    // Brent cycle detection is allocation-free and bounded by the node count.
+    while (true)
     {
-        auto explicit_parent = current.value.property("interrupt-parent");
+        auto explicit_parent = current.property("interrupt-parent");
         if (explicit_parent)
         {
             auto id = explicit_parent.value.u32();
             if (!id)
-                return {{}, id.status};
+                return {{}, error::malformed};
             provider = m_tree.resolve_phandle(id.value);
-            break;
         }
-        if (explicit_parent.status != error::not_found)
+        else if (explicit_parent.status == error::not_found)
+            provider = current.parent();
+        else
             return {{}, explicit_parent.status};
-        current = current.value.parent();
-        if (current && current.value.property("#interrupt-cells"))
-        {
-            provider = current;
+        if (!provider)
+            return {{}, error::malformed};
+        current = provider.value;
+        ++distance;
+        if (current.m_offset == checkpoint.m_offset)
+            return {{}, error::malformed};
+        if (current.property("#interrupt-cells"))
             break;
+        if (current.property("interrupt-controller") || current.property("interrupt-map"))
+            return {{}, error::malformed};
+        if (distance == power)
+        {
+            checkpoint = current;
+            power *= 2;
+            distance = 0;
         }
     }
-    if (!provider)
-        return {{}, error::malformed};
-    if (provider.value.property("interrupt-map") ||
-        !provider.value.property("interrupt-controller"))
+    if (provider.value.property("interrupt-map"))
         return {{}, error::unsupported};
+    auto controller = provider.value.property("interrupt-controller");
+    if (!controller)
+        return {{}, error::unsupported};
+    if (!controller.value.boolean())
+        return {{}, error::malformed};
     auto cp = provider.value.property("#interrupt-cells");
     if (!cp)
         return {{}, error::malformed};

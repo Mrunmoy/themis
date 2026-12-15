@@ -1,0 +1,43 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
+// Deliberately malformed semantic fixtures; interrupts_property DTC lint is disabled.
+/dts-v1/;
+/ {
+ #address-cells = <1>; #size-cells = <1>;
+ pic: pic { phandle = <1>; interrupt-controller; #interrupt-cells = <2>; #address-cells = <0>;
+  structural { interrupts = <11 4>; };
+ };
+ other: other { phandle = <2>; interrupt-controller; #interrupt-cells = <1>; #address-cells = <0>; };
+ bridge: bridge { phandle = <3>; interrupt-parent = <&pic>; };
+ inherited { interrupt-parent = <&pic>;
+  middle { leaf { interrupts = <12 8>; }; };
+  override { interrupt-parent = <&other>; interrupts = <13>; };
+ };
+ explicit { interrupt-parent = <&pic>; interrupts = <14 4>; };
+ indirect { interrupt-parent = <&bridge>; interrupts = <15 8>; };
+ cascade: cascade { phandle = <4>; interrupt-controller; #interrupt-cells = <1>; #address-cells = <0>; interrupt-parent = <&pic>; interrupts = <16 4>;
+  child { interrupts = <17>; };
+ };
+ nexus: nexus { phandle = <5>; #interrupt-cells = <1>; #address-cells = <0>; interrupt-map = <0 &other 0>;
+  child { interrupts = <0>; };
+ };
+ nexus-user { interrupt-parent = <&nexus>; interrupts = <0>; };
+ extended-nexus { interrupts-extended = <&nexus 0>; };
+ extended { interrupts = <0xffffffff>; interrupt-parent = <999>; interrupts-extended = <&other 18>, <&pic 19 4>; };
+ dangling { interrupt-parent = <999>; interrupts = <1>; };
+ invalid-parent { interrupt-parent = [00 01]; interrupts = <1>; };
+ null-parent { interrupt-parent = <0>; interrupts = <1>; };
+ reserved-parent { interrupt-parent = <0xffffffff>; interrupts = <1>; };
+ short-args { interrupt-parent = <&pic>; interrupts = <1>; };
+ bad_controller: bad-controller { phandle = <6>; interrupt-controller = <1>; #interrupt-cells = <1>; };
+ bad-controller-user { interrupt-parent = <&bad_controller>; interrupts = <1>; };
+ bad-extended { interrupts-extended = <&bad_controller 1>; };
+ no_cells: no-cells { phandle = <7>; interrupt-controller; interrupt-parent = <&pic>; };
+ no-cells-user { interrupt-parent = <&no_cells>; interrupts = <1>; };
+ loop_a: loop-a { phandle = <8>; interrupt-parent = <&loop_b>; };
+ loop_b: loop-b { phandle = <9>; interrupt-parent = <8>; };
+ cyclic { interrupt-parent = <8>; interrupts = <1>; };
+ self: self { phandle = <10>; interrupt-parent = <&self>; interrupts = <1>; };
+ absent { interrupts = <1>; };
+ strings { empty = ""; list = "alpha", "", "beta"; controls = [09 0a 00]; non-ascii = [c3 a9 00]; unterminated = [61 62]; };
+};

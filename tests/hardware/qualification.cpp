@@ -2,6 +2,7 @@
 // Copyright (c) 2026 Mrunmoy <mrunmoy@gmail.com>
 #include "board.hpp"
 #include "fixture.hpp"
+#include "review.hpp"
 #include "themis/device_tree.hpp"
 extern "C" std::uint32_t cycles();
 extern "C" void counter_start();
@@ -55,6 +56,27 @@ extern "C" void run_qualification()
     check(bool(board.value.find("/memory")));
     check(bool(board.value.alias("serial0")));
     check(bool(board.value.alias("serial0").value.translated_reg()));
+    auto reviewed = themis::device_tree::parse(themis_assets::review_dtb);
+    check(bool(reviewed));
+    for (auto path :
+         {"/pic/structural", "/inherited/middle/leaf", "/explicit", "/indirect", "/cascade"})
+    {
+        auto irq = reviewed.value.find(path).value.interrupt();
+        check(bool(irq) && irq.value.provider.name() == "pic");
+    }
+    check(reviewed.value.find("/inherited/override").value.interrupt().value.provider.name() ==
+          "other");
+    check(reviewed.value.find("/cascade/child").value.interrupt().value.provider.name() ==
+          "cascade");
+    check(reviewed.value.find("/extended").value.interrupt(1).value.provider.name() == "pic");
+    for (auto path : {"/cyclic", "/self", "/dangling", "/invalid-parent", "/bad-controller-user",
+                      "/bad-extended", "/no-cells-user", "/short-args"})
+        check(reviewed.value.find(path).value.interrupt().status == themis::error::malformed);
+    for (auto path : {"/nexus/child", "/nexus-user", "/extended-nexus"})
+        check(reviewed.value.find(path).value.interrupt().status == themis::error::unsupported);
+    auto strings = reviewed.value.find("/strings").value;
+    check(strings.property("non-ascii").value.string().status == themis::error::malformed);
+    check(strings.property("empty").value.string().value.empty());
     const auto before = cycles();
     for (int i = 0; i < 100; ++i)
         check(tree.find("/soc/serial@100").value.translated_reg().value.address == 0x40000100);

@@ -22,3 +22,8 @@ all eight independent ARM installed-consumer links. Physical qualification is
 manual and is never silently inferred from CI. Host ASan non-PIE/LSan-disabled
 and TSan ASLR workarounds used on the development machine are environment-specific;
 standard CI should use its native sanitizer configuration.
+
+For the reviewed candidate, use `docs/review-resolution.md` as the current report.
+The original report and evidence are explicitly marked as the ed18dad baseline.
+Disconnected hardware must remain pending in the verification ledger; a prior
+binary's pass is not a substitute for final-revision qualification.

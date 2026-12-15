@@ -70,14 +70,35 @@ entries and L a property's bytes. Parse defaults: B <= 16 MiB, N <= 4096, D <= 6
 64 MiB of charged scan work. Depth limits cannot exceed 64. Exceeding a configured
 limit is resource_limit. Parsing uses fixed arrays totaling 320 bytes plus local
 frames; it does not build a second tree. Structural validation rescans for
-uniqueness: worst-case O(B*(N+P)+R²), bounded by the work budget plus a bounded
-in-progress token scan. Resource limits do not constitute a timing deadline.
+uniqueness: worst-case O(B*(N+P)+R²), bounded by the work budget with name bytes charged before access and payloads charged before typed decoding. Resource limits do not constitute a timing deadline.
 
 Root access is O(B) worst case (leading NOPs); property lookup is O(B) worst case,
 cell access O(1), string operations O(L). Parent/sibling/next-node scans are O(B).
-Path lookup is O(D*B); compatible discovery and phandle lookup may reach O(N*B)
-through repeated property scans. Iterating indexed properties is O(P*B) overall.
+Path lookup is O(D*B); compatible discovery and phandle lookup are O(B)
+through sequential token/property scans. Iterating indexed properties is O(P*B) overall.
 Reg decoding is O(B); bus translation O(D*B), plus per-bus range scanning.
-Provider references can cost O(A*N*B), and interrupt-parent search O(D*B) plus
-phandle lookup. Queries are finite on validated blobs, but have no separate work
+Provider references can cost O(A*B), and interrupt-parent graph traversal O(N*B), including cycle detection. Queries are finite on validated blobs, but have no separate work
 budget. Choose small board descriptions and measure hot paths on the target.
+
+## Reviewed interrupt-parent semantics
+
+DTSpec v0.4 §2.4 defines a logical interrupt graph. At each node, take its
+explicit interrupt-parent edge if present; otherwise take its structural parent.
+Continue through intermediate nodes until the first #interrupt-cells domain,
+not merely until the first explicit edge. Stop at the immediate controller even
+when that controller itself cascades upstream. Cycles and dangling/ill-shaped
+parent references are malformed. A controller marker must have an empty value.
+Domains with interrupt-map routing remain unsupported; they are never silently
+flattened into a direct-controller reference. Extended tuples keep precedence.
+
+## Property string policy
+
+DTSpec v0.4 §2.2.4 describes printable, NUL-terminated strings without mandating
+an ASCII-only encoding. Themis deliberately supports printable ASCII bytes
+0x20–0x7e plus NUL terminators, without locale/Unicode tables. This is a supported
+subset, not a claim that the specification forbids every non-ASCII encoding.
+Tabs, newlines, DEL and unterminated values fail string decoding. Empty strings
+and empty entries within a generic string list are accepted; a zero-byte payload
+is not a terminated string. Compatible additionally requires nonempty entries.
+Parse applies this subset to compatible/model/status/device_type; other payloads
+remain opaque, and bytes() exposes non-ASCII/binary data unchanged.
