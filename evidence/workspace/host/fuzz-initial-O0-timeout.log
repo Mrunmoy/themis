@@ -1,0 +1,117 @@
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 869470037
+INFO: Loaded 1 modules   (2325 inline 8-bit counters): 2325 [0x5fa6aafb7ab0, 0x5fa6aafb83c5), 
+INFO: Loaded 1 PC tables (2325 PCs): 2325 [0x5fa6aafb83c8,0x5fa6aafc1518), 
+INFO:       28 files found in build/workspace-corpus
+INFO: seed corpus: files: 28 min: 510b max: 264044b total: 814355b rss: 33Mb
+#29	INITED cov: 1131 ft: 3654 corp: 26/794Kb exec/s: 1 rss: 45Mb
+#31	NEW    cov: 1134 ft: 3686 corp: 27/794Kb lim: 264044 exec/s: 1 rss: 46Mb L: 523/264044 MS: 2 ChangeBit-InsertRepeatedBytes-
+#32	pulse  cov: 1134 ft: 3764 corp: 27/794Kb lim: 264044 exec/s: 1 rss: 46Mb
+#32	NEW    cov: 1139 ft: 3764 corp: 28/795Kb lim: 264044 exec/s: 1 rss: 46Mb L: 510/264044 MS: 1 CrossOver-
+#33	NEW    cov: 1143 ft: 3792 corp: 29/798Kb lim: 264044 exec/s: 1 rss: 46Mb L: 2854/264044 MS: 1 CMP- DE: "lb\000\000PQ\000\000"-
+#38	NEW    cov: 1144 ft: 3803 corp: 30/812Kb lim: 264044 exec/s: 2 rss: 47Mb L: 14886/264044 MS: 5 CopyPart-EraseBytes-ChangeBit-PersAutoDict-EraseBytes- DE: "lb\000\000PQ\000\000"-
+#44	NEW    cov: 1146 ft: 3816 corp: 31/815Kb lim: 264044 exec/s: 2 rss: 47Mb L: 2854/264044 MS: 1 PersAutoDict- DE: "lb\000\000PQ\000\000"-
+#46	NEW    cov: 1150 ft: 3843 corp: 32/816Kb lim: 264044 exec/s: 2 rss: 47Mb L: 1310/264044 MS: 2 ChangeASCIIInt-ShuffleBytes-
+#47	NEW    cov: 1154 ft: 3962 corp: 33/833Kb lim: 264044 exec/s: 2 rss: 47Mb L: 16934/264044 MS: 1 CMP- DE: " \000"-
+#48	NEW    cov: 1155 ft: 3975 corp: 34/838Kb lim: 264044 exec/s: 2 rss: 47Mb L: 5158/264044 MS: 1 ChangeByte-
+#49	NEW    cov: 1155 ft: 3991 corp: 35/838Kb lim: 264044 exec/s: 2 rss: 47Mb L: 514/264044 MS: 1 CopyPart-
+#50	NEW    cov: 1155 ft: 4101 corp: 36/845Kb lim: 264044 exec/s: 2 rss: 48Mb L: 6463/264044 MS: 1 CrossOver-
+#51	NEW    cov: 1155 ft: 4111 corp: 37/847Kb lim: 264044 exec/s: 3 rss: 48Mb L: 2758/264044 MS: 1 CopyPart-
+	NEW_FUNC[1/1]: 0x5fa6aaf5d3f0  (${REPO}/build/fuzz18/themis_fuzz+0x2203f0)
+#62	NEW    cov: 1170 ft: 4178 corp: 38/921Kb lim: 264044 exec/s: 3 rss: 48Mb L: 75302/264044 MS: 1 ChangeASCIIInt-
+#63	NEW    cov: 1170 ft: 4227 corp: 39/986Kb lim: 264044 exec/s: 3 rss: 49Mb L: 67114/264044 MS: 1 CMP- DE: "-\000\000\000"-
+#64	pulse  cov: 1170 ft: 4229 corp: 39/986Kb lim: 264044 exec/s: 3 rss: 49Mb
+#64	NEW    cov: 1170 ft: 4229 corp: 40/991Kb lim: 264044 exec/s: 3 rss: 49Mb L: 4646/264044 MS: 1 ChangeASCIIInt-
+#75	NEW    cov: 1172 ft: 4231 corp: 41/991Kb lim: 264044 exec/s: 4 rss: 49Mb L: 514/264044 MS: 1 ChangeBit-
+#76	NEW    cov: 1177 ft: 4256 corp: 42/994Kb lim: 264044 exec/s: 4 rss: 49Mb L: 2414/264044 MS: 1 ChangeASCIIInt-
+#82	NEW    cov: 1177 ft: 4262 corp: 43/1002Kb lim: 264044 exec/s: 4 rss: 50Mb L: 8742/264044 MS: 1 ShuffleBytes-
+#83	NEW    cov: 1177 ft: 4274 corp: 44/1005Kb lim: 264044 exec/s: 4 rss: 50Mb L: 2414/264044 MS: 1 ChangeBinInt-
+#94	NEW    cov: 1179 ft: 4282 corp: 45/1009Kb lim: 264044 exec/s: 5 rss: 50Mb L: 4646/264044 MS: 1 ChangeByte-
+#97	NEW    cov: 1179 ft: 4288 corp: 46/1010Kb lim: 264044 exec/s: 5 rss: 50Mb L: 514/264044 MS: 3 ChangeASCIIInt-ChangeASCIIInt-ShuffleBytes-
+#98	NEW    cov: 1179 ft: 4331 corp: 47/1010Kb lim: 264044 exec/s: 5 rss: 50Mb L: 514/264044 MS: 1 ChangeByte-
+#99	NEW    cov: 1180 ft: 4348 corp: 48/1013Kb lim: 264044 exec/s: 5 rss: 50Mb L: 2767/264044 MS: 1 InsertRepeatedBytes-
+#101	NEW    cov: 1182 ft: 4365 corp: 49/1029Kb lim: 264044 exec/s: 5 rss: 51Mb L: 16934/264044 MS: 2 ChangeBit-CMP- DE: "\377\377Q\220\000\006\323\347"-
+#105	NEW    cov: 1182 ft: 4409 corp: 50/1095Kb lim: 264044 exec/s: 6 rss: 51Mb L: 67122/264044 MS: 4 ChangeBinInt-ChangeBit-ChangeBinInt-CMP- DE: "\377\377\377\377\002\377\377\273"-
+#111	NEW    cov: 1182 ft: 4422 corp: 51/1095Kb lim: 264044 exec/s: 6 rss: 51Mb L: 514/264044 MS: 1 ChangeBinInt-
+#112	NEW    cov: 1182 ft: 4423 corp: 52/1132Kb lim: 264044 exec/s: 6 rss: 52Mb L: 37791/264044 MS: 1 CrossOver-
+#113	NEW    cov: 1185 ft: 4426 corp: 53/1133Kb lim: 264044 exec/s: 6 rss: 52Mb L: 514/264044 MS: 1 CrossOver-
+#119	NEW    cov: 1185 ft: 4449 corp: 54/1135Kb lim: 264044 exec/s: 7 rss: 52Mb L: 2414/264044 MS: 1 ChangeASCIIInt-
+#120	NEW    cov: 1185 ft: 4461 corp: 55/1393Kb lim: 264044 exec/s: 5 rss: 53Mb L: 264044/264044 MS: 1 PersAutoDict- DE: "\377\377Q\220\000\006\323\347"-
+#128	pulse  cov: 1185 ft: 4461 corp: 55/1393Kb lim: 264044 exec/s: 5 rss: 57Mb
+#133	NEW    cov: 1185 ft: 4465 corp: 56/1430Kb lim: 264044 exec/s: 5 rss: 58Mb L: 37414/264044 MS: 1 ChangeByte-
+#134	NEW    cov: 1185 ft: 4474 corp: 57/1687Kb lim: 264044 exec/s: 4 rss: 59Mb L: 264044/264044 MS: 1 CopyPart-
+#151	NEW    cov: 1185 ft: 4531 corp: 58/1688Kb lim: 264044 exec/s: 5 rss: 60Mb L: 514/264044 MS: 2 ChangeBit-ChangeBit-
+#158	REDUCE cov: 1185 ft: 4531 corp: 58/1669Kb lim: 264044 exec/s: 4 rss: 61Mb L: 55700/264044 MS: 2 ChangeByte-EraseBytes-
+#174	NEW    cov: 1185 ft: 4538 corp: 59/1685Kb lim: 264044 exec/s: 5 rss: 62Mb L: 16934/264044 MS: 1 ChangeBit-
+#175	NEW    cov: 1186 ft: 4544 corp: 60/1688Kb lim: 264044 exec/s: 5 rss: 62Mb L: 2414/264044 MS: 1 CrossOver-
+#178	NEW    cov: 1186 ft: 4545 corp: 61/1688Kb lim: 264044 exec/s: 5 rss: 62Mb L: 514/264044 MS: 3 ChangeByte-CopyPart-ChangeByte-
+#184	NEW    cov: 1188 ft: 4547 corp: 62/1689Kb lim: 264044 exec/s: 5 rss: 62Mb L: 515/264044 MS: 1 InsertByte-
+#188	NEW    cov: 1188 ft: 4553 corp: 63/1691Kb lim: 264044 exec/s: 5 rss: 62Mb L: 2414/264044 MS: 4 ChangeBinInt-PersAutoDict-ShuffleBytes-PersAutoDict- DE: " \000"-"-\000\000\000"-
+#205	NEW    cov: 1188 ft: 4570 corp: 64/1949Kb lim: 264044 exec/s: 5 rss: 64Mb L: 264044/264044 MS: 2 ChangeASCIIInt-CMP- DE: "diagnostic-18"-
+#206	NEW    cov: 1188 ft: 4573 corp: 65/1953Kb lim: 264044 exec/s: 5 rss: 65Mb L: 4646/264044 MS: 1 ChangeBinInt-
+#207	NEW    cov: 1188 ft: 4574 corp: 66/2126Kb lim: 264044 exec/s: 5 rss: 66Mb L: 176809/264044 MS: 1 CrossOver-
+#213	NEW    cov: 1188 ft: 4581 corp: 67/2191Kb lim: 264044 exec/s: 5 rss: 66Mb L: 66412/264044 MS: 1 ShuffleBytes-
+#225	NEW    cov: 1192 ft: 4586 corp: 68/2197Kb lim: 264044 exec/s: 5 rss: 66Mb L: 6463/264044 MS: 2 ChangeBit-CMP- DE: "\3729\001\0000R\000\000"-
+#230	NEW    cov: 1192 ft: 4588 corp: 69/2202Kb lim: 264044 exec/s: 5 rss: 66Mb L: 4646/264044 MS: 5 ChangeBit-CrossOver-ChangeBit-ChangeByte-ChangeBit-
+#235	NEW    cov: 1192 ft: 4589 corp: 70/2239Kb lim: 264044 exec/s: 5 rss: 67Mb L: 37835/264044 MS: 5 PersAutoDict-ChangeByte-ChangeASCIIInt-CrossOver-InsertByte- DE: " \000"-
+#236	NEW    cov: 1192 ft: 4592 corp: 71/2368Kb lim: 264044 exec/s: 5 rss: 67Mb L: 131948/264044 MS: 1 CopyPart-
+#256	pulse  cov: 1192 ft: 4592 corp: 71/2368Kb lim: 264044 exec/s: 5 rss: 70Mb
+#262	NEW    cov: 1192 ft: 4603 corp: 72/2384Kb lim: 264044 exec/s: 5 rss: 71Mb L: 16934/264044 MS: 1 ChangeByte-
+#267	REDUCE cov: 1192 ft: 4603 corp: 72/2377Kb lim: 264044 exec/s: 6 rss: 71Mb L: 7678/264044 MS: 5 ChangeASCIIInt-ChangeBit-ChangeBit-CMP-EraseBytes- DE: "\001\000R\200\000\005A\006"-
+#274	NEW    cov: 1192 ft: 4610 corp: 73/2378Kb lim: 264044 exec/s: 6 rss: 71Mb L: 514/264044 MS: 2 ChangeASCIIInt-ShuffleBytes-
+#286	NEW    cov: 1192 ft: 4616 corp: 74/2414Kb lim: 264044 exec/s: 6 rss: 71Mb L: 37414/264044 MS: 2 ChangeASCIIInt-ChangeByte-
+#287	NEW    cov: 1193 ft: 4628 corp: 75/2417Kb lim: 264044 exec/s: 6 rss: 72Mb L: 2415/264044 MS: 1 InsertByte-
+#313	NEW    cov: 1193 ft: 4629 corp: 76/2545Kb lim: 264044 exec/s: 6 rss: 73Mb L: 131948/264044 MS: 1 PersAutoDict- DE: "\377\377\377\377\002\377\377\273"-
+#314	NEW    cov: 1193 ft: 4635 corp: 77/2550Kb lim: 264044 exec/s: 6 rss: 73Mb L: 4646/264044 MS: 1 ChangeBinInt-
+#320	NEW    cov: 1193 ft: 4652 corp: 78/2808Kb lim: 264044 exec/s: 6 rss: 74Mb L: 264044/264044 MS: 1 ChangeBit-
+#338	NEW    cov: 1193 ft: 4653 corp: 79/2937Kb lim: 264044 exec/s: 6 rss: 77Mb L: 131950/264044 MS: 3 PersAutoDict-PersAutoDict-PersAutoDict- DE: "diagnostic-18"-"-\000\000\000"-" \000"-
+#347	NEW    cov: 1193 ft: 4765 corp: 80/3113Kb lim: 264044 exec/s: 6 rss: 79Mb L: 180440/264044 MS: 4 ChangeByte-CopyPart-PersAutoDict-CrossOver- DE: " \000"-
+#364	NEW    cov: 1193 ft: 4766 corp: 81/3242Kb lim: 264044 exec/s: 6 rss: 80Mb L: 131948/264044 MS: 2 ChangeASCIIInt-CopyPart-
+#392	NEW    cov: 1196 ft: 4770 corp: 82/3242Kb lim: 264044 exec/s: 7 rss: 82Mb L: 542/264044 MS: 3 ChangeBit-InsertRepeatedBytes-ChangeBinInt-
+#398	NEW    cov: 1196 ft: 4772 corp: 83/3243Kb lim: 264044 exec/s: 7 rss: 82Mb L: 518/264044 MS: 1 PersAutoDict- DE: "\001\000R\200\000\005A\006"-
+#404	NEW    cov: 1196 ft: 4775 corp: 84/3245Kb lim: 264044 exec/s: 7 rss: 82Mb L: 2414/264044 MS: 1 ChangeBit-
+#425	REDUCE cov: 1196 ft: 4775 corp: 84/3244Kb lim: 264044 exec/s: 7 rss: 83Mb L: 1757/264044 MS: 1 EraseBytes-
+#431	NEW    cov: 1197 ft: 4777 corp: 85/3245Kb lim: 264044 exec/s: 7 rss: 83Mb L: 514/264044 MS: 1 ChangeBinInt-
+#452	NEW    cov: 1197 ft: 4806 corp: 86/3247Kb lim: 264044 exec/s: 8 rss: 84Mb L: 2414/264044 MS: 1 PersAutoDict- DE: "\3729\001\0000R\000\000"-
+#473	NEW    cov: 1197 ft: 4812 corp: 87/3505Kb lim: 264044 exec/s: 8 rss: 85Mb L: 264044/264044 MS: 1 ChangeBit-
+#493	NEW    cov: 1197 ft: 4833 corp: 88/3512Kb lim: 264044 exec/s: 8 rss: 87Mb L: 6946/264044 MS: 5 ChangeBinInt-InsertByte-PersAutoDict-ChangeBinInt-CopyPart- DE: "\001\000R\200\000\005A\006"-
+#494	NEW    cov: 1197 ft: 4857 corp: 89/3516Kb lim: 264044 exec/s: 8 rss: 87Mb L: 4646/264044 MS: 1 ShuffleBytes-
+#496	NEW    cov: 1197 ft: 4859 corp: 90/3525Kb lim: 264044 exec/s: 8 rss: 87Mb L: 9068/264044 MS: 2 ChangeASCIIInt-CopyPart-
+#512	pulse  cov: 1197 ft: 4859 corp: 90/3525Kb lim: 264044 exec/s: 8 rss: 87Mb
+#524	NEW    cov: 1197 ft: 4879 corp: 91/3609Kb lim: 264044 exec/s: 8 rss: 89Mb L: 85493/264044 MS: 3 ChangeBit-CMP-CrossOver- DE: "diagnostic-17"-
+#527	NEW    cov: 1197 ft: 4885 corp: 92/3611Kb lim: 264044 exec/s: 8 rss: 89Mb L: 2414/264044 MS: 3 ShuffleBytes-ChangeASCIIInt-CrossOver-
+#528	NEW    cov: 1197 ft: 4886 corp: 93/3620Kb lim: 264044 exec/s: 8 rss: 89Mb L: 9068/264044 MS: 1 ShuffleBytes-
+#529	NEW    cov: 1199 ft: 4888 corp: 94/3621Kb lim: 264044 exec/s: 8 rss: 89Mb L: 514/264044 MS: 1 ChangeBinInt-
+#530	NEW    cov: 1199 ft: 4891 corp: 95/3623Kb lim: 264044 exec/s: 8 rss: 89Mb L: 2414/264044 MS: 1 ChangeByte-
+#534	NEW    cov: 1200 ft: 4892 corp: 96/3630Kb lim: 264044 exec/s: 9 rss: 89Mb L: 6954/264044 MS: 4 CMP-ChangeASCIIInt-ChangeBit-PersAutoDict- DE: "diagnostic-20"-"\377\377\377\377\002\377\377\273"-
+#550	NEW    cov: 1200 ft: 4895 corp: 97/3630Kb lim: 264044 exec/s: 9 rss: 89Mb L: 514/264044 MS: 1 CopyPart-
+#552	NEW    cov: 1200 ft: 4901 corp: 98/3888Kb lim: 264044 exec/s: 7 rss: 91Mb L: 264044/264044 MS: 2 ChangeByte-CopyPart-
+#555	REDUCE cov: 1200 ft: 4901 corp: 98/3880Kb lim: 264044 exec/s: 7 rss: 93Mb L: 47319/264044 MS: 3 PersAutoDict-CMP-EraseBytes- DE: "-\000\000\000"-"\001g"-
+#556	NEW    cov: 1201 ft: 4902 corp: 99/3882Kb lim: 264044 exec/s: 7 rss: 93Mb L: 2599/264044 MS: 1 InsertByte-
+#587	NEW    cov: 1201 ft: 4905 corp: 100/3887Kb lim: 264044 exec/s: 7 rss: 96Mb L: 4646/264044 MS: 1 CopyPart-
+#588	NEW    cov: 1201 ft: 4908 corp: 101/3903Kb lim: 264044 exec/s: 7 rss: 96Mb L: 16934/264044 MS: 1 ChangeByte-
+ALARM: working on the last Unit for 5 seconds
+       and the timeout value is 5 (use -timeout=N to change)
+MS: 1 ShuffleBytes-; base unit: 7e421af681d1c10c1af4b97e7c8453ffa39d3a14
+artifact_prefix='./'; Test unit written to ./timeout-7e421af681d1c10c1af4b97e7c8453ffa39d3a14
+==785792== ERROR: libFuzzer: timeout after 5 seconds
+    #0 0x5fa6aaee51a3  (${REPO}/build/fuzz18/themis_fuzz+0x1a81a3)
+    #1 0x5fa6aaddf50a  (${REPO}/build/fuzz18/themis_fuzz+0xa250a)
+    #2 0x5fa6aadbb644  (${REPO}/build/fuzz18/themis_fuzz+0x7e644)
+    #3 0x7d627b84278f  (/nix/store/fjkx1l5cnskzrqacf08z7i8z17256w0j-glibc-2.42-61/lib/libc.so.6+0x4278f) (BuildId: 07dd754466814ee325a07b385e856af2881336f0)
+    #4 0x5fa6aaf4625b  (${REPO}/build/fuzz18/themis_fuzz+0x20925b)
+    #5 0x5fa6aaf44c96  (${REPO}/build/fuzz18/themis_fuzz+0x207c96)
+    #6 0x5fa6aaf32c90  (${REPO}/build/fuzz18/themis_fuzz+0x1f5c90)
+    #7 0x5fa6aaf36b9e  (${REPO}/build/fuzz18/themis_fuzz+0x1f9b9e)
+    #8 0x5fa6aaf276aa  (${REPO}/build/fuzz18/themis_fuzz+0x1ea6aa)
+    #9 0x5fa6aadbc0b4  (${REPO}/build/fuzz18/themis_fuzz+0x7f0b4)
+    #10 0x5fa6aadbcc43  (${REPO}/build/fuzz18/themis_fuzz+0x7fc43)
+    #11 0x5fa6aadbe1d7  (${REPO}/build/fuzz18/themis_fuzz+0x811d7)
+    #12 0x5fa6aadbf167  (${REPO}/build/fuzz18/themis_fuzz+0x82167)
+    #13 0x5fa6aad9f6a9  (${REPO}/build/fuzz18/themis_fuzz+0x626a9)
+    #14 0x5fa6aad85f32  (${REPO}/build/fuzz18/themis_fuzz+0x48f32)
+    #15 0x7d627b82b284  (/nix/store/fjkx1l5cnskzrqacf08z7i8z17256w0j-glibc-2.42-61/lib/libc.so.6+0x2b284) (BuildId: 07dd754466814ee325a07b385e856af2881336f0)
+    #16 0x7d627b82b337  (/nix/store/fjkx1l5cnskzrqacf08z7i8z17256w0j-glibc-2.42-61/lib/libc.so.6+0x2b337) (BuildId: 07dd754466814ee325a07b385e856af2881336f0)
+    #17 0x5fa6aad85f74  (${REPO}/build/fuzz18/themis_fuzz+0x48f74)
+
+SUMMARY: libFuzzer: timeout

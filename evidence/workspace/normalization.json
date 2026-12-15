@@ -1,0 +1,58 @@
+{
+  "rule": "Only local checkout and CI home path prefixes are replaced; complete original bytes remain in the raw evidence archive. No attribution, failure or result is removed.",
+  "files": {
+    "experiments/workspace/results/f207/results.json": {
+      "raw_sha256": "850430dc2b592e7bb1344e1955fabed2b11982b855f3050fab57a63aa69c9943",
+      "normalized_sha256": "d5473e69024add9bd72aec4896e2d2e5f69098264278a3fd98026b5516709d9e"
+    },
+    "experiments/workspace/results/h743-soft/results.json": {
+      "raw_sha256": "db662a5c53c3113f77cb92c7f4c294634027e5ed23e003c480446ea40c2f16e1",
+      "normalized_sha256": "3dd76533cd9c959daf5901278efc84539f5d6f341c0789749dd65100f2748e25"
+    },
+    "experiments/workspace/results/pynq-soft/results.json": {
+      "raw_sha256": "4b912925a0e2846e7d6dbd6d324da88309e640997107d2e8e2b33c05b565e6b3",
+      "normalized_sha256": "f4afcffb27c014782fde334c46ecf126d5f09d4cb0a663cd25bd2f403094fbd2"
+    },
+    "experiments/workspace/results/f407-soft/results.json": {
+      "raw_sha256": "8779e5979d1c0b5bff3eae95302d76fe1ef82a10f3ffcf0600787293fcc8e741",
+      "normalized_sha256": "2d54e4edf7428d31be5c59bfcee24a0fe6a29ae3a97b5d1f6406786e227454fa"
+    },
+    "experiments/workspace/results/zed-soft/results.json": {
+      "raw_sha256": "e1295c380b7dec173d343434b99f52a0f2a9f3d7843602d5e6220ffd7d479582",
+      "normalized_sha256": "20b10659f4b067c7a8b0afbdbe9708961bfc5ab6c5c0d0c6696333f44aea61b7"
+    },
+    "evidence/workspace/host/local-expanded-test-build-failure.log": {
+      "raw_sha256": "30e141ed719ff2acf96964a8ee31aa6342fd83e2658acf15d5a13988b43a5159",
+      "normalized_sha256": "813ba27342db6913cc72bd0539511e69c748eab13af77fdd9dbd57681cfd4f4e"
+    },
+    "evidence/workspace/host/native-tests.log": {
+      "raw_sha256": "255478c09f556dbee127b1b486358124961e80f4f1c1c8026e6278f0ebf8d99b",
+      "normalized_sha256": "16e0c422bd4d8e6fd8e276f9df5e0cf5e2770f94c92dc401793407eeec5c8312"
+    },
+    "evidence/workspace/host/sanitizer-tests.log": {
+      "raw_sha256": "96ff55be6db1dbf37b1e9ce75a047afe8c80d19f8cdd70760e57b82d603fdc40",
+      "normalized_sha256": "2c0c3e1a7577efd95867110b0e77631af812ffc08924971bce55c5e1474f042f"
+    },
+    "evidence/workspace/host/fuzz-initial-O0-timeout.log": {
+      "raw_sha256": "cc31cb189b79af026467837a9ef36044a0afaf1bb1b041f375b55f66868fcf3d",
+      "normalized_sha256": "16d0d39b77e2bfb4baaa0ff4741e9d262f4d22a0912040a954b146b5f8a74ae3"
+    },
+    "evidence/workspace/host/ci-initial-host-compile-failure.log": {
+      "raw_sha256": "1a5a4871e1a2c82653dd8b6a5c67acbadae96f912e55e90b0482ccf8d61e4685",
+      "normalized_sha256": "a2f882aa80940c1497867d6556a4ed771b10e6ca1600dbec201635fd0e1531aa"
+    },
+    "evidence/workspace/host/arm-consumers.log": {
+      "raw_sha256": "ccc088aa3f9cf824fc8cf156b9a931f73afbb399097e78b9a1c666edc10022dc",
+      "normalized_sha256": "df0fc257a697b72eef22a1c17f301d6fb3d9cc4311edd0c46729bb61f65aa480"
+    },
+    "evidence/workspace/host/native-build.log": {
+      "raw_sha256": "22058aba03388394be14221976e296b9cf5419a1ce44948c7a7bd82d32357e57",
+      "normalized_sha256": "b2495af6982a64dff32bd7e4ef92ba34bdc9a4cc3642d0d842856d7eb47fcb0b"
+    },
+    "evidence/workspace/host/sanitizer-build.log": {
+      "raw_sha256": "96cfb854ffff111ed1313f9a5743538a8912aa122a9b132f62c19052e9c89734",
+      "normalized_sha256": "fc02211be2fef14389319e4679d9c2eb5f811fb731a75ca409b12f3e95b8784b"
+    }
+  },
+  "raw_archive_sha256": "6d4a2a31f55a74298a333c59029fea95145b33a658a071fa130c958a94b2598b"
+}

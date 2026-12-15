@@ -29,6 +29,9 @@ if (!region) return region.status;
 // The application chooses the appropriate binding and driver for this region.
 ```
 
+For large trees, optional [caller-provided validation workspace](docs/api.md#optional-validation-workspace)
+accelerates duplicate checking while retaining allocation-free, borrowed views.
+
 ## Build and install
 
 Requires CMake 3.20+, C++20 and Ninja. Host tests/tooling additionally use Python 3,
@@ -66,7 +69,8 @@ No mandatory YAML, HAL generation or proprietary DTS compiler exists.
 - [API and lifetime contract](docs/api.md)
 - [Design](docs/design.md)
 - [Capabilities and limits](docs/capabilities.md)
-- [Final review and qualification report](docs/r1-qualification.md)
+- [Workspace implementation and qualification](docs/workspace-qualification.md)
+- [Historical R1 qualification](docs/r1-qualification.md)
 - [Historical provenance](docs/provenance.md)
 - [Standards and hardware references](reference/README.md)
 

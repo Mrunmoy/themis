@@ -1,0 +1,6 @@
+[0/1] Re-running CMake...
+-- Configuring done
+-- Generating done
+-- Build files have been written to: ${REPO}/build/native
+[1/2] Building CXX object CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o
+[2/2] Linking CXX executable themis_workspace

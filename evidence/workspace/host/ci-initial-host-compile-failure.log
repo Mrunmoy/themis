@@ -1,0 +1,338 @@
+﻿2026-12-15T21:14:44.1253042Z Current runner version: '2.338.2'
+2026-12-15T21:14:44.1281714Z ##[group]Runner Image Provisioner
+2026-12-15T21:14:44.1282767Z Hosted Compute Agent
+2026-12-15T21:14:44.1283776Z Version: 20261111.635
+2026-12-15T21:14:44.1284626Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-15T21:14:44.1285571Z Build Date: 2026-11-11T01:49:01Z
+2026-12-15T21:14:44.1286577Z Worker ID: {666f54f5-fddd-4152-a266-2d42b9a34226}
+2026-12-15T21:14:44.1287496Z Region: westus2
+2026-12-15T21:14:44.1288297Z Cloud: Azure
+2026-12-15T21:14:44.1289018Z ##[endgroup]
+2026-12-15T21:14:44.1290769Z ##[group]Operating System
+2026-12-15T21:14:44.1291682Z Ubuntu
+2026-12-15T21:14:44.1292354Z 24.04.5
+2026-12-15T21:14:44.1292987Z LTS
+2026-12-15T21:14:44.1293990Z ##[endgroup]
+2026-12-15T21:14:44.1294710Z ##[group]Runner Image
+2026-12-15T21:14:44.1295574Z Image: ubuntu-24.04
+2026-12-15T21:14:44.1296333Z Version: 20261129.29.1
+2026-12-15T21:14:44.1298041Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-15T21:14:44.1300123Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-15T21:14:44.1301471Z ##[endgroup]
+2026-12-15T21:14:44.1303059Z ##[group]GITHUB_TOKEN Permissions
+2026-12-15T21:14:44.1305932Z Contents: read
+2026-12-15T21:14:44.1306683Z Metadata: read
+2026-12-15T21:14:44.1307419Z Packages: read
+2026-12-15T21:14:44.1308226Z ##[endgroup]
+2026-12-15T21:14:44.1311065Z Secret source: Actions
+2026-12-15T21:14:44.1312360Z Cache mode: write
+2026-12-15T21:14:44.1313717Z Prepare workflow directory
+2026-12-15T21:14:44.1805313Z Prepare all required actions
+2026-12-15T21:14:44.1860562Z Getting action download info
+2026-12-15T21:14:44.6237588Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-15T21:14:44.9451668Z Complete job name: host (g++)
+2026-12-15T21:14:45.0334188Z ##[group]Run actions/checkout@v4
+2026-12-15T21:14:45.0334969Z with:
+2026-12-15T21:14:45.0335329Z   repository: Mrunmoy/themis
+2026-12-15T21:14:45.0338610Z   token: ***
+2026-12-15T21:14:45.0338965Z   ssh-strict: true
+2026-12-15T21:14:45.0339325Z   ssh-user: git
+2026-12-15T21:14:45.0339684Z   persist-credentials: true
+2026-12-15T21:14:45.0340076Z   clean: true
+2026-12-15T21:14:45.0340434Z   sparse-checkout-cone-mode: true
+2026-12-15T21:14:45.0340852Z   fetch-depth: 1
+2026-12-15T21:14:45.0341202Z   fetch-tags: false
+2026-12-15T21:14:45.0341559Z   show-progress: true
+2026-12-15T21:14:45.0341924Z   lfs: false
+2026-12-15T21:14:45.0342255Z   submodules: false
+2026-12-15T21:14:45.0342623Z   set-safe-directory: true
+2026-12-15T21:14:45.0343036Z   allow-unsafe-pr-checkout: false
+2026-12-15T21:14:45.0343858Z ##[endgroup]
+2026-12-15T21:14:45.8540895Z Syncing repository: Mrunmoy/themis
+2026-12-15T21:14:45.8542473Z ##[group]Getting Git version info
+2026-12-15T21:14:45.8559704Z Working directory is '${CI_REPO}'
+2026-12-15T21:14:45.8561610Z [command]/usr/bin/git version
+2026-12-15T21:14:45.8562186Z git version 2.56.1
+2026-12-15T21:14:45.8563812Z ##[endgroup]
+2026-12-15T21:14:45.8567749Z Temporarily overriding HOME='${CI_HOME_PATH}' before making global git config changes
+2026-12-15T21:14:45.8568901Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-15T21:14:45.8569840Z [command]/usr/bin/git config --global --add safe.directory ${CI_REPO}
+2026-12-15T21:14:45.9476337Z Deleting the contents of '${CI_REPO}'
+2026-12-15T21:14:45.9483921Z ##[group]Initializing the repository
+2026-12-15T21:14:45.9485074Z [command]/usr/bin/git init ${CI_REPO}
+2026-12-15T21:14:46.1447749Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-15T21:14:46.1449446Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-15T21:14:46.1450644Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-15T21:14:46.1451932Z hint: call:
+2026-12-15T21:14:46.1452472Z hint:
+2026-12-15T21:14:46.1453021Z hint: 	git config --global init.defaultBranch <name>
+2026-12-15T21:14:46.1454307Z hint:
+2026-12-15T21:14:46.1455351Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-15T21:14:46.1456770Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-15T21:14:46.1457885Z hint:
+2026-12-15T21:14:46.1458621Z hint: 	git branch -m <name>
+2026-12-15T21:14:46.1459485Z hint:
+2026-12-15T21:14:46.1460540Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-15T21:14:46.1462321Z Initialized empty Git repository in ${CI_REPO}/.git/
+2026-12-15T21:14:46.1472192Z [command]/usr/bin/git remote add origin https://github.com/Mrunmoy/themis
+2026-12-15T21:14:46.1528235Z ##[endgroup]
+2026-12-15T21:14:46.1529471Z ##[group]Disabling automatic garbage collection
+2026-12-15T21:14:46.1531398Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-15T21:14:46.1565892Z ##[endgroup]
+2026-12-15T21:14:46.1567186Z ##[group]Setting up auth
+2026-12-15T21:14:46.1570299Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-15T21:14:46.1604477Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-15T21:14:46.2183811Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-15T21:14:46.2216869Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-15T21:14:46.2439640Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-15T21:14:46.2472248Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-15T21:14:46.2675950Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-15T21:14:46.2821014Z ##[endgroup]
+2026-12-15T21:14:46.2828698Z ##[group]Fetching the repository
+2026-12-15T21:14:46.2830950Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a83e5303681bdd22a72bb624c4c59b5c246e905e:refs/remotes/origin/codex/themis-validation-workspace
+2026-12-15T21:14:46.6767473Z From https://github.com/Mrunmoy/themis
+2026-12-15T21:14:46.6770613Z  * [new ref]         a83e5303681bdd22a72bb624c4c59b5c246e905e -> origin/codex/themis-validation-workspace
+2026-12-15T21:14:46.6781528Z ##[endgroup]
+2026-12-15T21:14:46.6783098Z ##[group]Determining the checkout info
+2026-12-15T21:14:46.6785211Z ##[endgroup]
+2026-12-15T21:14:46.6788723Z [command]/usr/bin/git sparse-checkout disable
+2026-12-15T21:14:46.7124965Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-15T21:14:46.7156048Z ##[group]Checking out the ref
+2026-12-15T21:14:46.7168946Z [command]/usr/bin/git checkout --progress --force -B codex/themis-validation-workspace refs/remotes/origin/codex/themis-validation-workspace
+2026-12-15T21:14:46.7367126Z Switched to a new branch 'codex/themis-validation-workspace'
+2026-12-15T21:14:46.7382751Z branch 'codex/themis-validation-workspace' set up to track 'origin/codex/themis-validation-workspace'.
+2026-12-15T21:14:46.7386372Z ##[endgroup]
+2026-12-15T21:14:46.7424717Z [command]/usr/bin/git log -1 --format=%H
+2026-12-15T21:14:46.7448872Z a83e5303681bdd22a72bb624c4c59b5c246e905e
+2026-12-15T21:14:46.7722488Z ##[group]Run sudo apt-get update && sudo apt-get install -y ninja-build device-tree-compiler
+2026-12-15T21:14:46.7724818Z [36;1msudo apt-get update && sudo apt-get install -y ninja-build device-tree-compiler[0m
+2026-12-15T21:14:46.7767627Z shell: /usr/bin/bash -e {0}
+2026-12-15T21:14:46.7768575Z ##[endgroup]
+2026-12-15T21:14:46.9457568Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-15T21:14:47.0397081Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-15T21:14:47.0447367Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-15T21:14:47.0476840Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-15T21:14:47.0489724Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-15T21:14:47.0494879Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-15T21:14:47.1685931Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1549 kB]
+2026-12-15T21:14:47.1848473Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+2026-12-15T21:14:47.1885621Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+2026-12-15T21:14:47.2007747Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+2026-12-15T21:14:47.2045747Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+2026-12-15T21:14:47.2185480Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+2026-12-15T21:14:47.2225925Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+2026-12-15T21:14:47.2250062Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+2026-12-15T21:14:47.2569722Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+2026-12-15T21:14:47.3605698Z Get:16 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [965 kB]
+2026-12-15T21:14:47.3795017Z Get:17 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [12.7 kB]
+2026-12-15T21:14:47.3814867Z Get:18 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [887 kB]
+2026-12-15T21:14:47.4325050Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1312 kB]
+2026-12-15T21:14:47.4771241Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [260 kB]
+2026-12-15T21:14:47.4795659Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1290 kB]
+2026-12-15T21:14:47.4873654Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [274 kB]
+2026-12-15T21:14:47.4885331Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+2026-12-15T21:14:47.4975475Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+2026-12-15T21:14:47.4990790Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+2026-12-15T21:14:47.4997450Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+2026-12-15T21:14:52.4795757Z Fetched 14.5 MB in 2s (9581 kB/s)
+2026-12-15T21:14:53.7295714Z Reading package lists...
+2026-12-15T21:14:53.7641084Z Reading package lists...
+2026-12-15T21:14:54.0604897Z Building dependency tree...
+2026-12-15T21:14:54.0611813Z Reading state information...
+2026-12-15T21:14:54.2125735Z The following additional packages will be installed:
+2026-12-15T21:14:54.2126777Z   libfdt1
+2026-12-15T21:14:54.2317888Z The following NEW packages will be installed:
+2026-12-15T21:14:54.2328891Z   device-tree-compiler libfdt1 ninja-build
+2026-12-15T21:14:54.2528163Z 0 upgraded, 3 newly installed, 0 to remove and 181 not upgraded.
+2026-12-15T21:14:54.2529899Z Need to get 377 kB of archives.
+2026-12-15T21:14:54.2530628Z After this operation, 849 kB of additional disk space will be used.
+2026-12-15T21:14:54.2531300Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-15T21:14:54.2782064Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 ninja-build amd64 1.11.1-2 [129 kB]
+2026-12-15T21:14:54.2831221Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libfdt1 amd64 1.7.0-2build1 [20.1 kB]
+2026-12-15T21:14:54.2850927Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 device-tree-compiler amd64 1.7.0-2build1 [228 kB]
+2026-12-15T21:14:54.6779334Z Fetched 377 kB in 0s (6764 kB/s)
+2026-12-15T21:14:54.6981130Z Selecting previously unselected package ninja-build.
+2026-12-15T21:14:54.7260482Z (Reading database ... 
+2026-12-15T21:14:54.7264261Z (Reading database ... 5%
+2026-12-15T21:14:54.7269208Z (Reading database ... 10%
+2026-12-15T21:14:54.7269456Z (Reading database ... 15%
+2026-12-15T21:14:54.7269653Z (Reading database ... 20%
+2026-12-15T21:14:54.7269895Z (Reading database ... 25%
+2026-12-15T21:14:54.7270259Z (Reading database ... 30%
+2026-12-15T21:14:54.7270538Z (Reading database ... 35%
+2026-12-15T21:14:54.7270801Z (Reading database ... 40%
+2026-12-15T21:14:54.7271102Z (Reading database ... 45%
+2026-12-15T21:14:54.7271368Z (Reading database ... 50%
+2026-12-15T21:14:54.7326141Z (Reading database ... 55%
+2026-12-15T21:14:54.9664613Z (Reading database ... 60%
+2026-12-15T21:14:55.0485069Z (Reading database ... 65%
+2026-12-15T21:14:55.3520434Z (Reading database ... 70%
+2026-12-15T21:14:55.5786290Z (Reading database ... 75%
+2026-12-15T21:14:55.7413879Z (Reading database ... 80%
+2026-12-15T21:14:55.8336151Z (Reading database ... 85%
+2026-12-15T21:14:55.9033611Z (Reading database ... 90%
+2026-12-15T21:14:56.0299909Z (Reading database ... 95%
+2026-12-15T21:14:56.0300314Z (Reading database ... 100%
+2026-12-15T21:14:56.0300714Z (Reading database ... 217194 files and directories currently installed.)
+2026-12-15T21:14:56.0384139Z Preparing to unpack .../ninja-build_1.11.1-2_amd64.deb ...
+2026-12-15T21:14:56.0423880Z Unpacking ninja-build (1.11.1-2) ...
+2026-12-15T21:14:56.1271009Z Selecting previously unselected package libfdt1:amd64.
+2026-12-15T21:14:56.1397787Z Preparing to unpack .../libfdt1_1.7.0-2build1_amd64.deb ...
+2026-12-15T21:14:56.1414740Z Unpacking libfdt1:amd64 (1.7.0-2build1) ...
+2026-12-15T21:14:56.1715434Z Selecting previously unselected package device-tree-compiler.
+2026-12-15T21:14:56.1840063Z Preparing to unpack .../device-tree-compiler_1.7.0-2build1_amd64.deb ...
+2026-12-15T21:14:56.1847970Z Unpacking device-tree-compiler (1.7.0-2build1) ...
+2026-12-15T21:14:56.2321079Z Setting up libfdt1:amd64 (1.7.0-2build1) ...
+2026-12-15T21:14:56.2345764Z Setting up ninja-build (1.11.1-2) ...
+2026-12-15T21:14:56.2366348Z Setting up device-tree-compiler (1.7.0-2build1) ...
+2026-12-15T21:14:56.2389876Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-15T21:14:56.2422649Z Not building database; man-db/auto-update is not 'true'.
+2026-12-15T21:14:56.2434185Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+2026-12-15T21:14:57.8696411Z 
+2026-12-15T21:14:57.8697272Z Running kernel seems to be up-to-date.
+2026-12-15T21:14:57.8697793Z 
+2026-12-15T21:14:57.8698091Z No services need to be restarted.
+2026-12-15T21:14:57.8698445Z 
+2026-12-15T21:14:57.8698699Z No containers need to be restarted.
+2026-12-15T21:14:57.8699083Z 
+2026-12-15T21:14:57.8699373Z No user sessions are running outdated binaries.
+2026-12-15T21:14:57.8699765Z 
+2026-12-15T21:14:57.8700130Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-15T21:14:59.1354311Z ##[group]Run python3 tests/check_hygiene.py
+2026-12-15T21:14:59.1354634Z [36;1mpython3 tests/check_hygiene.py[0m
+2026-12-15T21:14:59.1392929Z shell: /usr/bin/bash -e {0}
+2026-12-15T21:14:59.1393139Z ##[endgroup]
+2026-12-15T21:14:59.1744607Z 299 Git inventory paths checked; no generated build/private-key/local-checkout leakage
+2026-12-15T21:14:59.1889473Z ##[group]Run scripts/build.sh -DCMAKE_CXX_COMPILER=g++
+2026-12-15T21:14:59.1889813Z [36;1mscripts/build.sh -DCMAKE_CXX_COMPILER=g++[0m
+2026-12-15T21:14:59.1928037Z shell: /usr/bin/bash -e {0}
+2026-12-15T21:14:59.1928247Z ##[endgroup]
+2026-12-15T21:14:59.6742166Z -- The CXX compiler identification is GNU 13.3.0
+2026-12-15T21:14:59.6891746Z -- Detecting CXX compiler ABI info
+2026-12-15T21:15:00.0614185Z -- Detecting CXX compiler ABI info - done
+2026-12-15T21:15:00.0733058Z -- Check for working CXX compiler: /usr/bin/g++ - skipped
+2026-12-15T21:15:00.0738139Z -- Detecting CXX compile features
+2026-12-15T21:15:00.0746803Z -- Detecting CXX compile features - done
+2026-12-15T21:15:00.1084584Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+2026-12-15T21:15:00.1948894Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+2026-12-15T21:15:00.1963753Z -- Found Threads: TRUE
+2026-12-15T21:15:00.3604874Z -- Found Python3: /usr/bin/python3.12 (found version "3.12.3") found components: Interpreter
+2026-12-15T21:15:00.4649219Z -- Configuring done (1.2s)
+2026-12-15T21:15:00.6104456Z -- Generating done (0.1s)
+2026-12-15T21:15:00.6105251Z -- Build files have been written to: ${CI_REPO}/build/native
+2026-12-15T21:15:00.6207611Z [1/25] Generating review.dtb
+2026-12-15T21:15:00.6209048Z ${CI_REPO}/tests/review.dts:35.21-89: Warning (interrupt_provider): /no-cells: Missing '#interrupt-cells' in interrupt provider
+2026-12-15T21:15:00.6210462Z ${CI_REPO}/tests/review.dts:43.15-59: Warning (interrupt_provider): /noctl: '#interrupt-cells' found, but node is not an interrupt provider
+2026-12-15T21:15:00.6211736Z ${CI_REPO}/build/native/review.dtb: Warning (interrupt_map): Failed prerequisite 'interrupt_provider'
+2026-12-15T21:15:00.6226152Z [2/25] Generating fixture.dtb
+2026-12-15T21:15:00.6227072Z ${CI_REPO}/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6271285Z [3/25] Generating extents.dtb
+2026-12-15T21:15:00.6273407Z ${CI_REPO}/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #address-cells (1) differs from / (2)
+2026-12-15T21:15:00.6294110Z ${CI_REPO}/tests/extents.dts:18.79-86: Warning (ranges_format): /narrow:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+2026-12-15T21:15:00.6304427Z ${CI_REPO}/tests/extents.dts:27.82-89: Warning (ranges_format): /narrow/identity:ranges: empty "ranges" property but its #address-cells (2) differs from /narrow (1)
+2026-12-15T21:15:00.6324418Z ${CI_REPO}/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #address-cells (0) differs from / (2)
+2026-12-15T21:15:00.6325993Z ${CI_REPO}/tests/extents.dts:31.77-84: Warning (ranges_format): /zero:ranges: empty "ranges" property but its #size-cells (1) differs from / (2)
+2026-12-15T21:15:00.6344304Z ${CI_REPO}/tests/extents.dts:7.6-50: Warning (unit_address_vs_reg): /top: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6364279Z ${CI_REPO}/tests/extents.dts:8.7-51: Warning (unit_address_vs_reg): /past: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6367980Z ${CI_REPO}/tests/extents.dts:9.8-47: Warning (unit_address_vs_reg): /empty: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6369408Z ${CI_REPO}/tests/extents.dts:10.7-13.4: Warning (unit_address_vs_reg): /wide: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6370811Z ${CI_REPO}/tests/extents.dts:12.9-35: Warning (unit_address_vs_reg): /wide/exact: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6372510Z ${CI_REPO}/tests/extents.dts:14.13-17.4: Warning (unit_address_vs_reg): /child-over: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6374175Z ${CI_REPO}/tests/extents.dts:16.7-38: Warning (unit_address_vs_reg): /child-over/dev: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6375644Z ${CI_REPO}/tests/extents.dts:19.9-40: Warning (unit_address_vs_reg): /narrow/exact: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6377438Z ${CI_REPO}/tests/extents.dts:20.8-39: Warning (unit_address_vs_reg): /narrow/past: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6378833Z ${CI_REPO}/tests/extents.dts:21.10-23.5: Warning (unit_address_vs_reg): /narrow/mapped: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6380283Z ${CI_REPO}/tests/extents.dts:22.40-67: Warning (unit_address_vs_reg): /narrow/mapped/dev: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6381754Z ${CI_REPO}/tests/extents.dts:24.12-26.5: Warning (unit_address_vs_reg): /narrow/boundary: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6383383Z ${CI_REPO}/tests/extents.dts:25.40-62: Warning (unit_address_vs_reg): /narrow/boundary/dev: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6384876Z ${CI_REPO}/tests/extents.dts:28.8-27: Warning (unit_address_vs_reg): /narrow/identity/dev: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6386293Z ${CI_REPO}/tests/extents.dts:32.9-24: Warning (unit_address_vs_reg): /zero/exact: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6387672Z ${CI_REPO}/tests/extents.dts:32.30-45: Warning (unit_address_vs_reg): /zero/past: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6389069Z ${CI_REPO}/tests/extents.dts:32.52-67: Warning (unit_address_vs_reg): /zero/empty: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6390439Z ${CI_REPO}/tests/extents.dts:12.9-35: Warning (simple_bus_reg): /wide/exact: simple-bus unit address format error, expected "0"
+2026-12-15T21:15:00.6391856Z ${CI_REPO}/tests/extents.dts:16.7-38: Warning (simple_bus_reg): /child-over/dev: simple-bus unit address format error, expected "fffff000"
+2026-12-15T21:15:00.6393764Z ${CI_REPO}/tests/extents.dts:19.9-40: Warning (simple_bus_reg): /narrow/exact: simple-bus unit address format error, expected "fffff000"
+2026-12-15T21:15:00.6395487Z ${CI_REPO}/tests/extents.dts:20.8-39: Warning (simple_bus_reg): /narrow/past: simple-bus unit address format error, expected "fffff000"
+2026-12-15T21:15:00.6396931Z ${CI_REPO}/tests/extents.dts:21.10-23.5: Warning (simple_bus_reg): /narrow/mapped: simple-bus unit address format error, expected "fffff000"
+2026-12-15T21:15:00.6398380Z ${CI_REPO}/tests/extents.dts:22.40-67: Warning (simple_bus_reg): /narrow/mapped/dev: simple-bus unit address format error, expected "1000"
+2026-12-15T21:15:00.6399814Z ${CI_REPO}/tests/extents.dts:24.12-26.5: Warning (simple_bus_reg): /narrow/boundary: simple-bus unit address format error, expected "fffff000"
+2026-12-15T21:15:00.6401270Z ${CI_REPO}/tests/extents.dts:25.40-62: Warning (simple_bus_reg): /narrow/boundary/dev: simple-bus unit address format error, expected "0"
+2026-12-15T21:15:00.6402707Z ${CI_REPO}/tests/extents.dts:28.8-27: Warning (simple_bus_reg): /narrow/identity/dev: simple-bus unit address format error, expected "100000000"
+2026-12-15T21:15:00.6404539Z ${CI_REPO}/tests/extents.dts:32.9-24: Warning (simple_bus_reg): /zero/exact: simple-bus unit address format error, expected "0"
+2026-12-15T21:15:00.6406110Z ${CI_REPO}/tests/extents.dts:32.30-45: Warning (simple_bus_reg): /zero/past: simple-bus unit address format error, expected "0"
+2026-12-15T21:15:00.6407501Z ${CI_REPO}/tests/extents.dts:32.52-67: Warning (simple_bus_reg): /zero/empty: simple-bus unit address format error, expected "0"
+2026-12-15T21:15:00.6408427Z [4/25] Generating metadata.dtb
+2026-12-15T21:15:00.6409434Z ${CI_REPO}/tests/metadata.dts:16.85-92: Warning (ranges_format): /identity-bus:ranges: empty "ranges" property but its #address-cells (2) differs from / (1)
+2026-12-15T21:15:00.6411106Z ${CI_REPO}/tests/metadata.dts:6.9-40: Warning (unit_address_vs_reg): /direct: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6412523Z ${CI_REPO}/tests/metadata.dts:7.14-45: Warning (unit_address_vs_reg): /direct-over: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6414137Z ${CI_REPO}/tests/metadata.dts:8.15-11.4: Warning (unit_address_vs_reg): /overflow-bus: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6415626Z ${CI_REPO}/tests/metadata.dts:12.15-15.4: Warning (unit_address_vs_reg): /boundary-bus: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6605490Z [5/25] Generating scaling/scale16.dtb, scaling/scale64.dtb, scaling/scale128.dtb
+2026-12-15T21:15:00.6606799Z ${CI_REPO}/build/native/scaling/scale16.dts:2.158-2053: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6608617Z ${CI_REPO}/build/native/scaling/scale64.dts:2.158-7501: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6610122Z ${CI_REPO}/build/native/scaling/scale128.dts:2.158-14825: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+2026-12-15T21:15:00.6611117Z 16 peripherals: 2598 bytes
+2026-12-15T21:15:00.6611556Z 64 peripherals: 8742 bytes
+2026-12-15T21:15:00.6612000Z 128 peripherals: 16934 bytes
+2026-12-15T21:15:01.6928483Z [6/25] Building CXX object CMakeFiles/themis-inspect.dir/tools/inspect.cpp.o
+2026-12-15T21:15:01.7184728Z [7/25] Building CXX object CMakeFiles/themis_historical.dir/tests/test_historical.cpp.o
+2026-12-15T21:15:03.5086513Z [8/25] Building CXX object CMakeFiles/themis_tests.dir/tests/test_tree.cpp.o
+2026-12-15T21:15:03.5957880Z [9/25] Building CXX object CMakeFiles/themis_query_benchmark.dir/tests/query_benchmark.cpp.o
+2026-12-15T21:15:03.8884788Z [10/25] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.o
+2026-12-15T21:15:04.2950396Z [11/25] Building CXX object CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o
+2026-12-15T21:15:04.2954910Z FAILED: [code=1] CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o 
+2026-12-15T21:15:04.2965453Z /usr/bin/g++  -I${CI_REPO}/include -O3 -DNDEBUG -std=gnu++20 -MD -MT CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o -MF CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o.d -o CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o -c ${CI_REPO}/tests/test_workspace.cpp
+2026-12-15T21:15:04.2967914Z ${CI_REPO}/tests/test_workspace.cpp: In function ‘int main(int, char**)’:
+2026-12-15T21:15:04.2969611Z ${CI_REPO}/tests/test_workspace.cpp:68:59: error: ‘w’ was not declared in this scope
+2026-12-15T21:15:04.2976983Z    68 |             auto r = device_tree::parse_with_workspace(b, w, limits);
+2026-12-15T21:15:04.2977781Z       |                                                           ^
+2026-12-15T21:15:04.2978832Z ${CI_REPO}/tests/test_workspace.cpp:79:52: error: ‘w’ was not declared in this scope
+2026-12-15T21:15:04.2979791Z    79 |         CHECK(device_tree::parse_with_workspace(b, w, threshold));
+2026-12-15T21:15:04.2980708Z       |                                                    ^
+2026-12-15T21:15:04.2981611Z ${CI_REPO}/tests/test_workspace.cpp:15:15: note: in definition of macro ‘CHECK’
+2026-12-15T21:15:04.2982462Z    15 |         if (!(x))                                                                                  \
+2026-12-15T21:15:04.2983037Z       |               ^
+2026-12-15T21:15:04.2984463Z ${CI_REPO}/tests/test_workspace.cpp:81:52: error: ‘w’ was not declared in this scope
+2026-12-15T21:15:04.2985756Z    81 |         CHECK(device_tree::parse_with_workspace(b, w, threshold).status == error::resource_limit);
+2026-12-15T21:15:04.2986502Z       |                                                    ^
+2026-12-15T21:15:04.2987345Z ${CI_REPO}/tests/test_workspace.cpp:15:15: note: in definition of macro ‘CHECK’
+2026-12-15T21:15:04.2988179Z    15 |         if (!(x))                                                                                  \
+2026-12-15T21:15:04.2988739Z       |               ^
+2026-12-15T21:15:04.2989562Z ${CI_REPO}/tests/test_workspace.cpp:82:44: error: ‘size’ was not declared in this scope
+2026-12-15T21:15:04.2990438Z    82 |         std::vector<std::uint32_t> guarded(size.value + 2, 0xdeadbeef);
+2026-12-15T21:15:04.2991030Z       |                                            ^~~~
+2026-12-15T21:15:04.2991829Z ${CI_REPO}/tests/test_workspace.cpp:82:44: note: suggested alternatives:
+2026-12-15T21:15:04.2992627Z In file included from /usr/include/c++/13/array:44,
+2026-12-15T21:15:04.2993165Z                  from /usr/include/c++/13/span:41,
+2026-12-15T21:15:04.2994006Z                  from ${CI_REPO}/include/themis/device_tree.hpp:6,
+2026-12-15T21:15:04.2994783Z                  from ${CI_REPO}/tests/test_workspace.cpp:3:
+2026-12-15T21:15:04.2995817Z /usr/include/c++/13/bits/range_access.h:274:5: note:   ‘std::size’
+2026-12-15T21:15:04.2996470Z   274 |     size(const _Tp (&)[_Nm]) noexcept
+2026-12-15T21:15:04.2996963Z       |     ^~~~
+2026-12-15T21:15:04.2997410Z In file included from /usr/include/c++/13/span:44:
+2026-12-15T21:15:04.2998253Z /usr/include/c++/13/bits/ranges_base.h:493:43: note:   ‘std::ranges::__cust::size’
+2026-12-15T21:15:04.2998977Z   493 |     inline constexpr __cust_access::_Size size{};
+2026-12-15T21:15:04.2999526Z       |                                           ^~~~
+2026-12-15T21:15:04.3000376Z /usr/include/c++/13/bits/ranges_base.h:309:10: note:   ‘std::ranges::__cust_access::size’
+2026-12-15T21:15:04.3001070Z   309 |     void size(const auto&) = delete;
+2026-12-15T21:15:04.3001540Z       |          ^~~~
+2026-12-15T21:15:04.3261648Z [12/25] Building CXX object CMakeFiles/themis_review.dir/tests/test_review.cpp.o
+2026-12-15T21:15:05.8936214Z [13/25] Linking CXX static library libthemis.a
+2026-12-15T21:15:05.8936882Z ninja: build stopped: subcommand failed.
+2026-12-15T21:15:05.8962658Z ##[error]Process completed with exit code 1.
+2026-12-15T21:15:05.9075898Z Post job cleanup.
+2026-12-15T21:15:05.9827631Z [command]/usr/bin/git version
+2026-12-15T21:15:05.9865507Z git version 2.56.1
+2026-12-15T21:15:05.9898132Z Temporarily overriding HOME='${CI_HOME_PATH}' before making global git config changes
+2026-12-15T21:15:05.9899211Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-15T21:15:05.9903039Z [command]/usr/bin/git config --global --add safe.directory ${CI_REPO}
+2026-12-15T21:15:05.9945330Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-15T21:15:05.9979862Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-15T21:15:06.0204178Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-15T21:15:06.0226519Z http.https://github.com/.extraheader
+2026-12-15T21:15:06.0237886Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-15T21:15:06.0269769Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-15T21:15:06.0509833Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-15T21:15:06.0544067Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-15T21:15:06.0894195Z Cleaning up orphan processes
+2026-12-15T21:15:06.1239604Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

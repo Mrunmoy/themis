@@ -1,0 +1,144 @@
+LOADED_ELF_SHA256 c9304555356dd9172f0f6fd85eae27ab4f8a2b360b2adf492988ade10388e743
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Info : Using CMSIS-DAPv2 interface with VID:PID=0x2e8a:0x000c, serial=1029
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: Atomic commands supported
+Info : CMSIS-DAP: Test domain timer supported
+Info : CMSIS-DAP: FW Version = 2.0.0
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 0 SWDIO/TMS = 0 TDI = 0 TDO = 0 nTRST = 0 nRESET = 1
+Info : Connecting under reset
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1000 kHz
+Info : SWD DPIDR 0x6ba02477
+Info : [stm32h7x.cpu0] Cortex-M7 r1p1 processor detected
+Info : [stm32h7x.cpu0] target has 8 breakpoints, 4 watchpoints
+Info : gdb port disabled
+Info : gdb port disabled
+Info : [stm32h7x.cpu0] external reset detected
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x240017f0 msp: 0x2401b158
+CASE_START_representative-16
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x240002f4 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x240000a6 msp: 0x2400619c
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24000b60 msp: 0x24006038
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400009c msp: 0x24005fb4
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24001790 msp: 0x2401b158
+CASE_DONE_representative-16
+CASE_START_representative-32
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24001790 msp: 0x2401b158
+CASE_DONE_representative-32
+CASE_START_representative-64
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_representative-64
+CASE_START_representative-128
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24001790 msp: 0x2401b158
+CASE_DONE_representative-128
+CASE_START_representative-256
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x240000d4 msp: 0x240061a8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_representative-256
+CASE_START_representative-512
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x24001cbc msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x240000e4 msp: 0x240061a8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400007c msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x240000aa msp: 0x2400619c
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_representative-512
+CASE_START_phandle-dense-16
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_phandle-dense-16
+CASE_START_phandle-dense-32
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_phandle-dense-32
+CASE_START_phandle-dense-64
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_phandle-dense-64
+CASE_START_phandle-dense-128
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_phandle-dense-128
+CASE_START_phandle-dense-256
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x24001cb6 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x41000000 pc: 0x24001cde msp: 0x24006230
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_phandle-dense-256
+CASE_START_phandle-dense-512
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x2400009e msp: 0x240061bc
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x24000d2c msp: 0x24006240
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24000094 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24000180 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x24000108 msp: 0x240061a8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400009c msp: 0x2400619c
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24001ce0 msp: 0x24006230
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x240002b4 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x24001cb6 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x41000000 pc: 0x24000d18 msp: 0x24006240
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_phandle-dense-512
+CASE_START_property-dense-16
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_property-dense-16
+CASE_START_property-dense-32
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x24001790 msp: 0x2401b158
+CASE_DONE_property-dense-32
+CASE_START_property-dense-64
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_property-dense-64
+CASE_START_property-dense-128
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x24001cb6 msp: 0x240061c8
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2400178e msp: 0x2401b158
+CASE_DONE_property-dense-128
+111248 bytes written at address 0x24000000
+downloaded 111248 bytes in 16.584108s (6.551 KiB/s)
+
+[stm32h7x.cpu0] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08003384 msp: 0x24004980
+CLEANUP_OK
+shutdown command invoked

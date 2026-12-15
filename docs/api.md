@@ -68,8 +68,8 @@ are explicitly unsupported.
 Let B be blob bytes, N nodes, P properties, D depth, R reservations, A reference
 entries and L a property's bytes. Parse defaults: B <= 16 MiB, N <= 4096, D <= 64,
 64 MiB of charged scan work. Depth limits cannot exceed 64. Exceeding a configured
-limit is resource_limit. Parsing uses fixed arrays totaling 320 bytes plus local
-frames; it does not build a second tree. Structural validation rescans for
+limit is resource_limit. Memory-minimal parsing uses fixed arrays totaling 320 bytes
+plus local frames; it does not build a second tree. That strategy rescans for
 uniqueness: worst-case O(B*(N+P)+R²), bounded by the work budget with name bytes charged before access and payloads charged before typed decoding. Resource limits do not constitute a timing deadline.
 
 Root access is O(B) worst case (leading NOPs); property lookup is O(B) worst case,
@@ -178,7 +178,9 @@ and queries are identical to those returned by `parse`.
 
 Sizing checks structure and resource limits but does **not** establish semantic
 validity or uniqueness. Keep the input unchanged between sizing and parsing.
-Scratch must be a span of writable, live `uint32_t` objects; it must not overlap
+Scratch must be exclusively writable for the duration of the call; concurrent
+parses require disjoint scratch spans. It must contain live `uint32_t` objects
+and must not overlap
 any byte of the supplied DTB span. Overlap returns `invalid_argument`. Scratch
 contents are unspecified after a call. Insufficient capacity returns the appended
 `insufficient_workspace` error; the parser never falls back to rescanning.

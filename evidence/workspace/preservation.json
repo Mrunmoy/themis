@@ -1,0 +1,13 @@
+{
+  "historical_commit": "d09226978550d23400a3440f8c3f9e11f57bde87",
+  "historical_evidence_identical": true,
+  "artwork_and_investigation_identical": true,
+  "changed_previous_qualification_inputs": [
+    "include/themis/device_tree.hpp",
+    "src/device_tree.cpp",
+    "tests/hardware/qualification.cpp",
+    "scripts/run_m.py",
+    "scripts/run_a.py"
+  ],
+  "current_input_count": 41
+}
