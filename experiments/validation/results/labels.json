@@ -1,0 +1,34 @@
+[
+  {
+    "label_characters": 31,
+    "symbols": false,
+    "dtc_status": 0,
+    "parser_status": 0,
+    "result": "valid 123 bytes",
+    "sha256": "f3d237bfebecfab07bc6c5a051e4ec6f3adaf2f27aa8031a0bf2dd18c3fb4d50"
+  },
+  {
+    "label_characters": 31,
+    "symbols": true,
+    "dtc_status": 0,
+    "parser_status": 0,
+    "result": "valid 219 bytes",
+    "sha256": "317303b47d43b7a78f24a34e81913a98ec262e9c26f89d484972a7bc31467d31"
+  },
+  {
+    "label_characters": 32,
+    "symbols": false,
+    "dtc_status": 0,
+    "parser_status": 0,
+    "result": "valid 123 bytes",
+    "sha256": "f3d237bfebecfab07bc6c5a051e4ec6f3adaf2f27aa8031a0bf2dd18c3fb4d50"
+  },
+  {
+    "label_characters": 32,
+    "symbols": true,
+    "dtc_status": 0,
+    "parser_status": 1,
+    "result": "malformed",
+    "sha256": "c180427f39c15d0a140542f6cd3453d95d55570d053daaa327af82775fd10807"
+  }
+]

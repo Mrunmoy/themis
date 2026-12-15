@@ -1,0 +1,128 @@
+LOADED_ELF_SHA256 ed4d243800661a2b9b2a1946c7b6f3d1fb4240a5a8a346d4a14272bc792217bf
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "jtag". To override use 'transport select <transport>'.
+Info : clock speed 1000 kHz
+Info : JTAG tap: zynq_pl.bs tap/device found: 0x23727093 (mfg: 0x049 (Xilinx), part: 0x3727, ver: 0x2)
+Info : JTAG tap: zynq.cpu tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : zynq.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : zynq.cpu1: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for zynq.cpu0 on 3340
+Info : Listening on port 3340 for gdb connections
+Info : zynq.cpu1: MPIDR level2 0, cluster 0, core 1, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x60000193 pc: 0xffffff34
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
+target halted in Thumb state due to debug-request, current mode: System
+cpsr: 0x2000013f pc: 0x0015cf90
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003924
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_START_16
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10000198
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10003b60
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003438
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_16
+CASE_START_32
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003438
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_32
+CASE_START_64
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003438
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_64
+CASE_START_128
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10003b00
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003440
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_128
+CASE_START_256
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10003b04
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x100000fc
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001b40
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001c1c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003438
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_256
+CASE_START_512
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x1000160c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100003a0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x100002e0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10003b40
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000128
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10000514
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10003b04
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x100003e0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10000580
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x0000009f pc: 0x10001b90
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001c1c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001c1c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001c1c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001d04
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10001e20
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x0000009f pc: 0x10001b90
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10003438
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_512
+104480 bytes written at address 0x10000000
+downloaded 104480 bytes in 3.301665s (30.903 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked

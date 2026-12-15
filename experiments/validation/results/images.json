@@ -1,0 +1,47 @@
+[
+  {
+    "profile": "f207",
+    "elf_sha256": "ca45b920d8dd2c7e2e14d5aaff100c3468c3314260e06e885aaa5e4b566734ad",
+    "cpu": "cortex-m3",
+    "base": 536870912,
+    "entry": 536870976,
+    "stack_bottom": 536961568,
+    "stack_top": 536969760
+  },
+  {
+    "profile": "h743-soft",
+    "elf_sha256": "e85d7e77e836aef5f528b850d1bbb851e8cce5f0cf363cad0ed4ab5e7a90fd31",
+    "cpu": "cortex-m7",
+    "base": 603979776,
+    "entry": 603979840,
+    "stack_bottom": 604070432,
+    "stack_top": 604078624
+  },
+  {
+    "profile": "pynq-soft",
+    "elf_sha256": "ed4d243800661a2b9b2a1946c7b6f3d1fb4240a5a8a346d4a14272bc792217bf",
+    "cpu": "cortex-a9",
+    "base": 268435456,
+    "entry": 268435456,
+    "stack_bottom": 268531744,
+    "stack_top": 268539936
+  },
+  {
+    "profile": "f407-soft",
+    "elf_sha256": "2d1c306f4e937dbacd4cf5f0f35a80faba71e1c3f616f306dd530903fd2c65b1",
+    "cpu": "cortex-m4",
+    "base": 536870912,
+    "entry": 536870976,
+    "stack_bottom": 536961568,
+    "stack_top": 536969760
+  },
+  {
+    "profile": "zed-soft",
+    "elf_sha256": "ed4d243800661a2b9b2a1946c7b6f3d1fb4240a5a8a346d4a14272bc792217bf",
+    "cpu": "cortex-a9",
+    "base": 268435456,
+    "entry": 268435456,
+    "stack_bottom": 268531744,
+    "stack_top": 268539936
+  }
+]

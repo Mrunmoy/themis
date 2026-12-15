@@ -1,0 +1,200 @@
+LOADED_ELF_SHA256 ca45b920d8dd2c7e2e14d5aaff100c3468c3314260e06e885aaa5e4b566734ad
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Info : J-Link V9 compiled May  7 2021 16:26:12
+Info : Hardware version: 9.60
+Info : VTarget = 3.319 V
+Info : clock speed 1000 kHz
+Info : SWD DPIDR 0x2ba01477
+Info : [stm32f2x.cpu] Cortex-M3 r2p0 processor detected
+Info : [stm32f2x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : gdb port disabled
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x0800043c psp: 0x200007e8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x080010c8 msp: 0x20005b00
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200020b4 msp: 0x200180a0
+CASE_START_16
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002574 msp: 0x2000497c
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200000dc msp: 0x20004920
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20002560 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200001d0 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x2000256c msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x200025aa msp: 0x20004990
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200020b4 msp: 0x200180a0
+CASE_DONE_16
+CASE_START_32
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200020b6 msp: 0x200180a0
+CASE_DONE_32
+CASE_START_64
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20002124 msp: 0x200180a0
+CASE_DONE_64
+CASE_START_128
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x2000016e msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200001d0 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x2000256c msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200020b8 msp: 0x200180a0
+CASE_DONE_128
+CASE_START_256
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000266 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000368 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x20000306 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200002b4 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000292 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x2000256c msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x41000000 pc: 0x20001b16 msp: 0x20017e30
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002568 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002568 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200013ba msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001184 msp: 0x20017d98
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200020b4 msp: 0x200180a0
+CASE_DONE_256
+CASE_START_512
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000358 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x2000010c msp: 0x20017e38
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x200002ae msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000344 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000100 msp: 0x20017da0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000dbc msp: 0x20017e38
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000130 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20000098 msp: 0x20017da0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000156 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x2000021a msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000102 msp: 0x20017da0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002568 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x2000007c msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x2000256c msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000248 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200002b4 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000104 msp: 0x20004920
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x2000256c msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x2000007c msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20000312 msp: 0x20004940
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200000be msp: 0x20017da0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200002f2 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002564 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000264 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20000152 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000346 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x200001de msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x20000096 msp: 0x20017da0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002568 msp: 0x20017dc0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200011ac msp: 0x20017e30
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002564 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x20001124 msp: 0x20017d84
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002568 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x200011d4 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001134 msp: 0x20017d84
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001106 msp: 0x20017d84
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20001160 msp: 0x20017d98
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x20001132 msp: 0x20017da4
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x2000122a msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002562 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200011c8 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200012e2 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200013a8 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x20002568 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001104 msp: 0x20017da4
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x2000113c msp: 0x20017d84
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x200011e4 msp: 0x20017db8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200020b4 msp: 0x200180a0
+CASE_DONE_512
+98848 bytes written at address 0x20000000
+downloaded 98848 bytes in 14.534171s (6.642 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked

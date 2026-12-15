@@ -136,3 +136,15 @@ This name compatibility does not expand runtime overlay support.
 
 Reference: [DTC object-format documentation, §3](https://android.googlesource.com/platform/external/dtc/+/refs/heads/master/Documentation/dt-object-internal.txt),
 consulted blob 624aa43bd511dfa594699c546458d87e8ffe61b8.
+
+## DTS labels and generated symbol names
+
+DTS source labels and runtime node names are distinct. DTC may accept labels
+longer than 31 characters, but dtc -@ emits each exported label as a property
+name in the root __symbols__ node. Themis enforces [DTSpec v0.4 §2.2.4.1](../reference/devicetree-v0.4-basics.rst)'s
+1–31-character property-name limit there as everywhere else. Consequently a
+32-character exported label causes the generated DTB to be rejected as malformed,
+even though DTC compiled it successfully. Keep exported labels at most 31
+characters; omit symbol generation only when the consuming workflow does not
+require it. The metadata-node exception does not relax property-name validation.
+The separate 31-character ordinary node-base-name limit excludes the unit address.
