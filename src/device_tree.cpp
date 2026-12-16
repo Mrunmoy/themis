@@ -517,12 +517,16 @@ public:
         , m_stride(type == kind::property ? 1U : 2U)
     {
     }
-    void append(std::uint32_t first, std::uint32_t second = 0) noexcept
+    error append(std::uint32_t first, std::uint32_t second = 0) noexcept
     {
+        // Divide before multiplying: reject exhaustion without overflow or a partial record.
+        if (m_count >= m_words.size() / m_stride)
+            return error::insufficient_workspace;
         m_words[m_count * m_stride] = first;
         if (m_stride == 2)
             m_words[m_count * m_stride + 1] = second;
         ++m_count;
+        return error::ok;
     }
     void clear() noexcept
     {
@@ -673,7 +677,8 @@ result<duplicate_failure> detail_access::index(const validation_survey& survey,
                 {
                     if (!charge(&budget, 8))
                         return {{}, error::resource_limit};
-                    nodes.append(parents[depth - 1], off);
+                    if (auto status = nodes.append(parents[depth - 1], off); status != error::ok)
+                        return {{}, status};
                 }
                 parents[depth++] = off;
                 owner = off;
@@ -685,7 +690,8 @@ result<duplicate_failure> detail_access::index(const validation_survey& survey,
         {
             if (!charge(&budget, 4))
                 return {{}, error::resource_limit};
-            properties.append(off);
+            if (auto status = properties.append(off); status != error::ok)
+                return {{}, status};
             if ((t.name == "phandle" || t.name == "linux,phandle") && t.value.size() == 4)
             {
                 auto value = be32(t.value.data());
@@ -696,7 +702,8 @@ result<duplicate_failure> detail_access::index(const validation_survey& survey,
                     prior_phandle = value;
                     if (!charge(&budget, 8))
                         return {{}, error::resource_limit};
-                    phandles.append(owner, off);
+                    if (auto status = phandles.append(owner, off); status != error::ok)
+                        return {{}, status};
                 }
             }
         }

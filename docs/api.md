@@ -178,6 +178,9 @@ and queries are identical to those returned by `parse`.
 
 Sizing checks structure and resource limits but does **not** establish semantic
 validity or uniqueness. Keep the input unchanged between sizing and parsing.
+The internal record writer also rejects capacity exhaustion before either word
+of a record is written. This defensive check does not permit concurrent DTB
+mutation: the immutable-input contract remains in force.
 Scratch must be exclusively writable for the duration of the call; concurrent
 parses require disjoint scratch spans. It must contain live `uint32_t` objects
 and must not overlap

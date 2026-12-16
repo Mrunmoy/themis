@@ -26,7 +26,7 @@ for name in ['run_m.py','run_a.py','cross.py','decode_report.py']:
 for directory in ['experiments/workspace/hardware','experiments/validation/hardware']:
  for p in sorted((root/directory).glob('*')):
   if p.is_file():inputs[str(p.relative_to(root))]=digest(p)
-for name in ['CMakeLists.txt','tests/test_workspace.cpp','tests/test_workspace_cases.py','tests/fuzz.cpp','experiments/workspace/build_hardware.py','experiments/workspace/run_hardware.py']:
+for name in ['CMakeLists.txt','tests/test_workspace.cpp','tests/test_workspace_cases.py','tests/fuzz.cpp','experiments/workspace/build_hardware.py','experiments/workspace/run_hardware.py','tests/test_duplicate_table.cpp','experiments/workspace/qualify_target.py','experiments/workspace/run_host.py','experiments/workspace/compare_baseline.py']:
  inputs[name]=digest(root/name)
 (out/'qualification-inputs.json').write_text(json.dumps(inputs,indent=2)+'\n')
 tools={name:subprocess.check_output([name,'--version'],text=True).splitlines()[0] for name in ['arm-none-eabi-g++','g++','clang++','cmake','dtc']}

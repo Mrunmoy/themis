@@ -135,3 +135,11 @@ if(THEMIS_BUILD_TESTS AND THEMIS_BUILD_TOOLS)
  add_test(NAME workspace_independent_cases COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_workspace_cases.py $<TARGET_FILE:themis_workspace>)
  set_tests_properties(workspace_differential workspace_independent_cases PROPERTIES TIMEOUT 120)
 endif()
+if(THEMIS_BUILD_TESTS)
+ # Compile the implementation in the test TU to exercise private capacity boundaries.
+ # The static library supplies usage requirements; its already-defined object is not pulled in.
+ add_executable(themis_duplicate_table tests/test_duplicate_table.cpp)
+ target_link_libraries(themis_duplicate_table PRIVATE themis::themis)
+ add_dependencies(themis_duplicate_table fixtures)
+ add_test(NAME duplicate_table_capacity COMMAND themis_duplicate_table ${CMAKE_CURRENT_BINARY_DIR}/fixture.dtb)
+endif()
