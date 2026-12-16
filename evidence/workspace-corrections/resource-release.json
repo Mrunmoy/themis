@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-16T02:56:29.064442+00:00",
+  "active_openocd_processes": [],
+  "completed_targets_cleanup_ok": true,
+  "completed_targets": [
+    "f207",
+    "f407-soft",
+    "h743-soft",
+    "pynq-soft",
+    "zed-soft"
+  ],
+  "h743_probe_1029_present": true,
+  "h743_final_image_not_loaded": false,
+  "f407_original_usb_present": true,
+  "zed_native_usb_touched": false,
+  "h743_original_usb_present": true
+}

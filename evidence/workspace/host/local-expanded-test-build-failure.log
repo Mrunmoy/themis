@@ -1,0 +1,70 @@
+[1/2] Building CXX object CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o
+FAILED: CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o 
+/usr/bin/c++  -I${REPO}/include -O3 -DNDEBUG -std=gnu++20 -MD -MT CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o -MF CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o.d -o CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o -c ${REPO}/tests/test_workspace.cpp
+${REPO}/tests/test_workspace.cpp: In function ‘int main(int, char**)’:
+${REPO}/tests/test_workspace.cpp:68:59: error: ‘w’ was not declared in this scope
+   68 |             auto r = device_tree::parse_with_workspace(b, w, limits);
+      |                                                           ^
+${REPO}/tests/test_workspace.cpp:79:52: error: ‘w’ was not declared in this scope
+   79 |         CHECK(device_tree::parse_with_workspace(b, w, threshold));
+      |                                                    ^
+${REPO}/tests/test_workspace.cpp:15:15: note: in definition of macro ‘CHECK’
+   15 |         if (!(x))                                                                                  \
+      |               ^
+${REPO}/tests/test_workspace.cpp:81:52: error: ‘w’ was not declared in this scope
+   81 |         CHECK(device_tree::parse_with_workspace(b, w, threshold).status == error::resource_limit);
+      |                                                    ^
+${REPO}/tests/test_workspace.cpp:15:15: note: in definition of macro ‘CHECK’
+   15 |         if (!(x))                                                                                  \
+      |               ^
+${REPO}/tests/test_workspace.cpp:82:44: error: ‘size’ was not declared in this scope
+   82 |         std::vector<std::uint32_t> guarded(size.value + 2, 0xdeadbeef);
+      |                                            ^~~~
+${REPO}/tests/test_workspace.cpp:82:44: note: suggested alternatives:
+In file included from /usr/include/c++/11/array:41,
+                 from /usr/include/c++/11/span:41,
+                 from ${REPO}/include/themis/device_tree.hpp:6,
+                 from ${REPO}/tests/test_workspace.cpp:3:
+/usr/include/c++/11/bits/range_access.h:254:5: note:   ‘std::size’
+  254 |     size(const _Tp (&)[_Nm]) noexcept
+      |     ^~~~
+In file included from /usr/include/c++/11/span:44,
+                 from ${REPO}/include/themis/device_tree.hpp:6,
+                 from ${REPO}/tests/test_workspace.cpp:3:
+/usr/include/c++/11/bits/ranges_base.h:569:43: note:   ‘std::ranges::__cust::size’
+  569 |     inline constexpr __cust_access::_Size size{};
+      |                                           ^~~~
+/usr/include/c++/11/bits/ranges_base.h:369:10: note:   ‘std::ranges::__cust_access::size’
+  369 |     void size(const auto&) = delete;
+      |          ^~~~
+ninja: build stopped: subcommand failed.
+[1/2] Building CXX object CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o
+FAILED: CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o 
+/nix/store/nhhpg2x93zqadsvj327pj9qrcgzdzm1d-clang-wrapper-18.1.8/bin/clang++  -I${REPO}/include -g -fsanitize=address,undefined -fno-omit-frame-pointer -std=gnu++20 -MD -MT CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o -MF CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o.d -o CMakeFiles/themis_workspace.dir/tests/test_workspace.cpp.o -c ${REPO}/tests/test_workspace.cpp
+${REPO}/tests/test_workspace.cpp:68:59: error: use of undeclared identifier 'w'
+   68 |             auto r = device_tree::parse_with_workspace(b, w, limits);
+      |                                                           ^
+${REPO}/tests/test_workspace.cpp:79:52: error: use of undeclared identifier 'w'
+   79 |         CHECK(device_tree::parse_with_workspace(b, w, threshold));
+      |                                                    ^
+${REPO}/tests/test_workspace.cpp:81:52: error: use of undeclared identifier 'w'
+   81 |         CHECK(device_tree::parse_with_workspace(b, w, threshold).status == error::resource_limit);
+      |                                                    ^
+${REPO}/tests/test_workspace.cpp:82:44: error: use of undeclared identifier 'size'; did you mean 'std::size'?
+   82 |         std::vector<std::uint32_t> guarded(size.value + 2, 0xdeadbeef);
+      |                                            ^~~~
+      |                                            std::size
+/nix/store/sanx9fg8mry8mq92zhlm5qvb83qlxrlx-gcc-15.2.0/include/c++/15.2.0/bits/range_access.h:274:5: note: 'std::size' declared here
+  274 |     size(const _Container& __cont) noexcept(noexcept(__cont.size()))
+      |     ^
+${REPO}/tests/test_workspace.cpp:82:44: error: reference to overloaded function could not be resolved; did you mean to call it?
+   82 |         std::vector<std::uint32_t> guarded(size.value + 2, 0xdeadbeef);
+      |                                            ^~~~
+/nix/store/sanx9fg8mry8mq92zhlm5qvb83qlxrlx-gcc-15.2.0/include/c++/15.2.0/bits/range_access.h:274:5: note: possible target for call
+  274 |     size(const _Container& __cont) noexcept(noexcept(__cont.size()))
+      |     ^
+${REPO}/tests/test_workspace.cpp:83:82: error: use of undeclared identifier 'size'
+   83 |         CHECK(device_tree::parse_with_workspace(b, std::span(guarded).subspan(1, size.value)));
+      |                                                                                  ^
+6 errors generated.
+ninja: build stopped: subcommand failed.

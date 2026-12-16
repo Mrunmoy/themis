@@ -1,0 +1,2239 @@
+{
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+  "machine": "x86_64",
+  "measurement": "steady_clock ns; median of five uninstrumented parses; separate diagnostic instrumented parse",
+  "results": [
+    {
+      "bytes": 2598,
+      "peripherals": 16,
+      "default_status": "ok",
+      "baseline_ns_median": 33656,
+      "discovery_ns": 4966,
+      "instrumented_ns": 56266,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 482,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 53,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 10678,
+          "token_reads": 138,
+          "charged_work": 3203,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 29815,
+          "token_reads": 1091,
+          "charged_work": 26415,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "ns": 10078,
+          "token_reads": 274,
+          "charged_work": 7160,
+          "scan_starts": 95
+        },
+        {
+          "name": "phandles",
+          "ns": 832,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 4376,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-16",
+      "kind": "representative",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 4646,
+      "peripherals": 32,
+      "default_status": "ok",
+      "baseline_ns_median": 98111,
+      "discovery_ns": 9495,
+      "instrumented_ns": 147814,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 248,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 59,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 17442,
+          "token_reads": 250,
+          "charged_work": 5891,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 104065,
+          "token_reads": 3931,
+          "charged_work": 94927,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "ns": 18358,
+          "token_reads": 514,
+          "charged_work": 13576,
+          "scan_starts": 175
+        },
+        {
+          "name": "phandles",
+          "ns": 752,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 6939,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-32",
+      "kind": "representative",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 8742,
+      "peripherals": 64,
+      "default_status": "ok",
+      "baseline_ns_median": 322707,
+      "discovery_ns": 13843,
+      "instrumented_ns": 515029,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 236,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 52,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 32395,
+          "token_reads": 474,
+          "charged_work": 11267,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 430956,
+          "token_reads": 14987,
+          "charged_work": 360975,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "ns": 37817,
+          "token_reads": 994,
+          "charged_work": 26408,
+          "scan_starts": 335
+        },
+        {
+          "name": "phandles",
+          "ns": 785,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 12837,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-64",
+      "kind": "representative",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 16934,
+      "peripherals": 128,
+      "default_status": "ok",
+      "baseline_ns_median": 1177577,
+      "discovery_ns": 25325,
+      "instrumented_ns": 1728647,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 263,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 54,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 63396,
+          "token_reads": 922,
+          "charged_work": 22019,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 1566753,
+          "token_reads": 58603,
+          "charged_work": 1409167,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "ns": 72614,
+          "token_reads": 1954,
+          "charged_work": 52072,
+          "scan_starts": 655
+        },
+        {
+          "name": "phandles",
+          "ns": 788,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 24828,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-128",
+      "kind": "representative",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 33318,
+      "peripherals": 256,
+      "default_status": "ok",
+      "baseline_ns_median": 4560710,
+      "discovery_ns": 48741,
+      "instrumented_ns": 6244238,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 373,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 69,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 122736,
+          "token_reads": 1818,
+          "charged_work": 43523,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 5939564,
+          "token_reads": 231851,
+          "charged_work": 5569935,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "ns": 133387,
+          "token_reads": 3874,
+          "charged_work": 103400,
+          "scan_starts": 1295
+        },
+        {
+          "name": "phandles",
+          "ns": 741,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 47419,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-256",
+      "kind": "representative",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 67110,
+      "peripherals": 512,
+      "default_status": "ok",
+      "baseline_ns_median": 18983986,
+      "discovery_ns": 97153,
+      "instrumented_ns": 27004916,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 743,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 67,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 272211,
+          "token_reads": 3610,
+          "charged_work": 87555,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 26331030,
+          "token_reads": 922411,
+          "charged_work": 22280591,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "ns": 290606,
+          "token_reads": 7714,
+          "charged_work": 211176,
+          "scan_starts": 2575
+        },
+        {
+          "name": "phandles",
+          "ns": 759,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 109547,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-512",
+      "kind": "representative",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 2854,
+      "peripherals": 16,
+      "default_status": "ok",
+      "baseline_ns_median": 67303,
+      "discovery_ns": 5307,
+      "instrumented_ns": 103712,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 286,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 54,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 11524,
+          "token_reads": 154,
+          "charged_work": 3587,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 33511,
+          "token_reads": 1227,
+          "charged_work": 29679,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "ns": 13359,
+          "token_reads": 370,
+          "charged_work": 9784,
+          "scan_starts": 111
+        },
+        {
+          "name": "phandles",
+          "ns": 40229,
+          "token_reads": 1376,
+          "charged_work": 32973,
+          "scan_starts": 18
+        },
+        {
+          "name": "semantics",
+          "ns": 4799,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-16",
+      "kind": "phandle-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 5158,
+      "peripherals": 32,
+      "default_status": "ok",
+      "baseline_ns_median": 212604,
+      "discovery_ns": 8347,
+      "instrumented_ns": 320889,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 243,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 56,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 21484,
+          "token_reads": 282,
+          "charged_work": 6659,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 125866,
+          "token_reads": 4459,
+          "charged_work": 107599,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "ns": 26043,
+          "token_reads": 706,
+          "charged_work": 18824,
+          "scan_starts": 207
+        },
+        {
+          "name": "phandles",
+          "ns": 138156,
+          "token_reads": 4784,
+          "charged_work": 114749,
+          "scan_starts": 34
+        },
+        {
+          "name": "semantics",
+          "ns": 9088,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-32",
+      "kind": "phandle-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 9766,
+      "peripherals": 64,
+      "default_status": "ok",
+      "baseline_ns_median": 778648,
+      "discovery_ns": 14722,
+      "instrumented_ns": 1085353,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 357,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 60,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 38219,
+          "token_reads": 538,
+          "charged_work": 12803,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 472690,
+          "token_reads": 17067,
+          "charged_work": 410895,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "ns": 47879,
+          "token_reads": 1378,
+          "charged_work": 36904,
+          "scan_starts": 399
+        },
+        {
+          "name": "phandles",
+          "ns": 509841,
+          "token_reads": 17744,
+          "charged_work": 425757,
+          "scan_starts": 66
+        },
+        {
+          "name": "semantics",
+          "ns": 16356,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-64",
+      "kind": "phandle-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 18982,
+      "peripherals": 128,
+      "default_status": "ok",
+      "baseline_ns_median": 2825720,
+      "discovery_ns": 27456,
+      "instrumented_ns": 4040427,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 851,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 46,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 74941,
+          "token_reads": 1050,
+          "charged_work": 25091,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 1838630,
+          "token_reads": 66859,
+          "charged_work": 1607311,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "ns": 93292,
+          "token_reads": 2722,
+          "charged_work": 73064,
+          "scan_starts": 783
+        },
+        {
+          "name": "phandles",
+          "ns": 2000207,
+          "token_reads": 68240,
+          "charged_work": 1637597,
+          "scan_starts": 130
+        },
+        {
+          "name": "semantics",
+          "ns": 32506,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-128",
+      "kind": "phandle-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 37414,
+      "peripherals": 256,
+      "default_status": "ok",
+      "baseline_ns_median": 11413655,
+      "discovery_ns": 53310,
+      "instrumented_ns": 15954271,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 693,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 52,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 154556,
+          "token_reads": 2074,
+          "charged_work": 49667,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 7502895,
+          "token_reads": 264747,
+          "charged_work": 6359439,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "ns": 226044,
+          "token_reads": 5410,
+          "charged_work": 145384,
+          "scan_starts": 1551
+        },
+        {
+          "name": "phandles",
+          "ns": 8000342,
+          "token_reads": 267536,
+          "charged_work": 6420573,
+          "scan_starts": 258
+        },
+        {
+          "name": "semantics",
+          "ns": 69741,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-256",
+      "kind": "phandle-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 75302,
+      "peripherals": 512,
+      "default_status": "ok",
+      "baseline_ns_median": 43652354,
+      "discovery_ns": 105415,
+      "instrumented_ns": 59272212,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 623,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 49,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 289472,
+          "token_reads": 4122,
+          "charged_work": 99843,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 28500795,
+          "token_reads": 1053739,
+          "charged_work": 25432463,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "ns": 368408,
+          "token_reads": 10786,
+          "charged_work": 296168,
+          "scan_starts": 3087
+        },
+        {
+          "name": "phandles",
+          "ns": 29989002,
+          "token_reads": 1059344,
+          "charged_work": 25555293,
+          "scan_starts": 514
+        },
+        {
+          "name": "semantics",
+          "ns": 123911,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-512",
+      "kind": "phandle-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 9068,
+      "peripherals": 16,
+      "default_status": "ok",
+      "baseline_ns_median": 335254,
+      "discovery_ns": 12719,
+      "instrumented_ns": 458952,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 319,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 48,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 43153,
+          "token_reads": 522,
+          "charged_work": 14563,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 146287,
+          "token_reads": 4355,
+          "charged_work": 122975,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "ns": 252339,
+          "token_reads": 6994,
+          "charged_work": 199656,
+          "scan_starts": 479
+        },
+        {
+          "name": "phandles",
+          "ns": 758,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 16095,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-16",
+      "kind": "property-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 17260,
+      "peripherals": 32,
+      "default_status": "ok",
+      "baseline_ns_median": 842949,
+      "discovery_ns": 23525,
+      "instrumented_ns": 1209193,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 225,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 58,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 82748,
+          "token_reads": 1018,
+          "charged_work": 28611,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 566531,
+          "token_reads": 16603,
+          "charged_work": 469807,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "ns": 528354,
+          "token_reads": 13954,
+          "charged_work": 398568,
+          "scan_starts": 943
+        },
+        {
+          "name": "phandles",
+          "ns": 782,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 30545,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-32",
+      "kind": "property-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 33644,
+      "peripherals": 64,
+      "default_status": "ok",
+      "baseline_ns_median": 2462978,
+      "discovery_ns": 45529,
+      "instrumented_ns": 3675088,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 737,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 56,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 173171,
+          "token_reads": 2010,
+          "charged_work": 56707,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 2307203,
+          "token_reads": 64907,
+          "charged_work": 1837775,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "ns": 1082493,
+          "token_reads": 27874,
+          "charged_work": 796392,
+          "scan_starts": 1871
+        },
+        {
+          "name": "phandles",
+          "ns": 755,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 110723,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-64",
+      "kind": "property-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 66412,
+      "peripherals": 128,
+      "default_status": "ok",
+      "baseline_ns_median": 7838246,
+      "discovery_ns": 87535,
+      "instrumented_ns": 11477489,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 560,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 48,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 318533,
+          "token_reads": 3994,
+          "charged_work": 112899,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 8937876,
+          "token_reads": 256747,
+          "charged_work": 7270927,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "ns": 2101632,
+          "token_reads": 55714,
+          "charged_work": 1592040,
+          "scan_starts": 3727
+        },
+        {
+          "name": "phandles",
+          "ns": 734,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 118154,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-128",
+      "kind": "property-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 131948,
+      "peripherals": 256,
+      "default_status": "ok",
+      "baseline_ns_median": 28331363,
+      "discovery_ns": 208056,
+      "instrumented_ns": 40155618,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 501,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 56,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 655129,
+          "token_reads": 7962,
+          "charged_work": 225283,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 35125858,
+          "token_reads": 1021355,
+          "charged_work": 28926095,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "ns": 4131488,
+          "token_reads": 111394,
+          "charged_work": 3183336,
+          "scan_starts": 7439
+        },
+        {
+          "name": "phandles",
+          "ns": 813,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 241824,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-256",
+      "kind": "property-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 264044,
+      "peripherals": 512,
+      "default_status": "resource_limit",
+      "baseline_ns_median": 105869035,
+      "discovery_ns": 358702,
+      "instrumented_ns": 157682683,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 642,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 60,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 1422112,
+          "token_reads": 15898,
+          "charged_work": 451075,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 146873293,
+          "token_reads": 4074283,
+          "charged_work": 115523471,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "ns": 8796322,
+          "token_reads": 222754,
+          "charged_work": 6395624,
+          "scan_starts": 14863
+        },
+        {
+          "name": "phandles",
+          "ns": 756,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 589547,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-512",
+      "kind": "property-dense",
+      "optimisation": "O2"
+    },
+    {
+      "bytes": 2598,
+      "peripherals": 16,
+      "default_status": "ok",
+      "baseline_ns_median": 64810,
+      "discovery_ns": 9096,
+      "instrumented_ns": 85046,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 459,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 89,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 14107,
+          "token_reads": 138,
+          "charged_work": 3203,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 47664,
+          "token_reads": 1091,
+          "charged_work": 26415,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "ns": 15395,
+          "token_reads": 274,
+          "charged_work": 7160,
+          "scan_starts": 95
+        },
+        {
+          "name": "phandles",
+          "ns": 1089,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 6297,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-16",
+      "kind": "representative",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 4646,
+      "peripherals": 32,
+      "default_status": "ok",
+      "baseline_ns_median": 190263,
+      "discovery_ns": 16019,
+      "instrumented_ns": 232334,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 254,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 82,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 24297,
+          "token_reads": 250,
+          "charged_work": 5891,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 167123,
+          "token_reads": 3931,
+          "charged_work": 94927,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "ns": 28874,
+          "token_reads": 514,
+          "charged_work": 13576,
+          "scan_starts": 175
+        },
+        {
+          "name": "phandles",
+          "ns": 1089,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 10668,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-32",
+      "kind": "representative",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 8742,
+      "peripherals": 64,
+      "default_status": "ok",
+      "baseline_ns_median": 696336,
+      "discovery_ns": 52931,
+      "instrumented_ns": 904396,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 897,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 109,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 63645,
+          "token_reads": 474,
+          "charged_work": 11267,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 715032,
+          "token_reads": 14987,
+          "charged_work": 360975,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "ns": 87737,
+          "token_reads": 994,
+          "charged_work": 26408,
+          "scan_starts": 335
+        },
+        {
+          "name": "phandles",
+          "ns": 2084,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 34959,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-64",
+      "kind": "representative",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 16934,
+      "peripherals": 128,
+      "default_status": "ok",
+      "baseline_ns_median": 2416850,
+      "discovery_ns": 54744,
+      "instrumented_ns": 2796036,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 416,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 86,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 88096,
+          "token_reads": 922,
+          "charged_work": 22019,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 2561738,
+          "token_reads": 58603,
+          "charged_work": 1409167,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "ns": 107255,
+          "token_reads": 1954,
+          "charged_work": 52072,
+          "scan_starts": 655
+        },
+        {
+          "name": "phandles",
+          "ns": 1117,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 37381,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-128",
+      "kind": "representative",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 33318,
+      "peripherals": 256,
+      "default_status": "ok",
+      "baseline_ns_median": 9353927,
+      "discovery_ns": 106538,
+      "instrumented_ns": 10540077,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 638,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 96,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 174172,
+          "token_reads": 1818,
+          "charged_work": 43523,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 10072558,
+          "token_reads": 231851,
+          "charged_work": 5569935,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "ns": 213833,
+          "token_reads": 3874,
+          "charged_work": 103400,
+          "scan_starts": 1295
+        },
+        {
+          "name": "phandles",
+          "ns": 1094,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 77744,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-256",
+      "kind": "representative",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 67110,
+      "peripherals": 512,
+      "default_status": "ok",
+      "baseline_ns_median": 36048111,
+      "discovery_ns": 212861,
+      "instrumented_ns": 42794583,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 904,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 85,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 361457,
+          "token_reads": 3610,
+          "charged_work": 87555,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 41813714,
+          "token_reads": 922411,
+          "charged_work": 22280591,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "ns": 459859,
+          "token_reads": 7714,
+          "charged_work": 211176,
+          "scan_starts": 2575
+        },
+        {
+          "name": "phandles",
+          "ns": 1121,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 157496,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "representative-512",
+      "kind": "representative",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 2854,
+      "peripherals": 16,
+      "default_status": "ok",
+      "baseline_ns_median": 132139,
+      "discovery_ns": 9559,
+      "instrumented_ns": 214233,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 443,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 94,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 16627,
+          "token_reads": 154,
+          "charged_work": 3587,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 84701,
+          "token_reads": 1227,
+          "charged_work": 29679,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "ns": 21503,
+          "token_reads": 370,
+          "charged_work": 9784,
+          "scan_starts": 111
+        },
+        {
+          "name": "phandles",
+          "ns": 79938,
+          "token_reads": 1376,
+          "charged_work": 32973,
+          "scan_starts": 18
+        },
+        {
+          "name": "semantics",
+          "ns": 10994,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-16",
+      "kind": "phandle-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 5158,
+      "peripherals": 32,
+      "default_status": "ok",
+      "baseline_ns_median": 418935,
+      "discovery_ns": 18904,
+      "instrumented_ns": 577202,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 397,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 86,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 57809,
+          "token_reads": 282,
+          "charged_work": 6659,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 211459,
+          "token_reads": 4459,
+          "charged_work": 107599,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "ns": 38518,
+          "token_reads": 706,
+          "charged_work": 18824,
+          "scan_starts": 207
+        },
+        {
+          "name": "phandles",
+          "ns": 242421,
+          "token_reads": 4784,
+          "charged_work": 114749,
+          "scan_starts": 34
+        },
+        {
+          "name": "semantics",
+          "ns": 26567,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-32",
+      "kind": "phandle-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 9766,
+      "peripherals": 64,
+      "default_status": "ok",
+      "baseline_ns_median": 1569018,
+      "discovery_ns": 30719,
+      "instrumented_ns": 1902834,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 427,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 83,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 52411,
+          "token_reads": 538,
+          "charged_work": 12803,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 806223,
+          "token_reads": 17067,
+          "charged_work": 410895,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "ns": 74089,
+          "token_reads": 1378,
+          "charged_work": 36904,
+          "scan_starts": 399
+        },
+        {
+          "name": "phandles",
+          "ns": 944934,
+          "token_reads": 17744,
+          "charged_work": 425757,
+          "scan_starts": 66
+        },
+        {
+          "name": "semantics",
+          "ns": 24720,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-64",
+      "kind": "phandle-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 18982,
+      "peripherals": 128,
+      "default_status": "ok",
+      "baseline_ns_median": 5724446,
+      "discovery_ns": 58978,
+      "instrumented_ns": 6891471,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 885,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 83,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 105638,
+          "token_reads": 1050,
+          "charged_work": 25091,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 3022908,
+          "token_reads": 66859,
+          "charged_work": 1607311,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "ns": 169566,
+          "token_reads": 2722,
+          "charged_work": 73064,
+          "scan_starts": 783
+        },
+        {
+          "name": "phandles",
+          "ns": 3542291,
+          "token_reads": 68240,
+          "charged_work": 1637597,
+          "scan_starts": 130
+        },
+        {
+          "name": "semantics",
+          "ns": 50152,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-128",
+      "kind": "phandle-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 37414,
+      "peripherals": 256,
+      "default_status": "ok",
+      "baseline_ns_median": 22293220,
+      "discovery_ns": 112801,
+      "instrumented_ns": 27091457,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 594,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 78,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 213546,
+          "token_reads": 2074,
+          "charged_work": 49667,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 12027066,
+          "token_reads": 264747,
+          "charged_work": 6359439,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "ns": 314557,
+          "token_reads": 5410,
+          "charged_work": 145384,
+          "scan_starts": 1551
+        },
+        {
+          "name": "phandles",
+          "ns": 14421348,
+          "token_reads": 267536,
+          "charged_work": 6420573,
+          "scan_starts": 258
+        },
+        {
+          "name": "semantics",
+          "ns": 114322,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-256",
+      "kind": "phandle-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 75302,
+      "peripherals": 512,
+      "default_status": "ok",
+      "baseline_ns_median": 87613791,
+      "discovery_ns": 226584,
+      "instrumented_ns": 103883746,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 581,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 85,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 401657,
+          "token_reads": 4122,
+          "charged_work": 99843,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 46902164,
+          "token_reads": 1053739,
+          "charged_work": 25432463,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "ns": 601127,
+          "token_reads": 10786,
+          "charged_work": 296168,
+          "scan_starts": 3087
+        },
+        {
+          "name": "phandles",
+          "ns": 55763643,
+          "token_reads": 1059344,
+          "charged_work": 25555293,
+          "scan_starts": 514
+        },
+        {
+          "name": "semantics",
+          "ns": 214543,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "phandle-dense-512",
+      "kind": "phandle-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 9068,
+      "peripherals": 16,
+      "default_status": "ok",
+      "baseline_ns_median": 605919,
+      "discovery_ns": 23950,
+      "instrumented_ns": 674404,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 412,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 136,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 57239,
+          "token_reads": 522,
+          "charged_work": 14563,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 223643,
+          "token_reads": 4355,
+          "charged_work": 122975,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "ns": 369120,
+          "token_reads": 6994,
+          "charged_work": 199656,
+          "scan_starts": 479
+        },
+        {
+          "name": "phandles",
+          "ns": 1065,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 22846,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-16",
+      "kind": "property-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 17260,
+      "peripherals": 32,
+      "default_status": "ok",
+      "baseline_ns_median": 1501667,
+      "discovery_ns": 46849,
+      "instrumented_ns": 1776989,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 443,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 88,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 115145,
+          "token_reads": 1018,
+          "charged_work": 28611,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 858931,
+          "token_reads": 16603,
+          "charged_work": 469807,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "ns": 756294,
+          "token_reads": 13954,
+          "charged_work": 398568,
+          "scan_starts": 943
+        },
+        {
+          "name": "phandles",
+          "ns": 1074,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 45068,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-32",
+      "kind": "property-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 33644,
+      "peripherals": 64,
+      "default_status": "ok",
+      "baseline_ns_median": 4422611,
+      "discovery_ns": 91440,
+      "instrumented_ns": 5495049,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 694,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 82,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 256620,
+          "token_reads": 2010,
+          "charged_work": 56707,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 3542416,
+          "token_reads": 64907,
+          "charged_work": 1837775,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "ns": 1584295,
+          "token_reads": 27874,
+          "charged_work": 796392,
+          "scan_starts": 1871
+        },
+        {
+          "name": "phandles",
+          "ns": 1078,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 109915,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-64",
+      "kind": "property-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 66412,
+      "peripherals": 128,
+      "default_status": "ok",
+      "baseline_ns_median": 14891356,
+      "discovery_ns": 180201,
+      "instrumented_ns": 17864380,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 714,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 83,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 436255,
+          "token_reads": 3994,
+          "charged_work": 112899,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 14086313,
+          "token_reads": 256747,
+          "charged_work": 7270927,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "ns": 3165951,
+          "token_reads": 55714,
+          "charged_work": 1592040,
+          "scan_starts": 3727
+        },
+        {
+          "name": "phandles",
+          "ns": 1055,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 174062,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-128",
+      "kind": "property-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 131948,
+      "peripherals": 256,
+      "default_status": "ok",
+      "baseline_ns_median": 53398919,
+      "discovery_ns": 359139,
+      "instrumented_ns": 63785535,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 592,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 87,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 934334,
+          "token_reads": 7962,
+          "charged_work": 225283,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 56065108,
+          "token_reads": 1021355,
+          "charged_work": 28926095,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "ns": 6351497,
+          "token_reads": 111394,
+          "charged_work": 3183336,
+          "scan_starts": 7439
+        },
+        {
+          "name": "phandles",
+          "ns": 1063,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 432909,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-256",
+      "kind": "property-dense",
+      "optimisation": "Os"
+    },
+    {
+      "bytes": 264044,
+      "peripherals": 512,
+      "default_status": "resource_limit",
+      "baseline_ns_median": 200300987,
+      "discovery_ns": 729950,
+      "instrumented_ns": 238177121,
+      "stages": [
+        {
+          "name": "header",
+          "ns": 470,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "ns": 96,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "ns": 1962012,
+          "token_reads": 15898,
+          "charged_work": 451075,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "ns": 222534308,
+          "token_reads": 4074283,
+          "charged_work": 115523471,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "ns": 12885963,
+          "token_reads": 222754,
+          "charged_work": 6395624,
+          "scan_starts": 14863
+        },
+        {
+          "name": "phandles",
+          "ns": 1095,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "ns": 793231,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ],
+      "case": "property-dense-512",
+      "kind": "property-dense",
+      "optimisation": "Os"
+    }
+  ]
+}

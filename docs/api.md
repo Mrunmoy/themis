@@ -68,8 +68,8 @@ are explicitly unsupported.
 Let B be blob bytes, N nodes, P properties, D depth, R reservations, A reference
 entries and L a property's bytes. Parse defaults: B <= 16 MiB, N <= 4096, D <= 64,
 64 MiB of charged scan work. Depth limits cannot exceed 64. Exceeding a configured
-limit is resource_limit. Parsing uses fixed arrays totaling 320 bytes plus local
-frames; it does not build a second tree. Structural validation rescans for
+limit is resource_limit. Memory-minimal parsing uses fixed arrays totaling 320 bytes
+plus local frames; it does not build a second tree. That strategy rescans for
 uniqueness: worst-case O(B*(N+P)+R²), bounded by the work budget with name bytes charged before access and payloads charged before typed decoding. Resource limits do not constitute a timing deadline.
 
 Root access is O(B) worst case (leading NOPs); property lookup is O(B) worst case,
@@ -136,3 +136,72 @@ This name compatibility does not expand runtime overlay support.
 
 Reference: [DTC object-format documentation, §3](https://android.googlesource.com/platform/external/dtc/+/refs/heads/master/Documentation/dt-object-internal.txt),
 consulted blob 624aa43bd511dfa594699c546458d87e8ffe61b8.
+
+## DTS labels and generated symbol names
+
+DTS source labels and runtime node names are distinct. DTC may accept labels
+longer than 31 characters, but dtc -@ emits each exported label as a property
+name in the root __symbols__ node. Themis enforces [DTSpec v0.4 §2.2.4.1](../reference/devicetree-v0.4-basics.rst)'s
+1–31-character property-name limit there as everywhere else. Consequently a
+32-character exported label causes the generated DTB to be rejected as malformed,
+even though DTC compiled it successfully. Keep exported labels at most 31
+characters; omit symbol generation only when the consuming workflow does not
+require it. The metadata-node exception does not relax property-name validation.
+The separate 31-character ordinary node-base-name limit excludes the unit address.
+
+## Optional validation workspace
+
+`parse(bytes, limits)` retains memory-minimal validation with duplicate rescans.
+For larger trees, `workspace_words(bytes, limits)` reports the required number of
+`std::uint32_t` elements for `parse_with_workspace(bytes, workspace, limits)`.
+The named entry point preserves source compatibility, including `parse(bytes, {})`.
+
+```cpp
+auto required = themis::device_tree::workspace_words(blob);
+// scratch is caller-owned live uint32_t storage, e.g. a statically sized array.
+if (!required || required.value > scratch.size()) {
+    // Handle sizing failure or arrange sufficient caller-owned capacity.
+} else {
+    auto parsed = themis::device_tree::parse_with_workspace(
+        blob, std::span(scratch).first(required.value));
+    // scratch may be reused immediately, including while parsed.value is alive.
+}
+```
+
+The exact sizing contract is `2*N + 2*H + P` words (four bytes each): `N` is the
+number of non-root nodes; `H` counts `phandle` and `linux,phandle` properties,
+including both when present on one node; `P` is the maximum number of properties
+in any one node. Node and phandle records each occupy eight bytes, using 32-bit
+DTB structure offsets. The four-byte property-offset buffer is reused at each
+node. There is no allocation or retained index, and the resulting borrowed views
+and queries are identical to those returned by `parse`.
+
+Sizing checks structure and resource limits but does **not** establish semantic
+validity or uniqueness. Keep the input unchanged between sizing and parsing.
+The internal record writer also rejects capacity exhaustion before either word
+of a record is written. This defensive check does not permit concurrent DTB
+mutation: the immutable-input contract remains in force.
+Scratch must be exclusively writable for the duration of the call; concurrent
+parses require disjoint scratch spans. It must contain live `uint32_t` objects
+and must not overlap
+any byte of the supplied DTB span. Overlap returns `invalid_argument`. Scratch
+contents are unspecified after a call. Insufficient capacity returns the appended
+`insufficient_workspace` error; the parser never falls back to rescanning.
+Even an empty scratch span is valid when the sizing result is zero.
+
+Each API call has its own `max_work` allowance. Accelerated parsing charges its
+survey, key collection, exact comparisons, nonrecursive heapsort movements and
+final shared validation against one cumulative allowance. Equal numerical limits
+need not exhaust at the same point because the strategies do different work.
+With sufficient work, node/depth/byte limits and scratch capacity, both strategies
+return the same validation status, including mixed-error precedence. Resource or
+workspace exhaustion can precede a later input error. Neither strategy imposes a
+wall-clock deadline. Sizing is an additional call; its cost is not included in a
+subsequent parse call's budget or timing.
+
+Duplicate validation changes from repeated scans to bounded sorting: approximately
+`O(N log N + H log H + sum(P_i log P_i))` exact key comparisons plus linear walks.
+String-comparison cost is charged per examined byte. Reservation-overlap checking
+retains its existing bounded quadratic scan. Temporary memory and stack costs,
+measurements and deployment caveats are recorded in the workspace qualification
+report; accelerated parsing does not accelerate later discovery queries.

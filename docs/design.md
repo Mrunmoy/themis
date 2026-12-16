@@ -51,8 +51,11 @@ string/cell properties are checked and typed decoders validate their entire valu
 Validation has configurable byte/node/work limits and a maximum nesting depth
 of 64. Exceeding a configured limit is resource_limit, not malformed input.
 A fixed 64-entry validation stack is temporary traversal state, not a tree copy.
-Duplicate detection intentionally uses rescans rather than allocated indexes.
-Work accounting bounds validation rescans; complexity is O(B*N) in worst case
+The default memory-minimal strategy detects duplicates with rescans. Optional
+caller-provided temporary workspace uses exact-key, nonrecursive sorting; see
+[the workspace design](validation-workspace-design.md). Both strategies share
+structural parsing and semantic validation. No index survives the parse call.
+Work accounting bounds validation. The default strategy is O(B*N) in worst case
 plus reservation comparisons, with constant auxiliary storage. Queries are
 bounded by the validated blob and do not recurse. Document per-operation costs.
 

@@ -1,0 +1,40 @@
+Internal ctest changing into directory: ${REPO}/build/sanitize18
+Test project ${REPO}/build/sanitize18
+      Start  1: api_regression
+ 1/17 Test  #1: api_regression ...................   Passed    0.16 sec
+      Start  2: malformed_regression
+ 2/17 Test  #2: malformed_regression .............   Passed    3.41 sec
+      Start  3: historical_blob
+ 3/17 Test  #3: historical_blob ..................   Passed    0.01 sec
+      Start  4: embedding_regression
+ 4/17 Test  #4: embedding_regression .............   Passed    0.20 sec
+      Start  5: historical_behavior
+ 5/17 Test  #5: historical_behavior ..............   Passed    0.01 sec
+      Start  6: independent_structure
+ 6/17 Test  #6: independent_structure ............   Passed    0.36 sec
+      Start  7: libfdt_oracle
+ 7/17 Test  #7: libfdt_oracle ....................   Passed    0.02 sec
+      Start  8: review_regressions
+ 8/17 Test  #8: review_regressions ...............   Passed    0.03 sec
+      Start  9: work_budget_regressions
+ 9/17 Test  #9: work_budget_regressions ..........   Passed    3.01 sec
+      Start 10: extent_regressions
+10/17 Test #10: extent_regressions ...............   Passed    0.02 sec
+      Start 11: source_hygiene
+11/17 Test #11: source_hygiene ...................   Passed    0.04 sec
+      Start 12: hygiene_regressions
+12/17 Test #12: hygiene_regressions ..............   Passed    0.15 sec
+      Start 13: metadata_regressions
+13/17 Test #13: metadata_regressions .............   Passed    0.01 sec
+      Start 14: scaling_regressions
+14/17 Test #14: scaling_regressions ..............   Passed    0.38 sec
+      Start 15: workspace_differential
+15/17 Test #15: workspace_differential ...........   Passed    0.52 sec
+      Start 16: workspace_independent_cases
+16/17 Test #16: workspace_independent_cases ......   Passed   12.38 sec
+      Start 17: duplicate_table_capacity
+17/17 Test #17: duplicate_table_capacity .........   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 17
+
+Total Test time (real) =  20.74 sec

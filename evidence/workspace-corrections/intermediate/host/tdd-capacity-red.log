@@ -1,0 +1,20 @@
+tests/test_duplicate_table.cpp: In function ‘int main()’:
+tests/test_duplicate_table.cpp:27:46: error: no match for ‘operator==’ (operand types are ‘void’ and ‘themis::error’)
+   27 |                 require(table.append(17, 23) == error::ok);
+      |                         ~~~~~~~~~~~~~~~~~~~~ ^~ ~~~~~~~~~
+      |                                     |                  |
+      |                                     void               themis::error
+tests/test_duplicate_table.cpp:32:46: error: no match for ‘operator==’ (operand types are ‘void’ and ‘themis::error’)
+   32 |                 require(table.append(31, 37) == error::insufficient_workspace);
+      |                         ~~~~~~~~~~~~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                     |                  |
+      |                                     void               themis::error
+tests/test_duplicate_table.cpp:39:42: error: no match for ‘operator==’ (operand types are ‘void’ and ‘themis::error’)
+   39 |             require(table.append(41, 43) ==
+      |                     ~~~~~~~~~~~~~~~~~~~~ ^~
+      |                                 |
+      |                                 void
+   40 |                     (records ? error::ok : error::insufficient_workspace));
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                              |
+      |                              themis::error

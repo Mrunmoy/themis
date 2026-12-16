@@ -1,0 +1,594 @@
+{
+  "profile": "h743-soft",
+  "probe": "1029",
+  "elf_sha256": "e85d7e77e836aef5f528b850d1bbb851e8cce5f0cf363cad0ed4ab5e7a90fd31",
+  "compiler_flags": [
+    "-std=c++20",
+    "-Os",
+    "-mcpu=cortex-m7",
+    "-mfloat-abi=soft",
+    "-mthumb",
+    "-ffreestanding",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-fno-stack-protector",
+    "-fno-builtin",
+    "-fstack-usage",
+    "-I/tmp/themis-investigation/include",
+    "-I/tmp/themis-investigation/build/investigation/generated",
+    "-I/tmp/themis-investigation/experiments/validation"
+  ],
+  "returncode": 0,
+  "cleanup_ok": true,
+  "complete": true,
+  "results": [
+    {
+      "peripherals": 16,
+      "failures": 0,
+      "blob_bytes": 2598,
+      "default_status": 0,
+      "baseline_with_stack_harness_cycles": 1722011,
+      "baseline_parse_cycles": 1501789,
+      "instrumented_parse_cycles": 3120223,
+      "discovery_cycles": 151755,
+      "dedicated_stack_bytes": 8192,
+      "input_one_parse_peak": 872,
+      "stack_trials_run": true,
+      "empty_callback_peak": 0,
+      "stack_peaks": {
+        "1": 872,
+        "100": 872,
+        "1000": 872
+      },
+      "repeat_failures": 0,
+      "control_sp": 604078200,
+      "test_stack_bottom": 603991176,
+      "test_stack_top": 603999368,
+      "alignment_errors": 0,
+      "canary_errors": 0,
+      "environment_raw": [
+        1092600433,
+        16421,
+        0,
+        0,
+        262656,
+        0,
+        0,
+        1,
+        603979776,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stages": [
+        {
+          "name": "header",
+          "cycles": 1214,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "cycles": 543,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "cycles": 364053,
+          "token_reads": 138,
+          "charged_work": 3203,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "cycles": 1952947,
+          "token_reads": 1091,
+          "charged_work": 26415,
+          "scan_starts": 20
+        },
+        {
+          "name": "properties",
+          "cycles": 576926,
+          "token_reads": 274,
+          "charged_work": 7160,
+          "scan_starts": 95
+        },
+        {
+          "name": "phandles",
+          "cycles": 38288,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "cycles": 186373,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ]
+    },
+    {
+      "peripherals": 32,
+      "failures": 0,
+      "blob_bytes": 4646,
+      "default_status": 0,
+      "baseline_with_stack_harness_cycles": 4432566,
+      "baseline_parse_cycles": 4212344,
+      "instrumented_parse_cycles": 9004473,
+      "discovery_cycles": 280078,
+      "dedicated_stack_bytes": 8192,
+      "input_one_parse_peak": 872,
+      "stack_trials_run": false,
+      "empty_callback_peak": 0,
+      "stack_peaks": {
+        "1": 0,
+        "100": 0,
+        "1000": 0
+      },
+      "repeat_failures": 0,
+      "control_sp": 604078200,
+      "test_stack_bottom": 603991176,
+      "test_stack_top": 603999368,
+      "alignment_errors": 0,
+      "canary_errors": 0,
+      "environment_raw": [
+        1092600433,
+        16421,
+        0,
+        0,
+        262656,
+        0,
+        0,
+        1,
+        603979776,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stages": [
+        {
+          "name": "header",
+          "cycles": 1214,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "cycles": 543,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "cycles": 660268,
+          "token_reads": 250,
+          "charged_work": 5891,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "cycles": 6872896,
+          "token_reads": 3931,
+          "charged_work": 94927,
+          "scan_starts": 36
+        },
+        {
+          "name": "properties",
+          "cycles": 1087252,
+          "token_reads": 514,
+          "charged_work": 13576,
+          "scan_starts": 175
+        },
+        {
+          "name": "phandles",
+          "cycles": 38288,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "cycles": 344133,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ]
+    },
+    {
+      "peripherals": 64,
+      "failures": 0,
+      "blob_bytes": 8742,
+      "default_status": 0,
+      "baseline_with_stack_harness_cycles": 14207466,
+      "baseline_parse_cycles": 13987244,
+      "instrumented_parse_cycles": 30317261,
+      "discovery_cycles": 539235,
+      "dedicated_stack_bytes": 8192,
+      "input_one_parse_peak": 872,
+      "stack_trials_run": false,
+      "empty_callback_peak": 0,
+      "stack_peaks": {
+        "1": 0,
+        "100": 0,
+        "1000": 0
+      },
+      "repeat_failures": 0,
+      "control_sp": 604078200,
+      "test_stack_bottom": 603991176,
+      "test_stack_top": 603999368,
+      "alignment_errors": 0,
+      "canary_errors": 0,
+      "environment_raw": [
+        1092600433,
+        16421,
+        0,
+        0,
+        262656,
+        0,
+        0,
+        1,
+        603979776,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stages": [
+        {
+          "name": "header",
+          "cycles": 1214,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "cycles": 543,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "cycles": 1252640,
+          "token_reads": 474,
+          "charged_work": 11267,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "cycles": 26257120,
+          "token_reads": 14987,
+          "charged_work": 360975,
+          "scan_starts": 68
+        },
+        {
+          "name": "properties",
+          "cycles": 2107892,
+          "token_reads": 994,
+          "charged_work": 26408,
+          "scan_starts": 335
+        },
+        {
+          "name": "phandles",
+          "cycles": 38288,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "cycles": 659685,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ]
+    },
+    {
+      "peripherals": 128,
+      "failures": 0,
+      "blob_bytes": 16934,
+      "default_status": 0,
+      "baseline_with_stack_harness_cycles": 51172434,
+      "baseline_parse_cycles": 50952212,
+      "instrumented_parse_cycles": 111120117,
+      "discovery_cycles": 1054722,
+      "dedicated_stack_bytes": 8192,
+      "input_one_parse_peak": 872,
+      "stack_trials_run": false,
+      "empty_callback_peak": 0,
+      "stack_peaks": {
+        "1": 0,
+        "100": 0,
+        "1000": 0
+      },
+      "repeat_failures": 0,
+      "control_sp": 604078200,
+      "test_stack_bottom": 603991176,
+      "test_stack_top": 603999368,
+      "alignment_errors": 0,
+      "canary_errors": 0,
+      "environment_raw": [
+        1092600433,
+        16421,
+        0,
+        0,
+        262656,
+        0,
+        0,
+        1,
+        603979776,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stages": [
+        {
+          "name": "header",
+          "cycles": 1214,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "cycles": 543,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "cycles": 2437384,
+          "token_reads": 922,
+          "charged_work": 22019,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "cycles": 103202848,
+          "token_reads": 58603,
+          "charged_work": 1409167,
+          "scan_starts": 132
+        },
+        {
+          "name": "properties",
+          "cycles": 4149172,
+          "token_reads": 1954,
+          "charged_work": 52072,
+          "scan_starts": 655
+        },
+        {
+          "name": "phandles",
+          "cycles": 38288,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "cycles": 1290789,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ]
+    },
+    {
+      "peripherals": 256,
+      "failures": 0,
+      "blob_bytes": 33318,
+      "default_status": 0,
+      "baseline_with_stack_harness_cycles": 194763491,
+      "baseline_parse_cycles": 194543264,
+      "instrumented_parse_cycles": 425436316,
+      "discovery_cycles": 2086857,
+      "dedicated_stack_bytes": 8192,
+      "input_one_parse_peak": 872,
+      "stack_trials_run": false,
+      "empty_callback_peak": 0,
+      "stack_peaks": {
+        "1": 0,
+        "100": 0,
+        "1000": 0
+      },
+      "repeat_failures": 0,
+      "control_sp": 604078200,
+      "test_stack_bottom": 603991176,
+      "test_stack_top": 603999368,
+      "alignment_errors": 0,
+      "canary_errors": 0,
+      "environment_raw": [
+        1092600433,
+        16421,
+        0,
+        0,
+        262656,
+        0,
+        0,
+        1,
+        603979776,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stages": [
+        {
+          "name": "header",
+          "cycles": 1214,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "cycles": 543,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "cycles": 4808204,
+          "token_reads": 1818,
+          "charged_work": 43523,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "cycles": 409803459,
+          "token_reads": 231851,
+          "charged_work": 5569935,
+          "scan_starts": 260
+        },
+        {
+          "name": "properties",
+          "cycles": 8231732,
+          "token_reads": 3874,
+          "charged_work": 103400,
+          "scan_starts": 1295
+        },
+        {
+          "name": "phandles",
+          "cycles": 38288,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "cycles": 2552997,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ]
+    },
+    {
+      "peripherals": 512,
+      "failures": 0,
+      "blob_bytes": 67110,
+      "default_status": 0,
+      "baseline_with_stack_harness_cycles": 741786399,
+      "baseline_parse_cycles": 741566181,
+      "instrumented_parse_cycles": 1640527479,
+      "discovery_cycles": 4189913,
+      "dedicated_stack_bytes": 8192,
+      "input_one_parse_peak": 872,
+      "stack_trials_run": false,
+      "empty_callback_peak": 0,
+      "stack_peaks": {
+        "1": 0,
+        "100": 0,
+        "1000": 0
+      },
+      "repeat_failures": 0,
+      "control_sp": 604078200,
+      "test_stack_bottom": 603991176,
+      "test_stack_top": 603999368,
+      "alignment_errors": 0,
+      "canary_errors": 0,
+      "environment_raw": [
+        1092600433,
+        16421,
+        0,
+        0,
+        262656,
+        0,
+        0,
+        1,
+        603979776,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stages": [
+        {
+          "name": "header",
+          "cycles": 1214,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        },
+        {
+          "name": "reservations",
+          "cycles": 543,
+          "token_reads": 0,
+          "charged_work": 16,
+          "scan_starts": 0
+        },
+        {
+          "name": "structure",
+          "cycles": 9605665,
+          "token_reads": 3610,
+          "charged_work": 87555,
+          "scan_starts": 0
+        },
+        {
+          "name": "siblings",
+          "cycles": 1609198483,
+          "token_reads": 922411,
+          "charged_work": 22280591,
+          "scan_starts": 516
+        },
+        {
+          "name": "properties",
+          "cycles": 16608314,
+          "token_reads": 7714,
+          "charged_work": 211176,
+          "scan_starts": 2575
+        },
+        {
+          "name": "phandles",
+          "cycles": 38288,
+          "token_reads": 16,
+          "charged_work": 349,
+          "scan_starts": 2
+        },
+        {
+          "name": "semantics",
+          "cycles": 5075093,
+          "token_reads": 0,
+          "charged_work": 0,
+          "scan_starts": 0
+        }
+      ]
+    }
+  ]
+}

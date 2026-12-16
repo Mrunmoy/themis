@@ -1,0 +1,15 @@
+{
+  "previous_candidate": "81ed3820a9b994242afca7987e9dede6844bb897",
+  "implementation_commit": "953ccb95a8edebb1bd735760dc9ee87b07543565",
+  "probe": "1029",
+  "package_checks": 306,
+  "performance_cases": 16,
+  "failures": 0,
+  "package_elf_sha256": "11ca1222f7a06cd27fb5ea2c3ccc32be451996ff367f015b9b6e6ea8e82f913c",
+  "benchmark_elf_sha256": "50c047661700adbfc64306a9f5010108179faef9b895e24debaed5dd15103d37",
+  "qualification_inputs_verified_identical": 45,
+  "cleanup_ok": true,
+  "raw_archive": "dist/h743-completion-raw-evidence.tar.gz",
+  "raw_archive_sha256": "9cc1e2187d10684357c1f898256bb1f7fb48b4d5d33bd867aa882a7cac2ba526",
+  "raw_archive_members_verified": 26
+}

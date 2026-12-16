@@ -1,0 +1,269 @@
+{
+  "baseline_commit": "5e687ea84bb893407373af76cd0123895d53365b",
+  "cpu_affinity": 11,
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+  "current_source_sha256": "1e52d1df15fa4ce22ffb2a4c326a5483ce1ce2e219645e32b9d6f1daa16b1bbc",
+  "method": "12 alternating pairs; each invocation median of 5; DVFS active, caches not flushed",
+  "rows": [
+    {
+      "case": "property-dense-32",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52055,
+            "minimal_ns": 840413,
+            "accelerated_ns": 268421,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52514,
+            "minimal_ns": 905995,
+            "accelerated_ns": 268798,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 90614,
+            "minimal_ns": 841726,
+            "accelerated_ns": 273976,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51987,
+            "minimal_ns": 842765,
+            "accelerated_ns": 271592,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51298,
+            "minimal_ns": 837385,
+            "accelerated_ns": 276289,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51815,
+            "minimal_ns": 839495,
+            "accelerated_ns": 277196,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51533,
+            "minimal_ns": 839917,
+            "accelerated_ns": 269824,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51831,
+            "minimal_ns": 840333,
+            "accelerated_ns": 282466,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52705,
+            "minimal_ns": 839550,
+            "accelerated_ns": 271334,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51530,
+            "minimal_ns": 856110,
+            "accelerated_ns": 267968,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51887,
+            "minimal_ns": 838342,
+            "accelerated_ns": 273890,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52372,
+            "minimal_ns": 840110,
+            "accelerated_ns": 266840,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 59529,
+            "minimal_ns": 847840,
+            "accelerated_ns": 292615,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51848,
+            "minimal_ns": 839062,
+            "accelerated_ns": 273795,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51721,
+            "minimal_ns": 843832,
+            "accelerated_ns": 275220,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 50979,
+            "minimal_ns": 881839,
+            "accelerated_ns": 279377,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51934,
+            "minimal_ns": 843552,
+            "accelerated_ns": 273520,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52420,
+            "minimal_ns": 835271,
+            "accelerated_ns": 273985,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 64949,
+            "minimal_ns": 843822,
+            "accelerated_ns": 272353,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51198,
+            "minimal_ns": 822999,
+            "accelerated_ns": 307271,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52176,
+            "minimal_ns": 837134,
+            "accelerated_ns": 288870,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51289,
+            "minimal_ns": 839625,
+            "accelerated_ns": 274236,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 79841,
+            "minimal_ns": 849285,
+            "accelerated_ns": 274421,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 51087,
+            "minimal_ns": 852128,
+            "accelerated_ns": 272529,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 840221.5,
+        "current": 843687.0
+      },
+      "minimal_current_over_baseline": 1.0041245076447103,
+      "accelerated_median_ns": {
+        "baseline": 271463.0,
+        "current": 274328.5
+      },
+      "accelerated_current_over_baseline": 1.0105557663475317
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "jtag". To override use 'transport select <transport>'.
+Info : clock speed 1000 kHz
+Info : JTAG tap: zynq_pl.bs tap/device found: 0x23727093 (mfg: 0x049 (Xilinx), part: 0x3727, ver: 0x2)
+Info : JTAG tap: zynq.cpu tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : zynq.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : zynq.cpu1: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for zynq.cpu0 on 3340
+Info : Listening on port 3340 for gdb connections
+BOOT_MODE
+Error: cortex_a_mmu: target not halted
+Warn : target not halted
+Error: read_memory: read at 0xf800025c with width=32 and count=1 failed
+build/investigation/pynq-soft/clock-check.cfg:13: Error: read_memory: failed to read memory
+in procedure 'script' 
+at file "embedded:startup.tcl", line 28
+at file "build/investigation/pynq-soft/clock-check.cfg", line 13

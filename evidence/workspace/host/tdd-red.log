@@ -1,0 +1,62 @@
+tests/test_workspace.cpp: In function ‘void compare(const std::vector<unsigned char>&)’:
+tests/test_workspace.cpp:15:57: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   15 |  auto a=device_tree::parse(bytes,limits),b=device_tree::parse_with_workspace(bytes,scratch,limits);
+      |                                                         ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:15:2: error: inconsistent deduction for ‘auto’: ‘themis::result<themis::device_tree>’ and then ‘<type error>’
+   15 |  auto a=device_tree::parse(bytes,limits),b=device_tree::parse_with_workspace(bytes,scratch,limits);
+      |  ^~~~
+tests/test_workspace.cpp:18:2: error: inconsistent deduction for ‘auto’: ‘themis::result<themis::node_view>’ and then ‘<type error>’
+   18 |  auto x=a.value.root(),y=b.value.root();while(x||y){CHECK(bool(x)==bool(y));CHECK(x.value.name()==y.value.name());for(unsigned i=0;;++i){auto p=x.value.property_at(i),q=y.value.property_at(i);CHECK(p.status==q.status);if(!p)break;CHECK(p.value.name()==q.value.name());CHECK(p.value.bytes().data()==q.value.bytes().data());}x=x.value.next_node();y=y.value.next_node();}}
+      |  ^~~~
+tests/test_workspace.cpp:18:138: error: inconsistent deduction for ‘auto’: ‘themis::result<themis::property_view>’ and then ‘<type error>’
+   18 |  auto x=a.value.root(),y=b.value.root();while(x||y){CHECK(bool(x)==bool(y));CHECK(x.value.name()==y.value.name());for(unsigned i=0;;++i){auto p=x.value.property_at(i),q=y.value.property_at(i);CHECK(p.status==q.status);if(!p)break;CHECK(p.value.name()==q.value.name());CHECK(p.value.bytes().data()==q.value.bytes().data());}x=x.value.next_node();y=y.value.next_node();}}
+      |                                                                                                                                          ^~~~
+tests/test_workspace.cpp: In function ‘int main(int, char**)’:
+tests/test_workspace.cpp:22:25: error: ‘workspace_words’ is not a member of ‘themis::device_tree’
+   22 |  auto size=device_tree::workspace_words(b);CHECK(size&&size.value);std::vector<std::uint32_t>w(size.value);
+      |                         ^~~~~~~~~~~~~~~
+tests/test_workspace.cpp:23:53: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   23 |  CHECK(device_tree::parse(b,{}));CHECK(device_tree::parse_with_workspace(b,w));CHECK(b==original);
+      |                                                     ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^
+tests/test_workspace.cpp:24:21: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   24 |  CHECK(device_tree::parse_with_workspace(b,std::span(w).first(w.size()-1)).status==error::insufficient_workspace);
+      |                     ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^
+tests/test_workspace.cpp:24:91: error: ‘insufficient_workspace’ is not a member of ‘themis::error’
+   24 |  CHECK(device_tree::parse_with_workspace(b,std::span(w).first(w.size()-1)).status==error::insufficient_workspace);
+      |                                                                                           ^~~~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^
+tests/test_workspace.cpp:25:21: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   25 |  CHECK(device_tree::parse_with_workspace(b,{}).status==error::insufficient_workspace);
+      |                     ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^
+tests/test_workspace.cpp:25:63: error: ‘insufficient_workspace’ is not a member of ‘themis::error’
+   25 |  CHECK(device_tree::parse_with_workspace(b,{}).status==error::insufficient_workspace);
+      |                                                               ^~~~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^
+tests/test_workspace.cpp:26:22: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   26 |  auto p=device_tree::parse_with_workspace(b,w);std::fill(w.begin(),w.end(),0xffffffff);CHECK(p.value.find("/soc"));
+      |                      ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:28:21: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   28 |  CHECK(device_tree::parse_with_workspace({reinterpret_cast<const std::uint8_t*>(aliased.data()),b.size()},aliased).status==error::invalid_argument);
+      |                     ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^
+tests/test_workspace.cpp:29:101: error: ‘parse_with_workspace’ is not a member of ‘themis::device_tree’
+   29 |  for(auto budget:{0ULL,1ULL,40ULL,256ULL}){validation_limits l;l.max_work=budget;CHECK(device_tree::parse_with_workspace(b,w,l).status==error::resource_limit);}
+      |                                                                                                     ^~~~~~~~~~~~~~~~~~~~
+tests/test_workspace.cpp:11:28: note: in definition of macro ‘CHECK’
+   11 | #define CHECK(x) do { if(!(x)){std::fprintf(stderr,"%d: %s\n",__LINE__,#x);std::abort();} } while(false)
+      |                            ^

@@ -1,0 +1,11 @@
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 1868058191
+INFO: Loaded 1 modules   (1309 inline 8-bit counters): 1309 [0x60d1a8315580, 0x60d1a8315a9d), 
+INFO: Loaded 1 PC tables (1309 PCs): 1309 [0x60d1a8315aa0,0x60d1a831ac70), 
+build/fuzz18/themis_fuzz: Running 1 inputs 1 time(s) each.
+Running: build/workspace-evidence/timeout-property-dense-512.dtb
+Executed build/workspace-evidence/timeout-property-dense-512.dtb in 1077 ms
+***
+*** NOTE: fuzzing was not performed, you have only
+***       executed the target code on a fixed set of inputs.
+***

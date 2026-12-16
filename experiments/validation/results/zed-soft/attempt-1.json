@@ -1,0 +1,29 @@
+{
+  "profile": "zed-soft",
+  "probe": "210248452198",
+  "elf_sha256": "ed4d243800661a2b9b2a1946c7b6f3d1fb4240a5a8a346d4a14272bc792217bf",
+  "compiler_flags": [
+    "-std=c++20",
+    "-Os",
+    "-mcpu=cortex-a9",
+    "-mfloat-abi=soft",
+    "-marm",
+    "-ffreestanding",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-fno-stack-protector",
+    "-fno-builtin",
+    "-fstack-usage",
+    "-I/tmp/themis-investigation/include",
+    "-I/tmp/themis-investigation/build/investigation/generated",
+    "-I/tmp/themis-investigation/experiments/validation"
+  ],
+  "returncode": -11,
+  "cleanup_ok": false,
+  "complete": false,
+  "results": []
+}

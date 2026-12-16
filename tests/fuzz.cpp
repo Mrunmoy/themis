@@ -5,6 +5,26 @@
 #include <cstdlib>
 extern "C" int LLVMFuzzerTestOneInput(const std::uint8_t* data, std::size_t size)
 {
+    // Differential validation uses sufficient scratch, independent of query limits.
+    if (size <= 300000)
+    {
+        static std::uint32_t scratch[300000];
+        themis::validation_limits differential;
+        differential.max_bytes = 300000;
+        auto minimal = themis::device_tree::parse({data, size}, differential);
+        auto indexed =
+            themis::device_tree::parse_with_workspace({data, size}, scratch, differential);
+        if (minimal.status != themis::error::resource_limit &&
+            indexed.status != themis::error::resource_limit && minimal.status != indexed.status)
+            std::abort();
+        if (indexed.status == themis::error::insufficient_workspace)
+            std::abort();
+        if (minimal && indexed &&
+            (minimal.value.bytes().data() != indexed.value.bytes().data() ||
+             minimal.value.bytes().size() != indexed.value.bytes().size() ||
+             minimal.value.boot_cpu_id() != indexed.value.boot_cpu_id()))
+            std::abort();
+    }
     themis::validation_limits limits;
     limits.max_bytes = 65536;
     limits.max_nodes = 128;

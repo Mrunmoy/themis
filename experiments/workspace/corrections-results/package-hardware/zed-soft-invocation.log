@@ -1,0 +1,42 @@
+LOADED_ELF_SHA256 d9ee4012ff25a80ea5258331462f3b4b7f12a11ed2bec8e7b0fa00b297140e84
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "jtag". To override use 'transport select <transport>'.
+Info : clock speed 1000 kHz
+Info : JTAG tap: zynq_pl.bs tap/device found: 0x03727093 (mfg: 0x049 (Xilinx), part: 0x3727, ver: 0x0)
+Info : JTAG tap: zynq.cpu tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : zynq.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : zynq.cpu1: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for zynq.cpu0 on 3350
+Info : Listening on port 3350 for gdb connections
+Info : zynq.cpu1: MPIDR level2 0, cluster 0, core 1, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x20000193 pc: 0x0000006c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000011f pc: 0x00102490
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10000060
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001aa0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100053f8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10001720
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+REPORT
+0x54484d53 0x132 0x0 0x793a88 0x3f5b13 0x8c0 0x1c 0x20 0x10 0x51e 0x202
+86488 bytes written at address 0x10000000
+downloaded 86488 bytes in 2.740104s (30.824 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked
+
+{"magic": 1414024531, "checks": 306, "failures": 0, "parse_cycles": 7944840, "query_cycles": 4152083, "stack_bytes": 2240, "tree_bytes": 28, "node_bytes": 32, "property_bytes": 16, "fixture_bytes": 1310, "board_bytes": 514, "scaling": [{"devices": 16, "blob_bytes": 2598, "parse_status": 0, "parse_cycles": 27447386, "discovery_cycles": 16786040, "work_status": 9, "work_cycles": 73670, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 32042571, "repeat_failures": 0, "stack_first": 2240, "stack_last": 2240}, {"devices": 64, "blob_bytes": 8742, "parse_status": 0, "parse_cycles": 271204411, "discovery_cycles": 52365547, "work_status": 9, "work_cycles": 73702, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 287420921, "repeat_failures": 0, "stack_first": 2240, "stack_last": 2240}, {"devices": 128, "blob_bytes": 16934, "parse_status": 0, "parse_cycles": 1000463721, "discovery_cycles": 100347365, "work_status": 9, "work_cycles": 73967, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 1032384791, "repeat_failures": 0, "stack_first": 2240, "stack_last": 2240}], "loaded_elf_sha256": "d9ee4012ff25a80ea5258331462f3b4b7f12a11ed2bec8e7b0fa00b297140e84", "profile": "zed-soft", "probe": "210248452198"}

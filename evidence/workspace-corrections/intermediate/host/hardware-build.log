@@ -1,0 +1,17 @@
+${REPO}/tests/fixture.dts:13.9-32.7: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+valid 1310 bytes
+/nix/store/dz5r86ziyyqxasvqsf7fzd6ah0qmj095-gcc-arm-embedded-12.3.rel1/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: ${REPO}/build/workspace/f207/qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+   9044	      0	 102288	 111332	  1b2e4	${REPO}/build/workspace/f207/qualification
+/nix/store/dz5r86ziyyqxasvqsf7fzd6ah0qmj095-gcc-arm-embedded-12.3.rel1/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: ${REPO}/build/workspace/f407-soft/qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+   9044	      0	 102288	 111332	  1b2e4	${REPO}/build/workspace/f407-soft/qualification
+/nix/store/dz5r86ziyyqxasvqsf7fzd6ah0qmj095-gcc-arm-embedded-12.3.rel1/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: ${REPO}/build/workspace/h743-soft/qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+   9044	      0	 102288	 111332	  1b2e4	${REPO}/build/workspace/h743-soft/qualification
+/nix/store/dz5r86ziyyqxasvqsf7fzd6ah0qmj095-gcc-arm-embedded-12.3.rel1/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: ${REPO}/build/workspace/pynq-soft/qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  13884	      0	 102296	 116180	  1c5d4	${REPO}/build/workspace/pynq-soft/qualification
+/nix/store/dz5r86ziyyqxasvqsf7fzd6ah0qmj095-gcc-arm-embedded-12.3.rel1/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld: warning: ${REPO}/build/workspace/zed-soft/qualification has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+  13884	      0	 102296	 116180	  1c5d4	${REPO}/build/workspace/zed-soft/qualification

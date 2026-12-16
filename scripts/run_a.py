@@ -10,8 +10,8 @@ from decode_report import decode
 import hashlib
 import argparse,pathlib,json,subprocess,struct
 root=pathlib.Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('profile',choices=['pynq-soft','zed-soft']);p.add_argument('--openocd',default='openocd');a=p.parse_args()
-b=root/'build'/a.profile;m=json.loads((b/'image.json').read_text());out=root/'evidence/hardware';out.mkdir(parents=True,exist_ok=True)
+p=argparse.ArgumentParser();p.add_argument('profile',choices=['pynq-soft','zed-soft']);p.add_argument('--openocd',default='openocd');p.add_argument('--output-dir',type=pathlib.Path);a=p.parse_args()
+b=root/'build'/a.profile;m=json.loads((b/'image.json').read_text());out=a.output_dir or root/'evidence/hardware';out.mkdir(parents=True,exist_ok=True)
 if m['base']!=0x10000000:raise SystemExit('Rebuild with approved scratch base 0x10000000')
 serial,pid=('1234-tul','0x6010') if a.profile=='pynq-soft' else ('210248452198','0x6014')
 elf_sha256=hashlib.sha256((b/'consumer/qualification').read_bytes()).hexdigest()
@@ -23,7 +23,7 @@ ftdi channel 0
 ftdi layout_init 0x0088 0x008b
 adapter serial {serial}
 source [find target/zynq_7000.cfg]
-gdb_port 3333
+gdb_port {3340 if a.profile=="pynq-soft" else 3350}
 tcl_port disabled
 telnet_port disabled
 init

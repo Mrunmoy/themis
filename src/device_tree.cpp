@@ -106,9 +106,45 @@ bool charge(std::uint64_t* budget, std::uint64_t count) noexcept
     *budget -= count;
     return true;
 }
+enum class validation_mode
+{
+    minimal,
+    survey,
+    indexed
+};
+struct duplicate_failure
+{
+    std::uint32_t offset{0xffffffffU}, phase{3};
+    error status{error::ok};
+    void record(std::uint32_t off, std::uint32_t stage, error value) noexcept
+    {
+        if (off < offset ||
+            (off == offset && (stage < phase || (stage == phase && value == error::duplicate))))
+            *this = {off, stage, value};
+    }
+    error at(std::uint32_t off, std::uint32_t stage) const noexcept
+    {
+        return off == offset && stage == phase ? status : error::ok;
+    }
+};
+struct validation_survey
+{
+    device_tree tree{};
+    std::uint32_t prefix{}, non_root_nodes{}, phandles{}, max_properties{}, properties{};
+    std::uint64_t words() const noexcept
+    {
+        return 2ULL * non_root_nodes + 2ULL * phandles + max_properties;
+    }
+};
 } // namespace
 struct detail_access
 {
+    static result<device_tree> validate(std::span<const std::uint8_t>, validation_limits,
+                                        validation_mode, validation_survey&,
+                                        const duplicate_failure&, std::uint64_t&) noexcept;
+    static result<duplicate_failure> index(const validation_survey&, std::span<std::uint32_t>,
+                                           std::uint64_t&) noexcept;
+
     static node_view node(const device_tree& tree, std::uint32_t off) noexcept
     {
         node_view n;
@@ -219,11 +255,15 @@ const char* error_name(error e) noexcept
         case error::resource_limit: return "resource_limit";
         case error::unmapped: return "unmapped";
         case error::ambiguous: return "ambiguous";
+        case error::insufficient_workspace: return "insufficient_workspace";
     }
     return "unknown";
 }
-result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
-                                       validation_limits limits) noexcept
+result<device_tree> detail_access::validate(std::span<const std::uint8_t> bytes,
+                                            validation_limits limits, validation_mode mode,
+                                            validation_survey& survey,
+                                            const duplicate_failure& duplicate,
+                                            std::uint64_t& budget) noexcept
 {
     if (!limits.max_depth || limits.max_depth > k_depth || !limits.max_nodes)
         return {{}, error::invalid_argument};
@@ -260,7 +300,7 @@ result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
         return {{}, error::malformed};
     if (tree.m_strings_size && bytes[tree.m_strings + tree.m_strings_size - 1] != 0)
         return {{}, error::malformed};
-    auto budget = limits.max_work;
+    survey.tree = tree;
     std::size_t pos = tree.m_reservations;
     while (true)
     {
@@ -316,27 +356,35 @@ result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
                 if (!valid_name(t.name, false) && !metadata)
                     return {{}, error::malformed};
                 children[depth - 1] = true;
-                // Compare direct siblings already visited, without constructing an index.
-                auto begin = detail_access::read(tree, stack[depth - 1], &budget);
-                if (!begin)
-                    return {{}, begin.status};
-                std::uint32_t scan = begin.value.next, nested = 0;
-                while (scan < off)
+                if (mode == validation_mode::indexed && duplicate.at(off, 0) != error::ok)
+                    return {{}, duplicate.at(off, 0)};
+                if (mode == validation_mode::minimal)
                 {
-                    auto q = detail_access::read(tree, scan, &budget);
-                    if (!q)
-                        return {{}, q.status};
-                    if (q.value.kind == k_begin)
+                    // Compare direct siblings already visited, without constructing an index.
+                    auto begin = detail_access::read(tree, stack[depth - 1], &budget);
+                    if (!begin)
+                        return {{}, begin.status};
+                    std::uint32_t scan = begin.value.next, nested = 0;
+                    while (scan < off)
                     {
-                        if (nested == 0 && q.value.name == t.name)
-                            return {{}, error::duplicate};
-                        ++nested;
+                        auto q = detail_access::read(tree, scan, &budget);
+                        if (!q)
+                            return {{}, q.status};
+                        if (q.value.kind == k_begin)
+                        {
+                            if (nested == 0 && q.value.name == t.name)
+                                return {{}, error::duplicate};
+                            ++nested;
+                        }
+                        else if (q.value.kind == k_close)
+                            --nested;
+                        scan = q.value.next;
                     }
-                    else if (q.value.kind == k_close)
-                        --nested;
-                    scan = q.value.next;
                 }
+                if (mode == validation_mode::survey)
+                    ++survey.non_root_nodes;
             }
+            survey.properties = 0;
             stack[depth] = off;
             children[depth] = false;
             ++depth;
@@ -354,59 +402,81 @@ result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
         {
             if (!depth || children[depth - 1] || !valid_name(t.name, true))
                 return {{}, error::malformed};
-            auto begin = detail_access::read(tree, stack[depth - 1], &budget);
-            if (!begin)
-                return {{}, begin.status};
-            for (std::uint32_t scan = begin.value.next; scan < off;)
+            if (mode == validation_mode::indexed && duplicate.at(off, 1) != error::ok)
+                return {{}, duplicate.at(off, 1)};
+            if (mode == validation_mode::minimal)
             {
-                auto q = detail_access::read(tree, scan, &budget);
-                if (!q)
-                    return {{}, q.status};
-                if (q.value.kind == k_property && q.value.name == t.name)
-                    return {{}, error::duplicate};
-                scan = q.value.next;
-            }
-            auto p = detail_access::prop(t.name, t.value);
-            if (t.name == "compatible")
-            {
-                auto count = p.string_count();
-                if (!count || !count.value)
-                    return {{}, error::malformed};
-                for (std::size_t i = 0; i < t.value.size(); ++i)
-                    if (!t.value[i] && (i == 0 || !t.value[i - 1]))
-                        return {{}, error::malformed};
-            }
-            if (t.name == "model" || t.name == "status" || t.name == "device_type")
-                if (!p.string())
-                    return {{}, error::malformed};
-            if (t.name.front() == '#' && t.name.size() >= 6 &&
-                slice(t.name, t.name.size() - 6) == "-cells")
-                if (!p.u32())
-                    return {{}, error::malformed};
-            if (t.name == "phandle" || t.name == "linux,phandle")
-            {
-                auto ph = p.u32();
-                if (!ph || ph.value == 0 || ph.value == 0xffffffffU)
-                    return {{}, error::malformed};
-                // Duplicate identifiers across nodes; both spellings on one node must agree.
-                std::uint32_t scan = 0, owner = 0;
-                while (scan < off)
+                auto begin = detail_access::read(tree, stack[depth - 1], &budget);
+                if (!begin)
+                    return {{}, begin.status};
+                for (std::uint32_t scan = begin.value.next; scan < off;)
                 {
                     auto q = detail_access::read(tree, scan, &budget);
                     if (!q)
                         return {{}, q.status};
-                    if (q.value.kind == k_begin)
-                        owner = q.value.offset;
-                    if (q.value.kind == k_property &&
-                        (q.value.name == "phandle" || q.value.name == "linux,phandle"))
-                    {
-                        auto prior = be32(q.value.value.data());
-                        if (owner == stack[depth - 1] && prior != ph.value)
-                            return {{}, error::malformed};
-                        if (owner != stack[depth - 1] && prior == ph.value)
-                            return {{}, error::duplicate};
-                    }
+                    if (q.value.kind == k_property && q.value.name == t.name)
+                        return {{}, error::duplicate};
                     scan = q.value.next;
+                }
+            }
+            if (mode == validation_mode::survey)
+            {
+                ++survey.properties;
+                if (survey.properties > survey.max_properties)
+                    survey.max_properties = survey.properties;
+                if (t.name == "phandle" || t.name == "linux,phandle")
+                    ++survey.phandles;
+            }
+            else
+            {
+                auto p = detail_access::prop(t.name, t.value);
+                if (t.name == "compatible")
+                {
+                    auto count = p.string_count();
+                    if (!count || !count.value)
+                        return {{}, error::malformed};
+                    for (std::size_t i = 0; i < t.value.size(); ++i)
+                        if (!t.value[i] && (i == 0 || !t.value[i - 1]))
+                            return {{}, error::malformed};
+                }
+                if (t.name == "model" || t.name == "status" || t.name == "device_type")
+                    if (!p.string())
+                        return {{}, error::malformed};
+                if (t.name.front() == '#' && t.name.size() >= 6 &&
+                    slice(t.name, t.name.size() - 6) == "-cells")
+                    if (!p.u32())
+                        return {{}, error::malformed};
+                if (t.name == "phandle" || t.name == "linux,phandle")
+                {
+                    auto ph = p.u32();
+                    if (!ph || ph.value == 0 || ph.value == 0xffffffffU)
+                        return {{}, error::malformed};
+                    if (mode == validation_mode::indexed && duplicate.at(off, 2) != error::ok)
+                        return {{}, duplicate.at(off, 2)};
+                    if (mode == validation_mode::minimal)
+                    {
+                        // Duplicate identifiers across nodes; both spellings on one node must
+                        // agree.
+                        std::uint32_t scan = 0, owner = 0;
+                        while (scan < off)
+                        {
+                            auto q = detail_access::read(tree, scan, &budget);
+                            if (!q)
+                                return {{}, q.status};
+                            if (q.value.kind == k_begin)
+                                owner = q.value.offset;
+                            if (q.value.kind == k_property &&
+                                (q.value.name == "phandle" || q.value.name == "linux,phandle"))
+                            {
+                                auto prior = be32(q.value.value.data());
+                                if (owner == stack[depth - 1] && prior != ph.value)
+                                    return {{}, error::malformed};
+                                if (owner != stack[depth - 1] && prior == ph.value)
+                                    return {{}, error::duplicate};
+                            }
+                            scan = q.value.next;
+                        }
+                    }
                 }
             }
         }
@@ -416,11 +486,277 @@ result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
                 return {{}, error::malformed};
             ended = true;
         }
+        survey.prefix = t.next;
         off = t.next;
     }
     if (!ended)
         return {{}, error::malformed};
     return {tree, error::ok};
+}
+namespace
+{
+// Scratch stores uint32_t objects directly: no alignment or object-lifetime casts.
+// Nodes: (parent offset, node offset); phandles: (owner offset, property offset).
+class duplicate_table
+{
+public:
+    enum class kind
+    {
+        node,
+        property,
+        phandle
+    };
+    duplicate_table(std::span<std::uint32_t> words, kind type,
+                    std::span<const std::uint8_t> structure, std::span<const std::uint8_t> strings,
+                    std::uint64_t& budget) noexcept
+        : m_words(words)
+        , m_kind(type)
+        , m_structure(structure)
+        , m_strings(strings)
+        , m_budget(budget)
+        , m_stride(type == kind::property ? 1U : 2U)
+    {
+    }
+    error append(std::uint32_t first, std::uint32_t second = 0) noexcept
+    {
+        // Records are one or two words. Bound the count before multiplying;
+        // fixed-width division avoids a software divide on Cortex-A9.
+        const auto capacity = m_stride == 1 ? m_words.size() : m_words.size() / 2;
+        if (m_count >= capacity)
+            return error::insufficient_workspace;
+        m_words[m_count * m_stride] = first;
+        if (m_stride == 2)
+            m_words[m_count * m_stride + 1] = second;
+        ++m_count;
+        return error::ok;
+    }
+    void clear() noexcept
+    {
+        m_count = 0;
+    }
+    bool check(duplicate_failure& failure) noexcept
+    {
+        for (std::size_t i = m_count / 2; i && !m_exhausted; --i)
+            sift(i - 1, m_count);
+        for (std::size_t n = m_count; n > 1 && !m_exhausted; --n)
+        {
+            swap(0, n - 1);
+            sift(0, n - 1);
+        }
+        for (std::size_t i = 1; i < m_count && !m_exhausted; ++i)
+        {
+            if (compare(i - 1, i, false) != 0)
+                continue;
+            if (m_kind == kind::phandle && word(i - 1, 0) == word(i, 0))
+                continue;
+            failure.record(offset(i),
+                           m_kind == kind::node       ? 0U
+                           : m_kind == kind::property ? 1U
+                                                      : 2U,
+                           error::duplicate);
+        }
+        return !m_exhausted;
+    }
+
+private:
+    std::span<std::uint32_t> m_words;
+    kind m_kind;
+    std::span<const std::uint8_t> m_structure, m_strings;
+    std::uint64_t& m_budget;
+    std::size_t m_stride, m_count{};
+    bool m_exhausted{};
+    bool spend(std::uint64_t amount) noexcept
+    {
+        if (!charge(&m_budget, amount))
+            m_exhausted = true;
+        return !m_exhausted;
+    }
+    std::uint32_t word(std::size_t i, std::size_t j) const noexcept
+    {
+        return m_words[i * m_stride + j];
+    }
+    std::uint32_t offset(std::size_t i) const noexcept
+    {
+        return word(i, m_stride - 1);
+    }
+    static int order(std::uint32_t a, std::uint32_t b) noexcept
+    {
+        return a < b ? -1 : a > b ? 1 : 0;
+    }
+    int compare(std::size_t a, std::size_t b, bool tie) noexcept
+    {
+        if (!spend(4))
+            return 0;
+        if (m_kind == kind::node)
+            if (auto c = order(word(a, 0), word(b, 0)); c)
+                return c;
+        if (m_kind == kind::phandle)
+        {
+            auto c = order(be32(m_structure.data() + offset(a) + 12),
+                           be32(m_structure.data() + offset(b) + 12));
+            if (c)
+                return c;
+        }
+        else
+        {
+            const auto data = m_kind == kind::node ? m_structure : m_strings;
+            std::size_t x =
+                m_kind == kind::node ? offset(a) + 4 : be32(m_structure.data() + offset(a) + 8);
+            std::size_t y =
+                m_kind == kind::node ? offset(b) + 4 : be32(m_structure.data() + offset(b) + 8);
+            // Only offsets from the structurally checked prefix enter this table.
+            for (;; ++x, ++y)
+            {
+                if (!spend(2))
+                    return 0;
+                if (auto c = order(data[x], data[y]); c)
+                    return c;
+                if (!data[x])
+                    break;
+            }
+        }
+        return tie ? order(offset(a), offset(b)) : 0;
+    }
+    void swap(std::size_t a, std::size_t b) noexcept
+    {
+        if (!spend(8 * m_stride))
+            return;
+        for (std::size_t j = 0; j < m_stride; ++j)
+        {
+            auto t = m_words[a * m_stride + j];
+            m_words[a * m_stride + j] = m_words[b * m_stride + j];
+            m_words[b * m_stride + j] = t;
+        }
+    }
+    void sift(std::size_t root, std::size_t count) noexcept
+    {
+        while (root < count / 2 && !m_exhausted)
+        {
+            auto child = root * 2 + 1;
+            if (child + 1 < count && compare(child, child + 1, true) < 0)
+                ++child;
+            if (m_exhausted || compare(root, child, true) >= 0)
+                return;
+            swap(root, child);
+            root = child;
+        }
+    }
+};
+} // namespace
+result<duplicate_failure> detail_access::index(const validation_survey& survey,
+                                               std::span<std::uint32_t> workspace,
+                                               std::uint64_t& budget) noexcept
+{
+    const auto& tree = survey.tree;
+    auto structure = tree.m_bytes.subspan(tree.m_structure, tree.m_structure_size);
+    auto strings = tree.m_bytes.subspan(tree.m_strings, tree.m_strings_size);
+    auto node_words = std::size_t{survey.non_root_nodes} * 2;
+    auto phandle_words = std::size_t{survey.phandles} * 2;
+    duplicate_table nodes(workspace.first(node_words), duplicate_table::kind::node, structure,
+                          strings, budget);
+    duplicate_table phandles(workspace.subspan(node_words, phandle_words),
+                             duplicate_table::kind::phandle, structure, strings, budget);
+    duplicate_table properties(workspace.subspan(node_words + phandle_words),
+                               duplicate_table::kind::property, structure, strings, budget);
+    duplicate_failure failure;
+    std::array<std::uint32_t, k_depth> parents{};
+    std::uint32_t depth = 0, owner = 0, prior_phandle = 0;
+    for (std::uint32_t off = 0; off < survey.prefix;)
+    {
+        auto r = read(tree, off, &budget);
+        if (!r)
+            return {{}, r.status};
+        const auto& t = r.value;
+        if (t.kind == k_begin || t.kind == k_close)
+        {
+            if (!properties.check(failure))
+                return {{}, error::resource_limit};
+            properties.clear();
+            prior_phandle = 0;
+            if (t.kind == k_begin)
+            {
+                if (depth)
+                {
+                    if (!charge(&budget, 8))
+                        return {{}, error::resource_limit};
+                    if (auto status = nodes.append(parents[depth - 1], off); status != error::ok)
+                        return {{}, status};
+                }
+                parents[depth++] = off;
+                owner = off;
+            }
+            else
+                --depth;
+        }
+        else if (t.kind == k_property)
+        {
+            if (!charge(&budget, 4))
+                return {{}, error::resource_limit};
+            if (auto status = properties.append(off); status != error::ok)
+                return {{}, status};
+            if ((t.name == "phandle" || t.name == "linux,phandle") && t.value.size() == 4)
+            {
+                auto value = be32(t.value.data());
+                if (value && value != 0xffffffffU)
+                {
+                    if (prior_phandle && prior_phandle != value)
+                        failure.record(off, 2, error::malformed);
+                    prior_phandle = value;
+                    if (!charge(&budget, 8))
+                        return {{}, error::resource_limit};
+                    if (auto status = phandles.append(owner, off); status != error::ok)
+                        return {{}, status};
+                }
+            }
+        }
+        off = t.next;
+    }
+    if (!properties.check(failure) || !nodes.check(failure) || !phandles.check(failure))
+        return {{}, error::resource_limit};
+    return {failure, error::ok};
+}
+result<device_tree> device_tree::parse(std::span<const std::uint8_t> bytes,
+                                       validation_limits limits) noexcept
+{
+    validation_survey survey;
+    auto budget = limits.max_work;
+    return detail_access::validate(bytes, limits, validation_mode::minimal, survey, {}, budget);
+}
+result<std::size_t> device_tree::workspace_words(std::span<const std::uint8_t> bytes,
+                                                 validation_limits limits) noexcept
+{
+    validation_survey survey;
+    auto budget = limits.max_work;
+    auto parsed =
+        detail_access::validate(bytes, limits, validation_mode::survey, survey, {}, budget);
+    if (!parsed)
+        return {{}, parsed.status};
+    if (survey.words() > std::numeric_limits<std::size_t>::max() / sizeof(std::uint32_t))
+        return {{}, error::overflow};
+    return {static_cast<std::size_t>(survey.words()), error::ok};
+}
+result<device_tree> device_tree::parse_with_workspace(std::span<const std::uint8_t> bytes,
+                                                      std::span<std::uint32_t> workspace,
+                                                      validation_limits limits) noexcept
+{
+    if (workspace.size() > std::numeric_limits<std::size_t>::max() / sizeof(std::uint32_t) ||
+        overlaps(reinterpret_cast<std::uintptr_t>(bytes.data()), bytes.size(),
+                 reinterpret_cast<std::uintptr_t>(workspace.data()), workspace.size_bytes()))
+        return {{}, error::invalid_argument};
+    validation_survey survey;
+    auto budget = limits.max_work;
+    auto parsed =
+        detail_access::validate(bytes, limits, validation_mode::survey, survey, {}, budget);
+    // A malformed suffix must not hide an earlier duplicate in the decoded prefix.
+    if (!parsed && (!survey.prefix || parsed.status == error::resource_limit))
+        return parsed;
+    if (survey.words() > workspace.size())
+        return {{}, error::insufficient_workspace};
+    auto duplicates = detail_access::index(survey, workspace, budget);
+    if (!duplicates)
+        return {{}, duplicates.status};
+    return detail_access::validate(bytes, limits, validation_mode::indexed, survey,
+                                   duplicates.value, budget);
 }
 result<node_view> device_tree::root() const noexcept
 {

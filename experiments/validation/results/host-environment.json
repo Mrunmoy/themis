@@ -1,0 +1,9 @@
+{
+  "cpu": "Intel Core i7-8700K",
+  "nominal_mhz": 3700,
+  "scaling_governor": "powersave",
+  "frequency_control": "DVFS enabled; no core pinning or cache flushing; host timings are comparative medians, not hard real-time bounds",
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+  "dtc": "1.7.0",
+  "sanitizer": "ASan+UBSan+LeakSanitizer passed property-dense-512 workspace prototype outside ptrace sandbox; sandbox attempt failed because LeakSanitizer cannot run under ptrace"
+}

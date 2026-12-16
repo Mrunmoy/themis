@@ -1,0 +1,45 @@
+LOADED_ELF_SHA256 70c740ea31a8cd88e9363bb6480b8fa08f984926e1e8d39befb12a6ffd290918
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "jtag". To override use 'transport select <transport>'.
+Info : clock speed 1000 kHz
+Info : JTAG tap: zynq_pl.bs tap/device found: 0x23727093 (mfg: 0x049 (Xilinx), part: 0x3727, ver: 0x2)
+Info : JTAG tap: zynq.cpu tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : zynq.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : zynq.cpu1: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for zynq.cpu0 on 3340
+Info : Listening on port 3340 for gdb connections
+Info : zynq.cpu1: MPIDR level2 0, cluster 0, core 1, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x60000193 pc: 0xffffff34
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
+target halted in Thumb state due to debug-request, current mode: System
+cpsr: 0x2000013f pc: 0x0015ca40
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100053f8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001c80
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001b38
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10001a8c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10001720
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+REPORT
+0x54484d53 0x132 0x0 0x806c2e 0x401b7d 0x8c0 0x1c 0x20 0x10 0x51e 0x1fe
+86480 bytes written at address 0x10000000
+downloaded 86480 bytes in 2.733306s (30.898 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked
+
+{"magic": 1414024531, "checks": 306, "failures": 0, "parse_cycles": 8416302, "query_cycles": 4201341, "stack_bytes": 2240, "tree_bytes": 28, "node_bytes": 32, "property_bytes": 16, "fixture_bytes": 1310, "board_bytes": 510, "scaling": [{"devices": 16, "blob_bytes": 2598, "parse_status": 0, "parse_cycles": 28862253, "discovery_cycles": 16963586, "work_status": 9, "work_cycles": 77139, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 33522781, "repeat_failures": 0, "stack_first": 2240, "stack_last": 2240}, {"devices": 64, "blob_bytes": 8742, "parse_status": 0, "parse_cycles": 287990373, "discovery_cycles": 54218634, "work_status": 9, "work_cycles": 76958, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 304798471, "repeat_failures": 0, "stack_first": 2240, "stack_last": 2240}, {"devices": 128, "blob_bytes": 16934, "parse_status": 0, "parse_cycles": 1055474644, "discovery_cycles": 101499965, "work_status": 9, "work_cycles": 76973, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 1087839989, "repeat_failures": 0, "stack_first": 2240, "stack_last": 2240}], "loaded_elf_sha256": "70c740ea31a8cd88e9363bb6480b8fa08f984926e1e8d39befb12a6ffd290918", "profile": "pynq-soft", "probe": "1234-tul"}

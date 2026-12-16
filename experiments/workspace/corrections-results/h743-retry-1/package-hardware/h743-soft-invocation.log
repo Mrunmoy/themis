@@ -1,0 +1,11 @@
+LOADED_ELF_SHA256 11ca1222f7a06cd27fb5ea2c3ccc32be451996ff367f015b9b6e6ea8e82f913c
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Error: unable to find a matching CMSIS-DAP device
+
+
+Qualification failed; inspect cleanup in log

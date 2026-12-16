@@ -1,0 +1,25 @@
+{
+  "native_test_groups": 16,
+  "native_result": "passed; verified-native build gated before ctest",
+  "sanitizers": [
+    "Clang 18 ASan",
+    "UBSan",
+    "LeakSanitizer"
+  ],
+  "sanitizer_test_groups": 16,
+  "differential_mutations": 2620,
+  "independent_binary_cases": 25,
+  "fuzz_runs": 14523,
+  "fuzz_seconds": 301,
+  "fuzz_result": "passed; optimized instrumented build",
+  "cross_profiles": 8,
+  "physical_targets": 5,
+  "physical_comparison_cases": 80,
+  "physical_package_checks_per_target": 306,
+  "physical_cases_not_run": 10,
+  "not_run_reason": "property-dense 256/512 exceed approved RAM footprint on all five targets",
+  "executed_elf_rebuild_identity": true,
+  "initial_expanded_test_build_failure": "corrected in 6ffe639; local CTest results against stale binaries are superseded and excluded",
+  "initial_fuzz_timeout": "unmodified dense-512 seed in O0 build; optimized replay passed in 1077 ms",
+  "f407_retries": "two restored 60-second deadlines, followed by successful 120-second run"
+}
