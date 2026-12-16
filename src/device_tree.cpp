@@ -519,8 +519,10 @@ public:
     }
     error append(std::uint32_t first, std::uint32_t second = 0) noexcept
     {
-        // Divide before multiplying: reject exhaustion without overflow or a partial record.
-        if (m_count >= m_words.size() / m_stride)
+        // Records are one or two words. Bound the count before multiplying;
+        // fixed-width division avoids a software divide on Cortex-A9.
+        const auto capacity = m_stride == 1 ? m_words.size() : m_words.size() / 2;
+        if (m_count >= capacity)
             return error::insufficient_workspace;
         m_words[m_count * m_stride] = first;
         if (m_stride == 2)
