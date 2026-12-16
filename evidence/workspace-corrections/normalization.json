@@ -1,0 +1,121 @@
+{
+  "policy": "Repository-relative JSON file identifiers and include flags; checkout-prefix placeholders in human logs. Original bytes, attribution and failure evidence preserved in raw archive.",
+  "files": {
+    "experiments/workspace/corrections-results/f207/results.json": {
+      "raw_sha256": "41c912dc75ee0b85da38c4f8ca0fa26dafa6efa6c8ad83fd97bab4af8bfe385f",
+      "distributable_sha256": "78ba4f98f090ec1f610d999e90ddb35b60f2142d1deb9d5426a6b285b0a76e4c"
+    },
+    "experiments/workspace/corrections-results/pynq-soft/results.json": {
+      "raw_sha256": "52d645c39bab29deb19541aed148db5ff73e20263bc1023fb739a810c9f929de",
+      "distributable_sha256": "85577105914c258d367394c522e26228e39727efdc32303d47af3a0c03f855d2"
+    },
+    "experiments/workspace/corrections-results/f407-soft/results.json": {
+      "raw_sha256": "ea44eca6661ca9624ab77130f1263d5f5aa69059c7ab1967a455fa2ef294c0d8",
+      "distributable_sha256": "edad5e292659840e7398fe09558674ff1456fd2d982439578821c27a0f728c98"
+    },
+    "experiments/workspace/corrections-results/zed-soft/results.json": {
+      "raw_sha256": "cc1c1e131d36d5ac52c5df990833713f62090d0de39b743ecd6c0ccabc37c5cb",
+      "distributable_sha256": "23c32cf832458857ffbb9eb67430fb0329c447b88ac4b515b736dde7da7ab1a4"
+    },
+    "experiments/workspace/corrections-intermediate-results/f207/results.json": {
+      "raw_sha256": "39d28e9f80c7c25b9b10f37e5b5cee5c2957f9769aa68f723de3284e9e8cf57b",
+      "distributable_sha256": "a666231dd527601ba5393c3ce42ce34a9c53e1784650eae6368265bcaecf5a95"
+    },
+    "experiments/workspace/corrections-intermediate-results/h743-soft/results.json": {
+      "raw_sha256": "662c7ddf2601434a3da3dc1a2491fdf228ddd2e6d83351ca18fe0c765c478a20",
+      "distributable_sha256": "90a0b38f344f40f400456b045f3daa86234dc1a424fdd083a63736f9a2618891"
+    },
+    "experiments/workspace/corrections-intermediate-results/pynq-soft/results.json": {
+      "raw_sha256": "d17a1b08f5068228e927f6f3fd4379a994267bc0d717bd823b226926099826e6",
+      "distributable_sha256": "4ca8e3b8460d51128a1e5bcda72165da2c7d82789d928a4cac2426a637750613"
+    },
+    "experiments/workspace/corrections-intermediate-results/f407-soft/results.json": {
+      "raw_sha256": "9514f368207fc80cef386b2709244e575b7ce2b713a36a5d434829d2efcc787b",
+      "distributable_sha256": "876ec8f5d9379c9ae9961f6b1e116799c105ef8b9a3284af59a403adffb632f2"
+    },
+    "experiments/workspace/corrections-intermediate-results/pynq-repeat/pynq-soft/results.json": {
+      "raw_sha256": "ea0b1b551a6646ade1c6430397cf9713503a91f1c8e0bafcf0a5318b434bf55a",
+      "distributable_sha256": "354cec1179d990b7497841df475dce07a4397f40e8f0a838490bec54d1d1fc58"
+    },
+    "experiments/workspace/corrections-intermediate-results/zed-soft/results.json": {
+      "raw_sha256": "c7631c67f9194f2ec41e2bd2956f27f7faacd2b11bc61e6b7d88531fa775ad84",
+      "distributable_sha256": "e43b2df546bc6cce54d87b534c8dc837554020e07e9da1d6ecfd507550e2b6b9"
+    },
+    "evidence/workspace-corrections/host/hardware-build.log": {
+      "raw_sha256": "58f8e7c42d0b0177c740551a1517d3505afe24e80cc93dda2f866cc8c7e0eb13",
+      "distributable_sha256": "bc0144a1211383b6206f77b92744db1b6254f0acba55fe5a27cd2e0f0c9bc244"
+    },
+    "evidence/workspace-corrections/host/native-tests.log": {
+      "raw_sha256": "3988356ed5e2fe0ae29bf89d283dd237d756a66790fedacc6174db78bb8b4d14",
+      "distributable_sha256": "89c2b932d64a4543739f7746909d03db55ad12b9befa0f5117da4ecc52c52c59"
+    },
+    "evidence/workspace-corrections/host/sanitizer-tests.log": {
+      "raw_sha256": "c27431a7a56bfd4bb477aa9cb74bab32cbe80d3c21590c30b3f581c2af56542a",
+      "distributable_sha256": "102a84acc0f43ec7667442f1263557a98860b6d625cdfbf45f8bc222c3183319"
+    },
+    "evidence/workspace-corrections/host/native-install-consumer.log": {
+      "raw_sha256": "ab9d356cb6155ca1c38f446f8749f88d8b52de49ce707fd38d8ea50949edc6ab",
+      "distributable_sha256": "a5d9ed9381e7c16d88804d92fd9a2d7fa174e64d17ce0635d5b6c86b88d97782"
+    },
+    "evidence/workspace-corrections/host/hardware-rebuild.log": {
+      "raw_sha256": "58f8e7c42d0b0177c740551a1517d3505afe24e80cc93dda2f866cc8c7e0eb13",
+      "distributable_sha256": "bc0144a1211383b6206f77b92744db1b6254f0acba55fe5a27cd2e0f0c9bc244"
+    },
+    "evidence/workspace-corrections/host/arm-consumers.log": {
+      "raw_sha256": "82f3ff3dd4083096543404239a015448e4fe61dd760ad0eb0e2b84e8f8e430de",
+      "distributable_sha256": "74784536d11532c79972a57e1f3f9502d9565df19e48570f5bad37c2ebe86b91"
+    },
+    "evidence/workspace-corrections/host/fuzz-build.log": {
+      "raw_sha256": "b5d2c4a24fcc112b5b45eaca7178a7b95b04af63868ec08147fe71598f85b7ab",
+      "distributable_sha256": "57953721e5d3549e7c0c5cb7f15c20da619caffe093304fba27b791e7537e41f"
+    },
+    "evidence/workspace-corrections/intermediate/host/hardware-build.log": {
+      "raw_sha256": "05d26137756785d9d916fac9fce4d17299c7d58233cd98d84ea24ed0d5f4ba66",
+      "distributable_sha256": "076d1316e70ae92f895faf9a8155de1a7fc2c565ad510e0c6981cfceb34feee9"
+    },
+    "evidence/workspace-corrections/intermediate/host/sanitizer-final-tests.log": {
+      "raw_sha256": "ecd0acde45ce37fe8f5a44cb9ab38f29d1c46927b00ba23fb216eef0391834a7",
+      "distributable_sha256": "756a03e5ece4913d07aebe6d2cd727aeeb09aac5a2449e9af159037ab02c364e"
+    },
+    "evidence/workspace-corrections/intermediate/host/sanitizer-unsandboxed.log": {
+      "raw_sha256": "99683866fcebaa2e18653d05c83167161ab1a049ef7fa5c874ade44d52081080",
+      "distributable_sha256": "f0e226a84b0e3eed89adf45ab4291e0ad77d00595cf14adf3c479a9945f4e9a8"
+    },
+    "evidence/workspace-corrections/intermediate/host/sanitizer-tests.log": {
+      "raw_sha256": "f9691d3a3a20d52df2a699655732622563f493dad88d2e392be7cf9d5fda8e94",
+      "distributable_sha256": "9fc7f31ec542b6b824b07fae276635a5e5d408cd2287224c2ccdef204494e799"
+    },
+    "evidence/workspace-corrections/intermediate/host/sanitizer-final-build.log": {
+      "raw_sha256": "736341f5e69c3d9af61d8dd724a2baf8a4d3a9c199b3201bf7fab6bee9ebaec0",
+      "distributable_sha256": "73279b64149670c1611068cbc1ef287e53a0e6c17823bcd02eeb0e0cc8d1cd6b"
+    },
+    "evidence/workspace-corrections/intermediate/host/arm-consumers.log": {
+      "raw_sha256": "c52daabc2aa7f5763e0afdd91ad17eb784332db720074a37d9789bd770d58920",
+      "distributable_sha256": "c64fc064fedc9535fda5dd361f9b939a88270bc65eb72f7f2328cc3311cb67d0"
+    },
+    "evidence/workspace-corrections/intermediate/host/native.log": {
+      "raw_sha256": "8b0110d69195a24108cf3c65d1e9d96dd56d5f0c5529657801c50d62cec8e298",
+      "distributable_sha256": "815b18e3a961c5bf2ed109c43ffa91e266891f735bee3b8d009f62fbf83989e5"
+    },
+    "evidence/workspace-corrections/intermediate/host/native-final-build.log": {
+      "raw_sha256": "3922e48c15b4ac846457bc288574a47c0fed7dab49cc937fc94ed3f95a02cb81",
+      "distributable_sha256": "90b6296236ae1fe905876412f2ec3fc55153a95a2cab470a37ec146624cf7498"
+    },
+    "evidence/workspace-corrections/intermediate/host/native-final-tests.log": {
+      "raw_sha256": "39f771f5811e2b56dc911f1e4f6c03f901e8f1b433f2670d69793677ba914f2f",
+      "distributable_sha256": "c267c650d1049f1c1369314122f44dfa31686b40c770a89aabe5fdd9dd0508fd"
+    },
+    "evidence/workspace-corrections/intermediate/host/fuzz-build.log": {
+      "raw_sha256": "b5d2c4a24fcc112b5b45eaca7178a7b95b04af63868ec08147fe71598f85b7ab",
+      "distributable_sha256": "57953721e5d3549e7c0c5cb7f15c20da619caffe093304fba27b791e7537e41f"
+    },
+    "evidence/workspace-corrections/intermediate/host/fuzz-corpus.log": {
+      "raw_sha256": "68a2bace2005ce6069521686c67e7d1e8a9ecb95dee39d29a87d86d3e3ee499a",
+      "distributable_sha256": "dbc5411037e1bf068db154ebb2f9fa949cfa49812d103d393bf3f231edaa54cc"
+    },
+    "evidence/workspace-corrections/intermediate/host/sanitizer-build.log": {
+      "raw_sha256": "8bdf68b49c9c40a4e419fbd41c76b1c4731882c893fd9cbbc08d57578e89b0e3",
+      "distributable_sha256": "49fcaed290d9ff417b59a819564e0c867c80013f005b3f59671f718b6c697839"
+    }
+  }
+}

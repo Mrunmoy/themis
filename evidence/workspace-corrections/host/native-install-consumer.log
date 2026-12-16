@@ -1,0 +1,14 @@
+-- Install configuration: "Release"
+-- Installing: ${REPO}/build/install/lib/libthemis.a
+-- Up-to-date: ${REPO}/build/install/include
+-- Up-to-date: ${REPO}/build/install/include/themis
+-- Up-to-date: ${REPO}/build/install/include/themis/device_tree.hpp
+-- Up-to-date: ${REPO}/build/install/lib/cmake/themis/themisTargets.cmake
+-- Up-to-date: ${REPO}/build/install/lib/cmake/themis/themisTargets-release.cmake
+-- Up-to-date: ${REPO}/build/install/lib/cmake/themis/themisConfig.cmake
+-- Up-to-date: ${REPO}/build/install/lib/cmake/themis/themisConfigVersion.cmake
+-- Installing: ${REPO}/build/install/bin/themis-inspect
+-- Up-to-date: ${REPO}/build/install/bin/themis-dtb
+-- Up-to-date: ${REPO}/build/install/share/themis/LICENSE
+-- Up-to-date: ${REPO}/build/install/share/themis/README.md
+[1/1] Linking CXX executable consumer

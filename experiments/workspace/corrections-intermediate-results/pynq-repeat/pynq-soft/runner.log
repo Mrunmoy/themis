@@ -1,0 +1,184 @@
+LOADED_ELF_SHA256 0d93a56ea53ea0b3626a9c6c4e37cd6eaf6db10dccc3f4ad3c2566980130c8dc
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "jtag". To override use 'transport select <transport>'.
+Info : clock speed 1000 kHz
+Info : JTAG tap: zynq_pl.bs tap/device found: 0x23727093 (mfg: 0x049 (Xilinx), part: 0x3727, ver: 0x2)
+Info : JTAG tap: zynq.cpu tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : zynq.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : zynq.cpu1: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for zynq.cpu0 on 3340
+Info : Listening on port 3340 for gdb connections
+Info : zynq.cpu1: MPIDR level2 0, cluster 0, core 1, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x60000193 pc: 0xffffff34
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+Info : zynq.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000011f pc: 0x001769ac
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10002b48
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_START_representative-16
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x0000009f pc: 0x100000bc
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000080
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000080
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000ae8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_representative-16
+CASE_START_representative-32
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_representative-32
+CASE_START_representative-64
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025c0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_representative-64
+CASE_START_representative-128
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025c0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_representative-128
+CASE_START_representative-256
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10002d24
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_representative-256
+CASE_START_representative-512
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10002d24
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10002d24
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10002d24
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000220
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025c0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_representative-512
+CASE_START_phandle-dense-16
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_phandle-dense-16
+CASE_START_phandle-dense-32
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025c0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_phandle-dense-32
+CASE_START_phandle-dense-64
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_phandle-dense-64
+CASE_START_phandle-dense-128
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_phandle-dense-128
+CASE_START_phandle-dense-256
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10001880
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x1000012c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10002d80
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_phandle-dense-256
+CASE_START_phandle-dense-512
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10002d80
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x1000007c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x1000007c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000140
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10000308
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x1000012c
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10002d24
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10002d80
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x10000cf4
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000080
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10002d80
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025c0
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_phandle-dense-512
+CASE_START_property-dense-16
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_property-dense-16
+CASE_START_property-dense-32
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_property-dense-32
+CASE_START_property-dense-64
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_property-dense-64
+CASE_START_property-dense-128
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x2000009f pc: 0x10000114
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x8000009f pc: 0x10002d24
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+target halted in ARM state due to debug-request, current mode: System
+cpsr: 0x6000009f pc: 0x100025b8
+MMU: disabled, D-Cache: disabled, I-Cache: disabled
+CASE_DONE_property-dense-128
+116184 bytes written at address 0x10000000
+downloaded 116184 bytes in 3.682585s (30.810 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked

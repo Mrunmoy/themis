@@ -9,7 +9,10 @@ Run `run_host.py` with GCC and DTC on PATH. Build physical images with
 `build_hardware.py`, Arm GNU 12.3.Rel1 and DTC. `qualify_target.py` runs the installed
 package regression and then the bounded RAM-only measurements for an approved
 probe. OpenOCD executable and, when necessary, scripts must be supplied explicitly.
-Never overwrite old raw reports: `run_hardware.py` refuses existing binary results.
+Use a fresh `--results-dir` with `run_host.py`, `qualify_target.py` and
+`run_hardware.py`; existing evidence is deliberately not overwritten.
+`compare_baseline.py --baseline <commit> --results-dir <fresh-directory>`
+alternates baseline/current host measurements on one CPU with identical tools.
 
 Every physical case uses a freshly watermarked, aligned 8 KiB static stack,
 initialised while executing on the separate control stack. Both strategies receive

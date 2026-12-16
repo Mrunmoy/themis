@@ -1,0 +1,20 @@
+[
+  {
+    "checked_utc": "2026-12-16T02:31:28.071068+00:00",
+    "cmsis_dap_devices": [
+      {
+        "device": "1-1.4.1.4",
+        "serial": "0552",
+        "product": "Debugprobe Zero (CMSIS-DAP)"
+      },
+      {
+        "device": "1-1.4.1.2",
+        "serial": "E660C0D1C78B2E32",
+        "product": "Debugprobe on Pico (CMSIS-DAP)"
+      }
+    ],
+    "approved_serial": "1029",
+    "approved_probe_present": false,
+    "recovery": "No USB reconnection, reset or destructive recovery attempted; connection attempts failed before image loading."
+  }
+]

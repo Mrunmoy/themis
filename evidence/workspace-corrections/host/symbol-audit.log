@@ -1,0 +1,16 @@
+f207
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+f407-soft
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+f407-hard
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+h743-soft
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+h743-hard
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+pynq-soft
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+pynq-hard
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports
+zed-soft
+No allocation, exception, RTTI/OS runtime dependencies in core symbol imports

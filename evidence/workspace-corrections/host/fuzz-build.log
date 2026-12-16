@@ -1,0 +1,7 @@
+[0/1] Re-running CMake...
+-- Configuring done
+-- Generating done
+-- Build files have been written to: ${REPO}/build/fuzz18
+[1/3] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.o
+[2/3] Linking CXX static library libthemis.a
+[3/3] Linking CXX executable themis_fuzz

@@ -1,5 +1,10 @@
 # Themis v0.1.0 — R1 closure and consolidated qualification
 
+**Superseded historical report.** Current qualification is described in
+[workspace corrections](workspace-corrections.md) and
+[workspace qualification](workspace-qualification.md). The results below remain
+evidence for the R1 candidate only.
+
 Baseline: `9ecfe92ea26e51193fea442600b6403badd49036`. The owner reported independent
 acceptance of F1–F6 and distribution, with R1 remaining. This candidate is prepared
 for targeted R1 verification and final artifact verification; no tag or publication.

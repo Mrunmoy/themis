@@ -1,0 +1,52 @@
+LOADED_ELF_SHA256 fc6e58274b48bd298649a58b5e71786cf0f223541bb73c5ef4345b12e0d4e9c5
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Info : J-Link V9 compiled May  7 2021 16:26:12
+Info : Hardware version: 9.60
+Info : VTarget = 3.311 V
+Info : clock speed 1000 kHz
+Info : SWD DPIDR 0x2ba01477
+Info : [stm32f2x.cpu] Cortex-M3 r2p0 processor detected
+Info : [stm32f2x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : gdb port disabled
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x08000584 psp: 0x200007e8
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x080010c8 msp: 0x20005b00
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x200015b8 msp: 0x20012828
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x200012da msp: 0x20012828
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x200012d2 msp: 0x20012828
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20001386 msp: 0x20012a04
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x20001ef2 msp: 0x2001287c
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x200037be msp: 0x200128a0
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001386 msp: 0x200127fc
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001386 msp: 0x200127fc
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x200014e6 msp: 0x20012828
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x200012d6 msp: 0x20012828
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001382 msp: 0x2001281c
+[stm32f2x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x20001188 msp: 0x20012d88
+REPORT
+0x54484d53 0x132 0x0 0x8fed2 0x45431 0x8cc 0x1c 0x20 0x10 0x51e 0x206
+77936 bytes written at address 0x20000000
+downloaded 77936 bytes in 11.464263s (6.639 KiB/s)
+
+CLEANUP_OK
+shutdown command invoked
+
+{"magic": 1414024531, "checks": 306, "failures": 0, "parse_cycles": 589522, "query_cycles": 283697, "stack_bytes": 2252, "tree_bytes": 28, "node_bytes": 32, "property_bytes": 16, "fixture_bytes": 1310, "board_bytes": 518, "scaling": [{"devices": 16, "blob_bytes": 2598, "parse_status": 0, "parse_cycles": 2014910, "discovery_cycles": 1140038, "work_status": 9, "work_cycles": 5295, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 2329793, "repeat_failures": 0, "stack_first": 2252, "stack_last": 2252}, {"devices": 64, "blob_bytes": 8742, "parse_status": 0, "parse_cycles": 20091062, "discovery_cycles": 3585425, "work_status": 9, "work_cycles": 5295, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 21211284, "repeat_failures": 0, "stack_first": 2252, "stack_last": 2252}, {"devices": 128, "blob_bytes": 16934, "parse_status": 0, "parse_cycles": 73860950, "discovery_cycles": 6849109, "work_status": 9, "work_cycles": 5295, "node_status": 9, "byte_status": 9, "repetitions": 8, "repeat_mean_cycles": 76058163, "repeat_failures": 0, "stack_first": 2252, "stack_last": 2252}], "loaded_elf_sha256": "fc6e58274b48bd298649a58b5e71786cf0f223541bb73c5ef4345b12e0d4e9c5", "profile": "f207", "probe": "69656876", "identity_expected": "0x411"}

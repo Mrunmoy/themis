@@ -1,0 +1,123 @@
+Internal ctest changing into directory: ${REPO}/build/sanitize18
+Test project ${REPO}/build/sanitize18
+      Start  1: api_regression
+ 1/17 Test  #1: api_regression ...................***Failed    0.17 sec
+==280==LeakSanitizer has encountered a fatal error.
+==280==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==280==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start  2: malformed_regression
+ 2/17 Test  #2: malformed_regression .............***Failed    0.08 sec
+Traceback (most recent call last):
+  File "${REPO}/tests/test_malformed.py", line 18, in <module>
+    check(original,True)
+  File "${REPO}/tests/test_malformed.py", line 15, in check
+    if r.returncode not in (0,1) or b'Sanitizer' in r.stderr or b'runtime error:' in r.stderr:raise AssertionError((r.returncode,r.stderr))
+AssertionError: (1, b'==287==LeakSanitizer has encountered a fatal error.\n==287==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1\n==287==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)\n')
+
+      Start  3: historical_blob
+ 3/17 Test  #3: historical_blob ..................***Failed    0.01 sec
+==289==LeakSanitizer has encountered a fatal error.
+==289==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==289==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start  4: embedding_regression
+ 4/17 Test  #4: embedding_regression .............   Passed    0.20 sec
+      Start  5: historical_behavior
+ 5/17 Test  #5: historical_behavior ..............***Failed    0.01 sec
+==300==LeakSanitizer has encountered a fatal error.
+==300==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==300==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start  6: independent_structure
+ 6/17 Test  #6: independent_structure ............***Failed    0.08 sec
+Traceback (most recent call last):
+  File "${REPO}/tests/test_structure.py", line 42, in <module>
+    assert b'Sanitizer' not in r.stderr and b'runtime error:' not in r.stderr,(i,r.stderr)
+AssertionError: (0, b'==303==LeakSanitizer has encountered a fatal error.\n==303==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1\n==303==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)\n')
+
+      Start  7: libfdt_oracle
+ 7/17 Test  #7: libfdt_oracle ....................   Passed    0.03 sec
+      Start  8: review_regressions
+ 8/17 Test  #8: review_regressions ...............***Failed    0.03 sec
+==311==LeakSanitizer has encountered a fatal error.
+==311==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==311==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start  9: work_budget_regressions
+ 9/17 Test  #9: work_budget_regressions ..........***Failed    0.09 sec
+==314==LeakSanitizer has encountered a fatal error.
+==314==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==314==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+Traceback (most recent call last):
+  File "${REPO}/tests/test_budget.py", line 11, in <module>
+    assert check(p,20)=='resource_limit' # exhaustion precedes missing terminator
+  File "${REPO}/tests/test_budget.py", line 5, in check
+    def check(path,budget):return json.loads(subprocess.check_output([bench,str(path),str(budget)],text=True,timeout=5))['status']
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['${REPO}/build/sanitize18/themis_query_benchmark', '/tmp/tmpfnybfkom/bad.dtb', '20']' returned non-zero exit status 1.
+
+      Start 10: extent_regressions
+10/17 Test #10: extent_regressions ...............***Failed    0.01 sec
+==316==LeakSanitizer has encountered a fatal error.
+==316==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==316==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start 11: source_hygiene
+11/17 Test #11: source_hygiene ...................   Passed    0.05 sec
+      Start 12: hygiene_regressions
+12/17 Test #12: hygiene_regressions ..............   Passed    0.14 sec
+      Start 13: metadata_regressions
+13/17 Test #13: metadata_regressions .............***Failed    0.01 sec
+==329==LeakSanitizer has encountered a fatal error.
+==329==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==329==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start 14: scaling_regressions
+14/17 Test #14: scaling_regressions ..............***Failed    0.47 sec
+==331==LeakSanitizer has encountered a fatal error.
+==331==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==331==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start 15: workspace_differential
+15/17 Test #15: workspace_differential ...........***Failed    0.62 sec
+==333==LeakSanitizer has encountered a fatal error.
+==333==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==333==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+      Start 16: workspace_independent_cases
+16/17 Test #16: workspace_independent_cases ......***Failed    0.09 sec
+Traceback (most recent call last):
+  File "${REPO}/tests/test_workspace_cases.py", line 50, in <module>
+    assert r.returncode==(0 if status=='ok' else 1),(name,r.returncode,r.stderr)
+AssertionError: ('root-only', 1, '==336==LeakSanitizer has encountered a fatal error.\n==336==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1\n==336==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)\n')
+
+      Start 17: duplicate_table_capacity
+17/17 Test #17: duplicate_table_capacity .........***Failed    0.01 sec
+==338==LeakSanitizer has encountered a fatal error.
+==338==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==338==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+
+24% tests passed, 13 tests failed out of 17
+
+Total Test time (real) =   2.09 sec
+
+The following tests FAILED:
+	  1 - api_regression (Failed)
+	  2 - malformed_regression (Failed)
+	  3 - historical_blob (Failed)
+	  5 - historical_behavior (Failed)
+	  6 - independent_structure (Failed)
+	  8 - review_regressions (Failed)
+	  9 - work_budget_regressions (Failed)
+	 10 - extent_regressions (Failed)
+	 13 - metadata_regressions (Failed)
+	 14 - scaling_regressions (Failed)
+	 15 - workspace_differential (Failed)
+	 16 - workspace_independent_cases (Failed)
+	 17 - duplicate_table_capacity (Failed)
+Errors while running CTest

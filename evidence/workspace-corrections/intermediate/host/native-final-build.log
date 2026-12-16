@@ -1,0 +1,17 @@
+[0/1] Re-running CMake...
+-- Configuring done
+-- Generating done
+-- Build files have been written to: ${REPO}/build/native
+[1/13] Building CXX object CMakeFiles/themis.dir/src/device_tree.cpp.o
+[2/13] Linking CXX static library libthemis.a
+[3/13] Linking CXX executable themis-inspect
+[4/13] Linking CXX executable themis_review
+[5/13] Linking CXX executable themis_workspace
+[6/13] Linking CXX executable themis_metadata
+[7/13] Linking CXX executable themis_extents
+[8/13] Linking CXX executable themis_scaling
+[9/13] Linking CXX executable themis_query_benchmark
+[10/13] Linking CXX executable themis_tests
+[11/13] Linking CXX executable themis_historical
+[12/13] Building CXX object CMakeFiles/themis_duplicate_table.dir/tests/test_duplicate_table.cpp.o
+[13/13] Linking CXX executable themis_duplicate_table

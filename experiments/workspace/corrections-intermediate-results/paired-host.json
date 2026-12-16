@@ -1,0 +1,5049 @@
+{
+  "baseline_commit": "5e687ea84bb893407373af76cd0123895d53365b",
+  "cpu_affinity": 11,
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+  "current_source_sha256": "1e52d1df15fa4ce22ffb2a4c326a5483ce1ce2e219645e32b9d6f1daa16b1bbc",
+  "method": "6 alternating pairs; each invocation median of 5; DVFS active, caches not flushed",
+  "rows": [
+    {
+      "case": "representative-16",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 9752,
+            "minimal_ns": 34148,
+            "accelerated_ns": 18236,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8917,
+            "minimal_ns": 35408,
+            "accelerated_ns": 18716,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8439,
+            "minimal_ns": 35417,
+            "accelerated_ns": 19398,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8317,
+            "minimal_ns": 36084,
+            "accelerated_ns": 18618,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8397,
+            "minimal_ns": 35572,
+            "accelerated_ns": 18506,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 9462,
+            "minimal_ns": 36304,
+            "accelerated_ns": 18981,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 10107,
+            "minimal_ns": 35043,
+            "accelerated_ns": 18990,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 15797,
+            "minimal_ns": 35061,
+            "accelerated_ns": 19126,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8765,
+            "minimal_ns": 35561,
+            "accelerated_ns": 19054,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8308,
+            "minimal_ns": 35868,
+            "accelerated_ns": 19101,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 8924,
+            "minimal_ns": 35725,
+            "accelerated_ns": 19395,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 9138,
+            "minimal_ns": 34914,
+            "accelerated_ns": 19076,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 35494.5,
+        "current": 35311.0
+      },
+      "minimal_current_over_baseline": 0.9948301849582329,
+      "accelerated_median_ns": {
+        "baseline": 18667.0,
+        "current": 19088.5
+      },
+      "accelerated_current_over_baseline": 1.022579953929394
+    },
+    {
+      "case": "representative-32",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 188702,
+            "minimal_ns": 105766,
+            "accelerated_ns": 36115,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13222,
+            "minimal_ns": 103601,
+            "accelerated_ns": 35553,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 12819,
+            "minimal_ns": 102203,
+            "accelerated_ns": 38874,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13521,
+            "minimal_ns": 102888,
+            "accelerated_ns": 35378,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13002,
+            "minimal_ns": 104511,
+            "accelerated_ns": 36231,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13208,
+            "minimal_ns": 102232,
+            "accelerated_ns": 35498,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13633,
+            "minimal_ns": 104526,
+            "accelerated_ns": 38187,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 12773,
+            "minimal_ns": 102808,
+            "accelerated_ns": 36201,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13159,
+            "minimal_ns": 102343,
+            "accelerated_ns": 36365,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 12801,
+            "minimal_ns": 103235,
+            "accelerated_ns": 37389,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 13462,
+            "minimal_ns": 103261,
+            "accelerated_ns": 36227,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 12779,
+            "minimal_ns": 101834,
+            "accelerated_ns": 36798,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 103244.5,
+        "current": 103021.5
+      },
+      "minimal_current_over_baseline": 0.9978400786482573,
+      "accelerated_median_ns": {
+        "baseline": 35834.0,
+        "current": 36581.5
+      },
+      "accelerated_current_over_baseline": 1.0208600770218228
+    },
+    {
+      "case": "representative-64",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21313,
+            "minimal_ns": 344186,
+            "accelerated_ns": 69114,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21845,
+            "minimal_ns": 341238,
+            "accelerated_ns": 71654,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21416,
+            "minimal_ns": 342725,
+            "accelerated_ns": 69760,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21568,
+            "minimal_ns": 345156,
+            "accelerated_ns": 72089,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21105,
+            "minimal_ns": 336317,
+            "accelerated_ns": 71735,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 25274,
+            "minimal_ns": 444746,
+            "accelerated_ns": 84996,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 36793,
+            "minimal_ns": 351199,
+            "accelerated_ns": 72411,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21247,
+            "minimal_ns": 340115,
+            "accelerated_ns": 71321,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21869,
+            "minimal_ns": 343168,
+            "accelerated_ns": 70805,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 34029,
+            "minimal_ns": 335314,
+            "accelerated_ns": 71426,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 21297,
+            "minimal_ns": 332088,
+            "accelerated_ns": 69668,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 20547,
+            "minimal_ns": 332583,
+            "accelerated_ns": 69687,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 343455.5,
+        "current": 337714.5
+      },
+      "minimal_current_over_baseline": 0.9832845885420382,
+      "accelerated_median_ns": {
+        "baseline": 71694.5,
+        "current": 71063.0
+      },
+      "accelerated_current_over_baseline": 0.9911917929548292
+    },
+    {
+      "case": "representative-128",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 37562,
+            "minimal_ns": 1273909,
+            "accelerated_ns": 136812,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 38657,
+            "minimal_ns": 1240921,
+            "accelerated_ns": 140083,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 37410,
+            "minimal_ns": 1308572,
+            "accelerated_ns": 136519,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 37977,
+            "minimal_ns": 1250557,
+            "accelerated_ns": 140130,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 38456,
+            "minimal_ns": 1248014,
+            "accelerated_ns": 144233,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 39955,
+            "minimal_ns": 1268848,
+            "accelerated_ns": 145184,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 37689,
+            "minimal_ns": 1257521,
+            "accelerated_ns": 140538,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 38814,
+            "minimal_ns": 1287334,
+            "accelerated_ns": 148953,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 38116,
+            "minimal_ns": 1300073,
+            "accelerated_ns": 142348,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 39257,
+            "minimal_ns": 1257341,
+            "accelerated_ns": 143825,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 38911,
+            "minimal_ns": 1265271,
+            "accelerated_ns": 143902,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 38243,
+            "minimal_ns": 1252618,
+            "accelerated_ns": 144880,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 1259702.5,
+        "current": 1261396.0
+      },
+      "minimal_current_over_baseline": 1.0013443650385707,
+      "accelerated_median_ns": {
+        "baseline": 140106.5,
+        "current": 143863.5
+      },
+      "accelerated_current_over_baseline": 1.0268153154921436
+    },
+    {
+      "case": "representative-256",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 74698,
+            "minimal_ns": 4811276,
+            "accelerated_ns": 303563,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 76280,
+            "minimal_ns": 5238853,
+            "accelerated_ns": 329984,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 98360,
+            "minimal_ns": 5564896,
+            "accelerated_ns": 323187,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 96077,
+            "minimal_ns": 5599345,
+            "accelerated_ns": 316983,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 75016,
+            "minimal_ns": 4868522,
+            "accelerated_ns": 300461,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 73836,
+            "minimal_ns": 4867887,
+            "accelerated_ns": 298168,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 87176,
+            "minimal_ns": 4866661,
+            "accelerated_ns": 301904,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 101224,
+            "minimal_ns": 4892617,
+            "accelerated_ns": 321468,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 88997,
+            "minimal_ns": 5801863,
+            "accelerated_ns": 400794,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 99880,
+            "minimal_ns": 6673160,
+            "accelerated_ns": 425895,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 74209,
+            "minimal_ns": 4856532,
+            "accelerated_ns": 311385,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 73751,
+            "minimal_ns": 5028699,
+            "accelerated_ns": 314551,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 5053687.5,
+        "current": 4960658.0
+      },
+      "minimal_current_over_baseline": 0.9815917584931795,
+      "accelerated_median_ns": {
+        "baseline": 310273.0,
+        "current": 318009.5
+      },
+      "accelerated_current_over_baseline": 1.024934493172142
+    },
+    {
+      "case": "representative-512",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 145053,
+            "minimal_ns": 19115448,
+            "accelerated_ns": 627514,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 151467,
+            "minimal_ns": 19294531,
+            "accelerated_ns": 648367,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 148458,
+            "minimal_ns": 19433005,
+            "accelerated_ns": 626374,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 143419,
+            "minimal_ns": 19105333,
+            "accelerated_ns": 645348,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 159355,
+            "minimal_ns": 19134281,
+            "accelerated_ns": 643349,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 149180,
+            "minimal_ns": 20888459,
+            "accelerated_ns": 645257,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 144034,
+            "minimal_ns": 19211810,
+            "accelerated_ns": 667439,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 147548,
+            "minimal_ns": 19379015,
+            "accelerated_ns": 663404,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 144409,
+            "minimal_ns": 19656875,
+            "accelerated_ns": 655802,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 150561,
+            "minimal_ns": 19169594,
+            "accelerated_ns": 642559,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 140518,
+            "minimal_ns": 18941927,
+            "accelerated_ns": 644405,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 141552,
+            "minimal_ns": 19002544,
+            "accelerated_ns": 660655,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 19214406.0,
+        "current": 19190702.0
+      },
+      "minimal_current_over_baseline": 0.9987663422954631,
+      "accelerated_median_ns": {
+        "baseline": 644303.0,
+        "current": 658228.5
+      },
+      "accelerated_current_over_baseline": 1.0216132782246863
+    },
+    {
+      "case": "phandle-dense-16",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 9767,
+            "minimal_ns": 77685,
+            "accelerated_ns": 22981,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 10114,
+            "minimal_ns": 74921,
+            "accelerated_ns": 22768,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 9686,
+            "minimal_ns": 96303,
+            "accelerated_ns": 31864,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 9886,
+            "minimal_ns": 75959,
+            "accelerated_ns": 22401,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 9588,
+            "minimal_ns": 74763,
+            "accelerated_ns": 26324,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 11815,
+            "minimal_ns": 109766,
+            "accelerated_ns": 22306,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 10340,
+            "minimal_ns": 74466,
+            "accelerated_ns": 23415,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 10934,
+            "minimal_ns": 90955,
+            "accelerated_ns": 31922,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 9274,
+            "minimal_ns": 73619,
+            "accelerated_ns": 24133,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 11640,
+            "minimal_ns": 106025,
+            "accelerated_ns": 34935,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 10237,
+            "minimal_ns": 77460,
+            "accelerated_ns": 23578,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 9414,
+            "minimal_ns": 87720,
+            "accelerated_ns": 32346,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 76822.0,
+        "current": 82590.0
+      },
+      "minimal_current_over_baseline": 1.0750826586134181,
+      "accelerated_median_ns": {
+        "baseline": 22874.5,
+        "current": 28027.5
+      },
+      "accelerated_current_over_baseline": 1.2252726835559247
+    },
+    {
+      "case": "phandle-dense-32",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 14386,
+            "minimal_ns": 230808,
+            "accelerated_ns": 43633,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 16990,
+            "minimal_ns": 241897,
+            "accelerated_ns": 43022,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 19983,
+            "minimal_ns": 225001,
+            "accelerated_ns": 41776,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 14662,
+            "minimal_ns": 231349,
+            "accelerated_ns": 43202,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 15234,
+            "minimal_ns": 240212,
+            "accelerated_ns": 63251,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 15864,
+            "minimal_ns": 278619,
+            "accelerated_ns": 44319,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 24064,
+            "minimal_ns": 281057,
+            "accelerated_ns": 44067,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 20818,
+            "minimal_ns": 230423,
+            "accelerated_ns": 44085,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 14441,
+            "minimal_ns": 224903,
+            "accelerated_ns": 42801,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 14196,
+            "minimal_ns": 225300,
+            "accelerated_ns": 42842,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 15607,
+            "minimal_ns": 234559,
+            "accelerated_ns": 45119,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 14760,
+            "minimal_ns": 258482,
+            "accelerated_ns": 62884,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 235780.5,
+        "current": 232491.0
+      },
+      "minimal_current_over_baseline": 0.9860484645676806,
+      "accelerated_median_ns": {
+        "baseline": 43417.5,
+        "current": 44076.0
+      },
+      "accelerated_current_over_baseline": 1.015166695456901
+    },
+    {
+      "case": "phandle-dense-64",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 32480,
+            "minimal_ns": 845401,
+            "accelerated_ns": 93072,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 41984,
+            "minimal_ns": 849768,
+            "accelerated_ns": 86720,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 24463,
+            "minimal_ns": 1074115,
+            "accelerated_ns": 91391,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 31062,
+            "minimal_ns": 956707,
+            "accelerated_ns": 86247,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 123836,
+            "minimal_ns": 898561,
+            "accelerated_ns": 87941,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 26122,
+            "minimal_ns": 912331,
+            "accelerated_ns": 121257,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 25729,
+            "minimal_ns": 802717,
+            "accelerated_ns": 88600,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 24666,
+            "minimal_ns": 846358,
+            "accelerated_ns": 87309,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 24821,
+            "minimal_ns": 885049,
+            "accelerated_ns": 85366,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 32479,
+            "minimal_ns": 1003025,
+            "accelerated_ns": 119439,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 24878,
+            "minimal_ns": 805122,
+            "accelerated_ns": 90259,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 24565,
+            "minimal_ns": 801728,
+            "accelerated_ns": 98509,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 905446.0,
+        "current": 825740.0
+      },
+      "minimal_current_over_baseline": 0.9119704543396293,
+      "accelerated_median_ns": {
+        "baseline": 89666.0,
+        "current": 89429.5
+      },
+      "accelerated_current_over_baseline": 0.9973624339214417
+    },
+    {
+      "case": "phandle-dense-128",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 45087,
+            "minimal_ns": 3087223,
+            "accelerated_ns": 181172,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 46267,
+            "minimal_ns": 3078031,
+            "accelerated_ns": 184563,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 46403,
+            "minimal_ns": 3092501,
+            "accelerated_ns": 180733,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 45343,
+            "minimal_ns": 3081402,
+            "accelerated_ns": 179876,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 46084,
+            "minimal_ns": 3112580,
+            "accelerated_ns": 175418,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 45998,
+            "minimal_ns": 3035272,
+            "accelerated_ns": 177787,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 45250,
+            "minimal_ns": 3192960,
+            "accelerated_ns": 200652,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 44773,
+            "minimal_ns": 3091624,
+            "accelerated_ns": 205141,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 45529,
+            "minimal_ns": 2996408,
+            "accelerated_ns": 181062,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 43898,
+            "minimal_ns": 3001575,
+            "accelerated_ns": 184627,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 46465,
+            "minimal_ns": 3084842,
+            "accelerated_ns": 184758,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 44793,
+            "minimal_ns": 3080782,
+            "accelerated_ns": 184270,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 3084312.5,
+        "current": 3082812.0
+      },
+      "minimal_current_over_baseline": 0.9995135058461164,
+      "accelerated_median_ns": {
+        "baseline": 180304.5,
+        "current": 184692.5
+      },
+      "accelerated_current_over_baseline": 1.0243366083486547
+    },
+    {
+      "case": "phandle-dense-256",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 87726,
+            "minimal_ns": 11978573,
+            "accelerated_ns": 372069,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 92570,
+            "minimal_ns": 11799869,
+            "accelerated_ns": 380460,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 84508,
+            "minimal_ns": 11795265,
+            "accelerated_ns": 373324,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 84431,
+            "minimal_ns": 12077257,
+            "accelerated_ns": 366762,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 85216,
+            "minimal_ns": 11670972,
+            "accelerated_ns": 366007,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 84468,
+            "minimal_ns": 11725366,
+            "accelerated_ns": 356931,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 85007,
+            "minimal_ns": 11672869,
+            "accelerated_ns": 374221,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 84060,
+            "minimal_ns": 11577342,
+            "accelerated_ns": 377173,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 87307,
+            "minimal_ns": 11952985,
+            "accelerated_ns": 382893,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 84728,
+            "minimal_ns": 11747644,
+            "accelerated_ns": 382687,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 83734,
+            "minimal_ns": 11689540,
+            "accelerated_ns": 392780,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 88276,
+            "minimal_ns": 12148529,
+            "accelerated_ns": 382893,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 11797567.0,
+        "current": 11718592.0
+      },
+      "minimal_current_over_baseline": 0.9933058231413308,
+      "accelerated_median_ns": {
+        "baseline": 369415.5,
+        "current": 382790.0
+      },
+      "accelerated_current_over_baseline": 1.0362044906074597
+    },
+    {
+      "case": "phandle-dense-512",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 164979,
+            "minimal_ns": 45662099,
+            "accelerated_ns": 784627,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 164923,
+            "minimal_ns": 46226707,
+            "accelerated_ns": 769977,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 163073,
+            "minimal_ns": 49704249,
+            "accelerated_ns": 823603,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 169163,
+            "minimal_ns": 47463394,
+            "accelerated_ns": 791451,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 170639,
+            "minimal_ns": 47175483,
+            "accelerated_ns": 773370,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 170373,
+            "minimal_ns": 46668964,
+            "accelerated_ns": 799507,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 173320,
+            "minimal_ns": 45568503,
+            "accelerated_ns": 787746,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 165569,
+            "minimal_ns": 46853869,
+            "accelerated_ns": 828513,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 166069,
+            "minimal_ns": 49196631,
+            "accelerated_ns": 806836,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 165044,
+            "minimal_ns": 46249278,
+            "accelerated_ns": 813143,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 236237,
+            "minimal_ns": 46661147,
+            "accelerated_ns": 821993,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 169374,
+            "minimal_ns": 46692521,
+            "accelerated_ns": 808791,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 46922223.5,
+        "current": 46676834.0
+      },
+      "minimal_current_over_baseline": 0.9947702925885428,
+      "accelerated_median_ns": {
+        "baseline": 788039.0,
+        "current": 810967.0
+      },
+      "accelerated_current_over_baseline": 1.0290950067192106
+    },
+    {
+      "case": "property-dense-16",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 31007,
+            "minimal_ns": 346198,
+            "accelerated_ns": 149168,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30639,
+            "minimal_ns": 331191,
+            "accelerated_ns": 140873,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 29087,
+            "minimal_ns": 325633,
+            "accelerated_ns": 143352,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30790,
+            "minimal_ns": 330938,
+            "accelerated_ns": 146433,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 29597,
+            "minimal_ns": 486680,
+            "accelerated_ns": 177449,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30250,
+            "minimal_ns": 320968,
+            "accelerated_ns": 141296,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30180,
+            "minimal_ns": 331101,
+            "accelerated_ns": 143899,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30397,
+            "minimal_ns": 327418,
+            "accelerated_ns": 148728,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 29527,
+            "minimal_ns": 328861,
+            "accelerated_ns": 147316,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 29248,
+            "minimal_ns": 363256,
+            "accelerated_ns": 246321,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30452,
+            "minimal_ns": 332023,
+            "accelerated_ns": 153723,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 30241,
+            "minimal_ns": 332676,
+            "accelerated_ns": 142707,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 331064.5,
+        "current": 331562.0
+      },
+      "minimal_current_over_baseline": 1.0015027283203122,
+      "accelerated_median_ns": {
+        "baseline": 144892.5,
+        "current": 148022.0
+      },
+      "accelerated_current_over_baseline": 1.0215987715030108
+    },
+    {
+      "case": "property-dense-32",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 54541,
+            "minimal_ns": 846649,
+            "accelerated_ns": 280713,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 55591,
+            "minimal_ns": 896482,
+            "accelerated_ns": 290923,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 54347,
+            "minimal_ns": 846097,
+            "accelerated_ns": 287672,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 55416,
+            "minimal_ns": 866601,
+            "accelerated_ns": 292870,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 55869,
+            "minimal_ns": 885715,
+            "accelerated_ns": 287244,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 54367,
+            "minimal_ns": 845328,
+            "accelerated_ns": 291069,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 52930,
+            "minimal_ns": 902004,
+            "accelerated_ns": 294616,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 151802,
+            "minimal_ns": 856544,
+            "accelerated_ns": 292250,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 59905,
+            "minimal_ns": 858493,
+            "accelerated_ns": 283040,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 53898,
+            "minimal_ns": 849510,
+            "accelerated_ns": 287036,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 54137,
+            "minimal_ns": 867846,
+            "accelerated_ns": 293005,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 53834,
+            "minimal_ns": 849647,
+            "accelerated_ns": 285109,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 856625.0,
+        "current": 857518.5
+      },
+      "minimal_current_over_baseline": 1.0010430468407996,
+      "accelerated_median_ns": {
+        "baseline": 289297.5,
+        "current": 289643.0
+      },
+      "accelerated_current_over_baseline": 1.0011942723321148
+    },
+    {
+      "case": "property-dense-64",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 131532,
+            "minimal_ns": 3029269,
+            "accelerated_ns": 623191,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 105969,
+            "minimal_ns": 2574044,
+            "accelerated_ns": 586038,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 106777,
+            "minimal_ns": 2614683,
+            "accelerated_ns": 578602,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 104287,
+            "minimal_ns": 2517226,
+            "accelerated_ns": 576104,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 103568,
+            "minimal_ns": 2562283,
+            "accelerated_ns": 554781,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 102616,
+            "minimal_ns": 2598314,
+            "accelerated_ns": 562712,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 103732,
+            "minimal_ns": 2515509,
+            "accelerated_ns": 580006,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 105089,
+            "minimal_ns": 2612363,
+            "accelerated_ns": 588396,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 107198,
+            "minimal_ns": 2702574,
+            "accelerated_ns": 591219,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 113893,
+            "minimal_ns": 2502181,
+            "accelerated_ns": 567046,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 106882,
+            "minimal_ns": 2565428,
+            "accelerated_ns": 580570,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 102289,
+            "minimal_ns": 2488247,
+            "accelerated_ns": 566819,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 2586179.0,
+        "current": 2540468.5
+      },
+      "minimal_current_over_baseline": 0.9823250826798918,
+      "accelerated_median_ns": {
+        "baseline": 577353.0,
+        "current": 580288.0
+      },
+      "accelerated_current_over_baseline": 1.005083545075543
+    },
+    {
+      "case": "property-dense-128",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 207699,
+            "minimal_ns": 8588181,
+            "accelerated_ns": 1199851,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 203156,
+            "minimal_ns": 8374279,
+            "accelerated_ns": 1127347,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 211559,
+            "minimal_ns": 8504540,
+            "accelerated_ns": 1236867,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 203174,
+            "minimal_ns": 8427285,
+            "accelerated_ns": 1209210,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 219656,
+            "minimal_ns": 8515304,
+            "accelerated_ns": 1281942,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 212807,
+            "minimal_ns": 8427007,
+            "accelerated_ns": 1126439,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 205345,
+            "minimal_ns": 8511177,
+            "accelerated_ns": 1186869,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 215476,
+            "minimal_ns": 8424541,
+            "accelerated_ns": 1185886,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 208387,
+            "minimal_ns": 8414020,
+            "accelerated_ns": 1143985,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 202912,
+            "minimal_ns": 8414965,
+            "accelerated_ns": 1140842,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 209267,
+            "minimal_ns": 8466713,
+            "accelerated_ns": 1166626,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 201530,
+            "minimal_ns": 8400528,
+            "accelerated_ns": 1171156,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 8465912.5,
+        "current": 8419753.0
+      },
+      "minimal_current_over_baseline": 0.9945476048801591,
+      "accelerated_median_ns": {
+        "baseline": 1204530.5,
+        "current": 1168891.0
+      },
+      "accelerated_current_over_baseline": 0.9704121232297563
+    },
+    {
+      "case": "property-dense-256",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 415197,
+            "minimal_ns": 29793576,
+            "accelerated_ns": 2312493,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 450048,
+            "minimal_ns": 35676752,
+            "accelerated_ns": 2578507,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 499755,
+            "minimal_ns": 31423021,
+            "accelerated_ns": 2212008,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 401549,
+            "minimal_ns": 29329922,
+            "accelerated_ns": 2325280,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 410345,
+            "minimal_ns": 29765084,
+            "accelerated_ns": 2342117,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 410897,
+            "minimal_ns": 30283666,
+            "accelerated_ns": 2313628,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 416766,
+            "minimal_ns": 29938981,
+            "accelerated_ns": 2344330,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 407837,
+            "minimal_ns": 30155908,
+            "accelerated_ns": 2372739,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 416830,
+            "minimal_ns": 30716982,
+            "accelerated_ns": 2310626,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 401391,
+            "minimal_ns": 29790315,
+            "accelerated_ns": 2300327,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 389860,
+            "minimal_ns": 29794532,
+            "accelerated_ns": 2298670,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 403013,
+            "minimal_ns": 30439397,
+            "accelerated_ns": 2377873,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 30038621.0,
+        "current": 30047444.5
+      },
+      "minimal_current_over_baseline": 1.0002937385174906,
+      "accelerated_median_ns": {
+        "baseline": 2319454.0,
+        "current": 2327478.0
+      },
+      "accelerated_current_over_baseline": 1.0034594348497534
+    },
+    {
+      "case": "property-dense-512",
+      "optimisation": "O2",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 827344,
+            "minimal_ns": 112782435,
+            "accelerated_ns": 4601757,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1093769,
+            "minimal_ns": 119857321,
+            "accelerated_ns": 4846824,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 984043,
+            "minimal_ns": 118451278,
+            "accelerated_ns": 4961919,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 844793,
+            "minimal_ns": 115162621,
+            "accelerated_ns": 4981565,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 790274,
+            "minimal_ns": 121695792,
+            "accelerated_ns": 4926067,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1447024,
+            "minimal_ns": 120806743,
+            "accelerated_ns": 5012027,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 852368,
+            "minimal_ns": 115245972,
+            "accelerated_ns": 4621998,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 826644,
+            "minimal_ns": 119073066,
+            "accelerated_ns": 4846505,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 876659,
+            "minimal_ns": 119129647,
+            "accelerated_ns": 4606901,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 814611,
+            "minimal_ns": 115983275,
+            "accelerated_ns": 4749114,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 919757,
+            "minimal_ns": 118631169,
+            "accelerated_ns": 4773430,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 804331,
+            "minimal_ns": 122194828,
+            "accelerated_ns": 4949496,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 119154299.5,
+        "current": 118852117.5
+      },
+      "minimal_current_over_baseline": 0.9974639438000305,
+      "accelerated_median_ns": {
+        "baseline": 4943993.0,
+        "current": 4761272.0
+      },
+      "accelerated_current_over_baseline": 0.9630418166045138
+    },
+    {
+      "case": "representative-16",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 14253,
+            "minimal_ns": 78857,
+            "accelerated_ns": 40224,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13963,
+            "minimal_ns": 79157,
+            "accelerated_ns": 40768,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13724,
+            "minimal_ns": 79476,
+            "accelerated_ns": 40448,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 19132,
+            "minimal_ns": 77811,
+            "accelerated_ns": 39675,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13888,
+            "minimal_ns": 78789,
+            "accelerated_ns": 41969,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13566,
+            "minimal_ns": 80836,
+            "accelerated_ns": 39836,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 14453,
+            "minimal_ns": 82987,
+            "accelerated_ns": 41729,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 14280,
+            "minimal_ns": 83111,
+            "accelerated_ns": 56450,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13916,
+            "minimal_ns": 79203,
+            "accelerated_ns": 40912,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13618,
+            "minimal_ns": 78783,
+            "accelerated_ns": 40955,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 14560,
+            "minimal_ns": 84059,
+            "accelerated_ns": 41738,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2598,
+            "workspace_words": 49,
+            "workspace_bytes": 196,
+            "sizing_ns": 13839,
+            "minimal_ns": 79415,
+            "accelerated_ns": 41056,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 79007.0,
+        "current": 81201.0
+      },
+      "minimal_current_over_baseline": 1.0277696912931766,
+      "accelerated_median_ns": {
+        "baseline": 40336.0,
+        "current": 41392.5
+      },
+      "accelerated_current_over_baseline": 1.0261924831416105
+    },
+    {
+      "case": "representative-32",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 22499,
+            "minimal_ns": 251056,
+            "accelerated_ns": 73486,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 21832,
+            "minimal_ns": 226442,
+            "accelerated_ns": 74476,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 21402,
+            "minimal_ns": 226229,
+            "accelerated_ns": 74454,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 22642,
+            "minimal_ns": 232065,
+            "accelerated_ns": 75464,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 22295,
+            "minimal_ns": 240636,
+            "accelerated_ns": 74285,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 21444,
+            "minimal_ns": 229603,
+            "accelerated_ns": 74821,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 23227,
+            "minimal_ns": 238903,
+            "accelerated_ns": 79160,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 31250,
+            "minimal_ns": 243992,
+            "accelerated_ns": 77454,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 22522,
+            "minimal_ns": 234745,
+            "accelerated_ns": 75321,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 27297,
+            "minimal_ns": 233236,
+            "accelerated_ns": 75689,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 22452,
+            "minimal_ns": 232045,
+            "accelerated_ns": 77723,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 4646,
+            "workspace_words": 81,
+            "workspace_bytes": 324,
+            "sizing_ns": 39106,
+            "minimal_ns": 227408,
+            "accelerated_ns": 74591,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 230834.0,
+        "current": 233990.5
+      },
+      "minimal_current_over_baseline": 1.0136743287384007,
+      "accelerated_median_ns": {
+        "baseline": 74465.0,
+        "current": 76571.5
+      },
+      "accelerated_current_over_baseline": 1.0282884576646747
+    },
+    {
+      "case": "representative-64",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 37151,
+            "minimal_ns": 784124,
+            "accelerated_ns": 146170,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 43749,
+            "minimal_ns": 919022,
+            "accelerated_ns": 147027,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 37641,
+            "minimal_ns": 796057,
+            "accelerated_ns": 148671,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 38739,
+            "minimal_ns": 823796,
+            "accelerated_ns": 143723,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 71297,
+            "minimal_ns": 1316019,
+            "accelerated_ns": 329710,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 37961,
+            "minimal_ns": 938486,
+            "accelerated_ns": 151808,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 39539,
+            "minimal_ns": 853949,
+            "accelerated_ns": 148727,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 38448,
+            "minimal_ns": 791813,
+            "accelerated_ns": 150202,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 38740,
+            "minimal_ns": 873220,
+            "accelerated_ns": 151889,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 48965,
+            "minimal_ns": 793774,
+            "accelerated_ns": 150972,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 39812,
+            "minimal_ns": 975932,
+            "accelerated_ns": 152748,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 8742,
+            "workspace_words": 145,
+            "workspace_bytes": 580,
+            "sizing_ns": 39861,
+            "minimal_ns": 1213331,
+            "accelerated_ns": 304136,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 871409.0,
+        "current": 863584.5
+      },
+      "minimal_current_over_baseline": 0.9910208639112059,
+      "accelerated_median_ns": {
+        "baseline": 147849.0,
+        "current": 151430.5
+      },
+      "accelerated_current_over_baseline": 1.0242240393915414
+    },
+    {
+      "case": "representative-128",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 71373,
+            "minimal_ns": 3869090,
+            "accelerated_ns": 323967,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 69538,
+            "minimal_ns": 2941463,
+            "accelerated_ns": 289875,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 73951,
+            "minimal_ns": 3067632,
+            "accelerated_ns": 297210,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 69370,
+            "minimal_ns": 2951971,
+            "accelerated_ns": 289735,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 71650,
+            "minimal_ns": 3108692,
+            "accelerated_ns": 308084,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 85411,
+            "minimal_ns": 3078801,
+            "accelerated_ns": 305718,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 71815,
+            "minimal_ns": 3831409,
+            "accelerated_ns": 314954,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 73468,
+            "minimal_ns": 3036658,
+            "accelerated_ns": 307171,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 71274,
+            "minimal_ns": 2958563,
+            "accelerated_ns": 298670,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 71110,
+            "minimal_ns": 2995303,
+            "accelerated_ns": 304795,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 73243,
+            "minimal_ns": 2962932,
+            "accelerated_ns": 309577,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 16934,
+            "workspace_words": 273,
+            "workspace_bytes": 1092,
+            "sizing_ns": 72667,
+            "minimal_ns": 3160291,
+            "accelerated_ns": 305064,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 3073216.5,
+        "current": 3015980.5
+      },
+      "minimal_current_over_baseline": 0.9813758646681742,
+      "accelerated_median_ns": {
+        "baseline": 301464.0,
+        "current": 306117.5
+      },
+      "accelerated_current_over_baseline": 1.0154363373404454
+    },
+    {
+      "case": "representative-256",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 147463,
+            "minimal_ns": 12142069,
+            "accelerated_ns": 593451,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 136702,
+            "minimal_ns": 12218004,
+            "accelerated_ns": 610629,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 136764,
+            "minimal_ns": 12304486,
+            "accelerated_ns": 620165,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 133136,
+            "minimal_ns": 12187089,
+            "accelerated_ns": 584886,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 129622,
+            "minimal_ns": 12122472,
+            "accelerated_ns": 591506,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 130581,
+            "minimal_ns": 10629227,
+            "accelerated_ns": 580827,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 136000,
+            "minimal_ns": 12165487,
+            "accelerated_ns": 726723,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 139679,
+            "minimal_ns": 12085509,
+            "accelerated_ns": 627101,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 145622,
+            "minimal_ns": 12317660,
+            "accelerated_ns": 612417,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 169767,
+            "minimal_ns": 13306791,
+            "accelerated_ns": 662349,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 155677,
+            "minimal_ns": 11032547,
+            "accelerated_ns": 587692,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33318,
+            "workspace_words": 529,
+            "workspace_bytes": 2116,
+            "sizing_ns": 139496,
+            "minimal_ns": 11149722,
+            "accelerated_ns": 611169,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 12164579.0,
+        "current": 12125498.0
+      },
+      "minimal_current_over_baseline": 0.9967873117516027,
+      "accelerated_median_ns": {
+        "baseline": 592478.5,
+        "current": 619759.0
+      },
+      "accelerated_current_over_baseline": 1.0460447087953402
+    },
+    {
+      "case": "representative-512",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 260567,
+            "minimal_ns": 41386485,
+            "accelerated_ns": 1353027,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 260249,
+            "minimal_ns": 44903877,
+            "accelerated_ns": 1235351,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 267864,
+            "minimal_ns": 44278619,
+            "accelerated_ns": 1429928,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 261913,
+            "minimal_ns": 47611455,
+            "accelerated_ns": 1952078,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 266915,
+            "minimal_ns": 44998167,
+            "accelerated_ns": 1237606,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 268328,
+            "minimal_ns": 42160345,
+            "accelerated_ns": 1248917,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 276184,
+            "minimal_ns": 44738649,
+            "accelerated_ns": 1866333,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 278111,
+            "minimal_ns": 47290933,
+            "accelerated_ns": 1287278,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 493668,
+            "minimal_ns": 45941893,
+            "accelerated_ns": 1246673,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 273327,
+            "minimal_ns": 48813369,
+            "accelerated_ns": 1291004,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 279552,
+            "minimal_ns": 45995291,
+            "accelerated_ns": 1367508,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 67110,
+            "workspace_words": 1041,
+            "workspace_bytes": 4164,
+            "sizing_ns": 279885,
+            "minimal_ns": 45986823,
+            "accelerated_ns": 1363626,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 44591248.0,
+        "current": 45991057.0
+      },
+      "minimal_current_over_baseline": 1.0313920121724334,
+      "accelerated_median_ns": {
+        "baseline": 1300972.0,
+        "current": 1327315.0
+      },
+      "accelerated_current_over_baseline": 1.0202487063518662
+    },
+    {
+      "case": "phandle-dense-16",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15062,
+            "minimal_ns": 177778,
+            "accelerated_ns": 49059,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15844,
+            "minimal_ns": 179753,
+            "accelerated_ns": 48859,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 14937,
+            "minimal_ns": 175524,
+            "accelerated_ns": 48824,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15793,
+            "minimal_ns": 177880,
+            "accelerated_ns": 48447,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15572,
+            "minimal_ns": 172193,
+            "accelerated_ns": 49647,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15959,
+            "minimal_ns": 169213,
+            "accelerated_ns": 48323,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15904,
+            "minimal_ns": 172729,
+            "accelerated_ns": 50035,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15759,
+            "minimal_ns": 176593,
+            "accelerated_ns": 52218,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 16321,
+            "minimal_ns": 172478,
+            "accelerated_ns": 49903,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15259,
+            "minimal_ns": 173081,
+            "accelerated_ns": 50025,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 16021,
+            "minimal_ns": 179832,
+            "accelerated_ns": 49648,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 2854,
+            "workspace_words": 82,
+            "workspace_bytes": 328,
+            "sizing_ns": 15654,
+            "minimal_ns": 177445,
+            "accelerated_ns": 50369,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 176651.0,
+        "current": 174837.0
+      },
+      "minimal_current_over_baseline": 0.9897311648391461,
+      "accelerated_median_ns": {
+        "baseline": 48841.5,
+        "current": 50030.0
+      },
+      "accelerated_current_over_baseline": 1.0243338144815373
+    },
+    {
+      "case": "phandle-dense-32",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 29200,
+            "minimal_ns": 535358,
+            "accelerated_ns": 93031,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 24422,
+            "minimal_ns": 540030,
+            "accelerated_ns": 92480,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 26132,
+            "minimal_ns": 632373,
+            "accelerated_ns": 206423,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 24810,
+            "minimal_ns": 546977,
+            "accelerated_ns": 102765,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 24626,
+            "minimal_ns": 595011,
+            "accelerated_ns": 92166,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 25182,
+            "minimal_ns": 566683,
+            "accelerated_ns": 92951,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 25415,
+            "minimal_ns": 552351,
+            "accelerated_ns": 94752,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 47137,
+            "minimal_ns": 551063,
+            "accelerated_ns": 94220,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 25992,
+            "minimal_ns": 604570,
+            "accelerated_ns": 96857,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 45678,
+            "minimal_ns": 594888,
+            "accelerated_ns": 144865,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 25743,
+            "minimal_ns": 575547,
+            "accelerated_ns": 117955,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 5158,
+            "workspace_words": 146,
+            "workspace_bytes": 584,
+            "sizing_ns": 25101,
+            "minimal_ns": 572107,
+            "accelerated_ns": 160299,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 556830.0,
+        "current": 573827.0
+      },
+      "minimal_current_over_baseline": 1.030524576621231,
+      "accelerated_median_ns": {
+        "baseline": 92991.0,
+        "current": 107406.0
+      },
+      "accelerated_current_over_baseline": 1.1550150014517533
+    },
+    {
+      "case": "phandle-dense-64",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 42456,
+            "minimal_ns": 2127218,
+            "accelerated_ns": 178645,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 43751,
+            "minimal_ns": 2298101,
+            "accelerated_ns": 247477,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 44336,
+            "minimal_ns": 2699619,
+            "accelerated_ns": 183970,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 44850,
+            "minimal_ns": 2878771,
+            "accelerated_ns": 187874,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 44877,
+            "minimal_ns": 2114819,
+            "accelerated_ns": 182721,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 45229,
+            "minimal_ns": 1952223,
+            "accelerated_ns": 187488,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 43350,
+            "minimal_ns": 2252683,
+            "accelerated_ns": 309210,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 86956,
+            "minimal_ns": 2731226,
+            "accelerated_ns": 291843,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 85498,
+            "minimal_ns": 3774591,
+            "accelerated_ns": 417307,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 87540,
+            "minimal_ns": 2196567,
+            "accelerated_ns": 379431,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 44886,
+            "minimal_ns": 2028222,
+            "accelerated_ns": 188484,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9766,
+            "workspace_words": 274,
+            "workspace_bytes": 1096,
+            "sizing_ns": 63346,
+            "minimal_ns": 2096333,
+            "accelerated_ns": 191331,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 2212659.5,
+        "current": 2224625.0
+      },
+      "minimal_current_over_baseline": 1.0054077457466908,
+      "accelerated_median_ns": {
+        "baseline": 185729.0,
+        "current": 300526.5
+      },
+      "accelerated_current_over_baseline": 1.618091412757297
+    },
+    {
+      "case": "phandle-dense-128",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 81176,
+            "minimal_ns": 7289647,
+            "accelerated_ns": 376764,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 81717,
+            "minimal_ns": 7381051,
+            "accelerated_ns": 376902,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 81702,
+            "minimal_ns": 7292679,
+            "accelerated_ns": 392999,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 81167,
+            "minimal_ns": 7043428,
+            "accelerated_ns": 368897,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 80773,
+            "minimal_ns": 7388932,
+            "accelerated_ns": 373571,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 95579,
+            "minimal_ns": 10543463,
+            "accelerated_ns": 403462,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 85992,
+            "minimal_ns": 7495254,
+            "accelerated_ns": 387002,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 82823,
+            "minimal_ns": 7520994,
+            "accelerated_ns": 395103,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 86051,
+            "minimal_ns": 7678731,
+            "accelerated_ns": 375924,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 87000,
+            "minimal_ns": 7798008,
+            "accelerated_ns": 372622,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 86342,
+            "minimal_ns": 9117928,
+            "accelerated_ns": 394645,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 18982,
+            "workspace_words": 530,
+            "workspace_bytes": 2120,
+            "sizing_ns": 190086,
+            "minimal_ns": 8508258,
+            "accelerated_ns": 586001,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 7336865.0,
+        "current": 7738369.5
+      },
+      "minimal_current_over_baseline": 1.054724258930756,
+      "accelerated_median_ns": {
+        "baseline": 376833.0,
+        "current": 390823.5
+      },
+      "accelerated_current_over_baseline": 1.0371265255431452
+    },
+    {
+      "case": "phandle-dense-256",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 156365,
+            "minimal_ns": 29907262,
+            "accelerated_ns": 779899,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 156854,
+            "minimal_ns": 27426273,
+            "accelerated_ns": 804659,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 157727,
+            "minimal_ns": 28713243,
+            "accelerated_ns": 764267,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 160254,
+            "minimal_ns": 27994324,
+            "accelerated_ns": 950042,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 156176,
+            "minimal_ns": 28182921,
+            "accelerated_ns": 788846,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 167355,
+            "minimal_ns": 28809458,
+            "accelerated_ns": 743166,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 160626,
+            "minimal_ns": 31307210,
+            "accelerated_ns": 763930,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 160898,
+            "minimal_ns": 30951328,
+            "accelerated_ns": 774385,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 156554,
+            "minimal_ns": 31294619,
+            "accelerated_ns": 986478,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 161251,
+            "minimal_ns": 31324089,
+            "accelerated_ns": 790377,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 164381,
+            "minimal_ns": 29325009,
+            "accelerated_ns": 790688,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 37414,
+            "workspace_words": 1042,
+            "workspace_bytes": 4168,
+            "sizing_ns": 168426,
+            "minimal_ns": 29664226,
+            "accelerated_ns": 802718,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 28448082.0,
+        "current": 31122973.5
+      },
+      "minimal_current_over_baseline": 1.0940271298430593,
+      "accelerated_median_ns": {
+        "baseline": 784372.5,
+        "current": 790532.5
+      },
+      "accelerated_current_over_baseline": 1.0078534114849769
+    },
+    {
+      "case": "phandle-dense-512",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 300339,
+            "minimal_ns": 117495955,
+            "accelerated_ns": 1788967,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 299717,
+            "minimal_ns": 107416002,
+            "accelerated_ns": 1598246,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 307253,
+            "minimal_ns": 118719198,
+            "accelerated_ns": 1629914,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 389936,
+            "minimal_ns": 122709563,
+            "accelerated_ns": 1839768,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 344887,
+            "minimal_ns": 112337693,
+            "accelerated_ns": 1771564,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 305889,
+            "minimal_ns": 116198432,
+            "accelerated_ns": 1603444,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 308293,
+            "minimal_ns": 115186824,
+            "accelerated_ns": 1681075,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 330027,
+            "minimal_ns": 119346094,
+            "accelerated_ns": 1761358,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 322885,
+            "minimal_ns": 122367995,
+            "accelerated_ns": 1789550,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 319856,
+            "minimal_ns": 124659878,
+            "accelerated_ns": 1797806,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 314852,
+            "minimal_ns": 115742639,
+            "accelerated_ns": 1548738,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 75302,
+            "workspace_words": 2066,
+            "workspace_bytes": 8264,
+            "sizing_ns": 405137,
+            "minimal_ns": 117664991,
+            "accelerated_ns": 1585837,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 116847193.5,
+        "current": 118505542.5
+      },
+      "minimal_current_over_baseline": 1.0141924589742073,
+      "accelerated_median_ns": {
+        "baseline": 1700739.0,
+        "current": 1721216.5
+      },
+      "accelerated_current_over_baseline": 1.012040354222488
+    },
+    {
+      "case": "property-dense-16",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 99352,
+            "minimal_ns": 777011,
+            "accelerated_ns": 309139,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 50051,
+            "minimal_ns": 693928,
+            "accelerated_ns": 535264,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 51063,
+            "minimal_ns": 811204,
+            "accelerated_ns": 312924,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 50060,
+            "minimal_ns": 750383,
+            "accelerated_ns": 567976,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 49858,
+            "minimal_ns": 694634,
+            "accelerated_ns": 296150,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 50435,
+            "minimal_ns": 690887,
+            "accelerated_ns": 301779,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 106893,
+            "minimal_ns": 723092,
+            "accelerated_ns": 306032,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 51414,
+            "minimal_ns": 1055135,
+            "accelerated_ns": 302131,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 54320,
+            "minimal_ns": 739187,
+            "accelerated_ns": 308859,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 52730,
+            "minimal_ns": 1009884,
+            "accelerated_ns": 302012,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 51611,
+            "minimal_ns": 732939,
+            "accelerated_ns": 302073,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 9068,
+            "workspace_words": 73,
+            "workspace_bytes": 292,
+            "sizing_ns": 51042,
+            "minimal_ns": 821958,
+            "accelerated_ns": 296246,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 722508.5,
+        "current": 780572.5
+      },
+      "minimal_current_over_baseline": 1.080364452459729,
+      "accelerated_median_ns": {
+        "baseline": 311031.5,
+        "current": 302102.0
+      },
+      "accelerated_current_over_baseline": 0.9712906892067202
+    },
+    {
+      "case": "property-dense-32",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 93328,
+            "minimal_ns": 1867431,
+            "accelerated_ns": 600324,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 94495,
+            "minimal_ns": 1869216,
+            "accelerated_ns": 588605,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 94287,
+            "minimal_ns": 2017247,
+            "accelerated_ns": 589105,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 103085,
+            "minimal_ns": 1935334,
+            "accelerated_ns": 613800,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 96157,
+            "minimal_ns": 1886959,
+            "accelerated_ns": 610170,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 97472,
+            "minimal_ns": 1860982,
+            "accelerated_ns": 932655,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 97185,
+            "minimal_ns": 1893008,
+            "accelerated_ns": 583190,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 202892,
+            "minimal_ns": 1901917,
+            "accelerated_ns": 594696,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 101096,
+            "minimal_ns": 1998370,
+            "accelerated_ns": 609394,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 98842,
+            "minimal_ns": 1995726,
+            "accelerated_ns": 596524,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 200146,
+            "minimal_ns": 1914841,
+            "accelerated_ns": 878994,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 17260,
+            "workspace_words": 105,
+            "workspace_bytes": 420,
+            "sizing_ns": 96438,
+            "minimal_ns": 2188500,
+            "accelerated_ns": 597989,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 1878087.5,
+        "current": 1955283.5
+      },
+      "minimal_current_over_baseline": 1.0411035162099742,
+      "accelerated_median_ns": {
+        "baseline": 605247.0,
+        "current": 597256.5
+      },
+      "accelerated_current_over_baseline": 0.9867979519105423
+    },
+    {
+      "case": "property-dense-64",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 186210,
+            "minimal_ns": 5698884,
+            "accelerated_ns": 1173924,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 403337,
+            "minimal_ns": 5874968,
+            "accelerated_ns": 1205795,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 179898,
+            "minimal_ns": 5403564,
+            "accelerated_ns": 1210117,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 182668,
+            "minimal_ns": 5422642,
+            "accelerated_ns": 1178213,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 195134,
+            "minimal_ns": 5468838,
+            "accelerated_ns": 1316349,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 186694,
+            "minimal_ns": 5698199,
+            "accelerated_ns": 1304392,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 183344,
+            "minimal_ns": 5463407,
+            "accelerated_ns": 1154887,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 188204,
+            "minimal_ns": 5612042,
+            "accelerated_ns": 1163995,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 192115,
+            "minimal_ns": 5572515,
+            "accelerated_ns": 1207975,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 192168,
+            "minimal_ns": 5733409,
+            "accelerated_ns": 1188309,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 192193,
+            "minimal_ns": 5720263,
+            "accelerated_ns": 1183415,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 33644,
+            "workspace_words": 169,
+            "workspace_bytes": 676,
+            "sizing_ns": 186783,
+            "minimal_ns": 5669568,
+            "accelerated_ns": 1318823,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 5583518.5,
+        "current": 5640805.0
+      },
+      "minimal_current_over_baseline": 1.0102599283946136,
+      "accelerated_median_ns": {
+        "baseline": 1207956.0,
+        "current": 1185862.0
+      },
+      "accelerated_current_over_baseline": 0.9817095986939922
+    },
+    {
+      "case": "property-dense-128",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 366975,
+            "minimal_ns": 21030443,
+            "accelerated_ns": 2794133,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 374076,
+            "minimal_ns": 20373420,
+            "accelerated_ns": 2419442,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 382198,
+            "minimal_ns": 19826910,
+            "accelerated_ns": 3154086,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 366254,
+            "minimal_ns": 19441328,
+            "accelerated_ns": 2777429,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 367635,
+            "minimal_ns": 19836208,
+            "accelerated_ns": 2480953,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 379921,
+            "minimal_ns": 19302407,
+            "accelerated_ns": 2555265,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 416347,
+            "minimal_ns": 20503690,
+            "accelerated_ns": 2403905,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 369069,
+            "minimal_ns": 20051372,
+            "accelerated_ns": 2331301,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 376741,
+            "minimal_ns": 20494613,
+            "accelerated_ns": 2564284,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 377908,
+            "minimal_ns": 21378567,
+            "accelerated_ns": 2522261,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 368399,
+            "minimal_ns": 19171196,
+            "accelerated_ns": 2353967,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 66412,
+            "workspace_words": 297,
+            "workspace_bytes": 1188,
+            "sizing_ns": 395574,
+            "minimal_ns": 20506501,
+            "accelerated_ns": 3097099,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 19831559.0,
+        "current": 20499151.5
+      },
+      "minimal_current_over_baseline": 1.0336631376282621,
+      "accelerated_median_ns": {
+        "baseline": 2666347.0,
+        "current": 2463083.0
+      },
+      "accelerated_current_over_baseline": 0.9237668615525286
+    },
+    {
+      "case": "property-dense-256",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 849902,
+            "minimal_ns": 67026388,
+            "accelerated_ns": 4874965,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 732442,
+            "minimal_ns": 65773375,
+            "accelerated_ns": 5439344,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 830055,
+            "minimal_ns": 75637181,
+            "accelerated_ns": 6151386,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 708299,
+            "minimal_ns": 69388090,
+            "accelerated_ns": 4733638,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 749565,
+            "minimal_ns": 70861232,
+            "accelerated_ns": 5444942,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 762479,
+            "minimal_ns": 67768489,
+            "accelerated_ns": 5166390,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 788488,
+            "minimal_ns": 72357661,
+            "accelerated_ns": 4719685,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 1079820,
+            "minimal_ns": 70196412,
+            "accelerated_ns": 4618229,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 756752,
+            "minimal_ns": 69466118,
+            "accelerated_ns": 4845014,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 828745,
+            "minimal_ns": 68590894,
+            "accelerated_ns": 4750671,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 770984,
+            "minimal_ns": 72153172,
+            "accelerated_ns": 5610395,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 131948,
+            "workspace_words": 553,
+            "workspace_bytes": 2212,
+            "sizing_ns": 887919,
+            "minimal_ns": 72696360,
+            "accelerated_ns": 4868235,
+            "minimal_default_status": "ok",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 68578289.5,
+        "current": 71174792.0
+      },
+      "minimal_current_over_baseline": 1.0378618731807243,
+      "accelerated_median_ns": {
+        "baseline": 5302867.0,
+        "current": 4797842.5
+      },
+      "accelerated_current_over_baseline": 0.904763875843011
+    },
+    {
+      "case": "property-dense-512",
+      "optimisation": "Os",
+      "samples": {
+        "baseline": [
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 2490836,
+            "minimal_ns": 271913589,
+            "accelerated_ns": 10819572,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1566596,
+            "minimal_ns": 280637955,
+            "accelerated_ns": 10047589,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1461496,
+            "minimal_ns": 270181707,
+            "accelerated_ns": 11515915,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1497304,
+            "minimal_ns": 271026103,
+            "accelerated_ns": 10066662,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1448890,
+            "minimal_ns": 253166088,
+            "accelerated_ns": 9983359,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1506026,
+            "minimal_ns": 265431633,
+            "accelerated_ns": 9899886,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          }
+        ],
+        "current": [
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1537616,
+            "minimal_ns": 279730547,
+            "accelerated_ns": 10039873,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1515236,
+            "minimal_ns": 277777370,
+            "accelerated_ns": 14593128,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1804395,
+            "minimal_ns": 276349528,
+            "accelerated_ns": 10321656,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1565504,
+            "minimal_ns": 268846750,
+            "accelerated_ns": 9428001,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1572413,
+            "minimal_ns": 278958297,
+            "accelerated_ns": 9861076,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          },
+          {
+            "dtb_bytes": 264044,
+            "workspace_words": 1065,
+            "workspace_bytes": 4260,
+            "sizing_ns": 1623480,
+            "minimal_ns": 267935126,
+            "accelerated_ns": 11168164,
+            "minimal_default_status": "resource_limit",
+            "accelerated_default_status": "ok"
+          }
+        ]
+      },
+      "minimal_median_ns": {
+        "baseline": 270603905.0,
+        "current": 277063449.0
+      },
+      "minimal_current_over_baseline": 1.0238708454706151,
+      "accelerated_median_ns": {
+        "baseline": 10057125.5,
+        "current": 10180764.5
+      },
+      "accelerated_current_over_baseline": 1.012293671785243
+    }
+  ]
+}
