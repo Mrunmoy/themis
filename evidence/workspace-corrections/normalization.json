@@ -116,6 +116,10 @@
     "evidence/workspace-corrections/intermediate/host/sanitizer-build.log": {
       "raw_sha256": "8bdf68b49c9c40a4e419fbd41c76b1c4731882c893fd9cbbc08d57578e89b0e3",
       "distributable_sha256": "49fcaed290d9ff417b59a819564e0c867c80013f005b3f59671f718b6c697839"
+    },
+    "experiments/workspace/corrections-results/h743-return/h743-soft/results.json": {
+      "raw_sha256": "9cd45a63ccba3fdf9018d29fe2c838048c606a0b8924b85eb7a37258b9497972",
+      "distributable_sha256": "f6602217a90f6bdb43c76fe5e221a414bde3d8091a373b3853fe005b8c3e3ab1"
     }
   }
 }

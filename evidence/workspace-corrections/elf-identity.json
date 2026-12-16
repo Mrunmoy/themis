@@ -3,8 +3,10 @@
   "executed_final_targets": [
     "f207",
     "f407-soft",
+    "h743-soft",
     "pynq-soft",
     "zed-soft"
   ],
-  "h743_final_image_cross_built_only": true
+  "h743_final_image_cross_built_only": false,
+  "h743_loaded_elf_matches_previously_rebuilt_image": true
 }

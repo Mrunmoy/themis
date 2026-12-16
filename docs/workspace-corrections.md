@@ -54,10 +54,19 @@ capacity check was introduced.
 | --- | --- | --- | --- | --- | --- |
 | f207 | 306 / 0 | 16 / 0 | 32,514,357 | +1.29% | [1004, 1004, 1004] / [1524, 1524, 1524] |
 | f407-soft | 306 / 0 | 16 / 0 | 34,725,937 | -0.32% | [1004, 1004, 1004] / [1524, 1524, 1524] |
+| h743-soft | 306 / 0 | 16 / 0 | 36,497,950 | -6.15% | [1004, 1004, 1004] / [1524, 1524, 1524] |
 | pynq-soft | 306 / 0 | 16 / 0 | 501,976,576 | +8.36% | [988, 988, 988] / [1508, 1508, 1508] |
 | zed-soft | 306 / 0 | 16 / 0 | 440,251,246 | +0.23% | [988, 988, 988] / [1508, 1508, 1508] |
 
-**Pending: h743-soft.** Approved H743 probe serial 1029 disappeared from USB enumeration. Three bounded connection attempts failed before image loading. The earlier H743 pass applies only to the intermediate implementation and is not substituted for current qualification. No USB reconnection or destructive recovery was performed.
+**All five final targets are qualified.** H743 was pending in candidate
+`81ed3820a9b994242afca7987e9dede6844bb897` while its probe was disconnected. After
+the owner reconnected probe 1029, the unchanged final implementation passed its
+package regressions and all 16 measurements. The earlier failed connection logs
+and intermediate runs remain preserved. Current H743 results are under
+`experiments/workspace/corrections-results/h743-return/`. All 45 qualification
+inputs are byte-identical to the previous candidate; this completion changes
+only documentation and evidence. No implementation changes or USB reconnection
+were performed by the qualification runner.
 
 All completed final trials have zero malformed/resource-limit, parser, alignment
 or canary failures. A fresh, aligned, static 8 KiB stack is watermarked from the
@@ -86,13 +95,14 @@ caches are not flushed; all samples are preserved, including earlier noisy runs.
 | -Os | -1.70% | -5.12% to +5.48% |
 
 No material performance regression is observed across the measured host and
-reachable-board matrices. The aggregate physical comparisons below preserve
+all-five-board matrices. The aggregate physical comparisons below preserve
 individual diagnostic variation rather than treating every sample as identical.
 
 | Target | Median accelerated change | Total accelerated cycles change | Largest per-case increase |
 | --- | --- | --- | --- |
 | f207 | +1.09% | +1.60% | +2.14% |
 | f407-soft | -0.10% | -0.45% | +0.27% |
+| h743-soft | -6.93% | -4.72% | -2.15% |
 | pynq-soft | +0.78% | +1.71% | +8.36% |
 | zed-soft | +0.21% | +0.18% | +0.74% |
 

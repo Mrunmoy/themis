@@ -14,18 +14,19 @@
   "physical_targets_passed": [
     "f207",
     "f407-soft",
+    "h743-soft",
     "pynq-soft",
     "zed-soft"
   ],
-  "physical_targets_pending": [
-    "h743-soft"
-  ],
-  "physical_comparison_cases_passed": 64,
+  "physical_targets_pending": [],
+  "physical_comparison_cases_passed": 80,
   "physical_package_checks_per_passed_target": 306,
   "workspace_requirements_unchanged": true,
   "stack_high_water_unchanged": true,
   "physical_input_footprint_limit": "property-dense 256/512 host-only; DTBs exceed approved RAM footprint",
   "intermediate_evidence": "experiments/workspace/corrections-intermediate-results",
   "current_evidence": "evidence/workspace-corrections",
-  "report": "docs/workspace-corrections.md"
+  "report": "docs/workspace-corrections.md",
+  "h743_completion_results": "experiments/workspace/corrections-results/h743-return/h743-soft/results.json",
+  "qualification_inputs_identical_to_previous_candidate": true
 }

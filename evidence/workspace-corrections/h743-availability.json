@@ -16,5 +16,13 @@
     "approved_serial": "1029",
     "approved_probe_present": false,
     "recovery": "No USB reconnection, reset or destructive recovery attempted; connection attempts failed before image loading."
+  },
+  {
+    "checked_utc": "2026-12-16T02:56:29.064442+00:00",
+    "approved_serial": "1029",
+    "approved_probe_present": true,
+    "qualification_complete": true,
+    "cleanup_ok": true,
+    "note": "Owner reconnected target; no agent USB reconnection or destructive recovery."
   }
 ]
